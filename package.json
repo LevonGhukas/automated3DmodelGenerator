@@ -12,6 +12,7 @@
     "export": "node src/cli.js export",
     "names": "node src/cli.js names",
     "start": "node src/cli.js run",
+    "apps": "node src/cli.js apps",
     "upload": "node src/cli.js upload",
     "status": "node src/cli.js status",
     "stats": "node src/cli.js stats"

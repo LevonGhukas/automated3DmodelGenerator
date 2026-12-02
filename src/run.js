@@ -7,6 +7,7 @@ import { State } from './state.js';
 import { ChatSession, DailyLimitError, NotLoggedInError } from './chat-session.js';
 import { createMinioClient, ensureBucket, objectKeyFor, uploadImage } from './upload.js';
 import { processImage } from './process.js';
+import { finalizeImage } from './finalize.js';
 import { log } from './log.js';
 
 // Ctrl+C once = finish the current car and stop cleanly. Twice = quit right away.
@@ -84,7 +85,8 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
       log.info(`[${i + 1}/${queue.length}] #${car.id} ${carName}`);
 
       try {
-        const filePath = await session.generate(buildPrompt(config, carName), outBase, referenceImage);
+        const downloaded = await session.generate(buildPrompt(config, carName), outBase, referenceImage);
+        const filePath = await finalizeImage(config, car.id, downloaded);
         state.update(car.id, { status: 'generated', file: path.relative(PATHS.images, filePath), name: carName, error: null });
         state.countImageToday();
         generatedThisRun++;
@@ -166,14 +168,14 @@ export async function uploadPending(config, client, state = new State(), cars = 
   }
 }
 
-async function uploadOne(config, client, state, car) {
+export async function uploadOne(config, client, state, car) {
   const { bucket } = config.minio;
   const originalPath = path.join(PATHS.images, state.get(car.id).file);
   try {
-    // The Gemini JPEG stays in images/ as the master copy; what gets uploaded is
-    // the converted file (transparent 450x450 WebP), kept in images/webp/.
+    // New images are already the final WebP (see finalize.js). Images made by
+    // older versions are still JPEG/PNG and get converted here, into images/webp/.
     let filePath = originalPath;
-    if (config.output?.enabled) {
+    if (config.output?.enabled && path.extname(originalPath).toLowerCase() !== '.webp') {
       fs.mkdirSync(path.join(PATHS.images, 'webp'), { recursive: true });
       filePath = path.join(PATHS.images, 'webp', `${car.id}.webp`);
       await processImage(originalPath, filePath, config.output);
@@ -198,11 +200,16 @@ function msUntilTomorrow() {
   return next - Date.now();
 }
 
-/** Sleep that wakes up early when Ctrl+C is pressed. */
-function sleep(ms) {
+/**
+ * Sleep that wakes up early when Ctrl+C is pressed, or when `wakeEarly()`
+ * returns true (checked every second).
+ */
+export function sleep(ms, wakeEarly = () => false) {
   return new Promise((resolve) => {
     const end = Date.now() + ms;
-    const tick = () => (stopRequested || Date.now() >= end ? resolve() : setTimeout(tick, Math.min(1000, end - Date.now())));
+    const tick = () => (stopRequested || wakeEarly() || Date.now() >= end ? resolve() : setTimeout(tick, Math.min(1000, end - Date.now())));
     tick();
   });
 }
+
+export const isStopRequested = () => stopRequested;

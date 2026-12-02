@@ -41,7 +41,10 @@ export async function processImage(inputPath, outputPath, options) {
     if (isBackground[pixel] || !isGrey[pixel]) return;
     const value = brightness[pixel];
     const nearlyWhite = value >= whiteMinBrightness;
-    const smoothShadowStep = value >= shadowMinBrightness && Math.abs(value - fromBrightness) <= shadowStepTolerance;
+    // shadowStepTolerance 0 = no shadow walk. Needed for renders without a shadow:
+    // on soft car edges the walk would creep into smooth body panels.
+    const smoothShadowStep = shadowStepTolerance > 0
+      && value >= shadowMinBrightness && Math.abs(value - fromBrightness) <= shadowStepTolerance;
     if (nearlyWhite || smoothShadowStep) { isBackground[pixel] = 1; stack.push(pixel); }
   };
   for (let x = 0; x < width; x++) { tryAdd(x, 255); tryAdd((height - 1) * width + x, 255); }

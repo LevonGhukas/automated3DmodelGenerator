@@ -13,7 +13,9 @@ Commands:
   login     Open the automation browser so you can sign in to Google once
   export    Export cars from the server database to data/cars.csv (read-only, via SSH)
   names     Create clean car names with DeepSeek into data/names.json
-  start     Generate images in Gemini and upload them to MinIO (resumable)
+  start     Generate images in Gemini (web, Playwright) and upload them to MinIO (resumable)
+  apps      Generate images with the ChatGPT + Gemini desktop apps on this Mac at the same
+            time (ChatGPT from the top of the list, Gemini from the bottom), then upload
   upload    Upload images that are generated but not uploaded yet
   status    Show progress, and with --show N the next N prompts
   stats     Measure Gemini success rates from logs/run.log (retries, gaps, per hour/day)
@@ -22,8 +24,9 @@ Options:
   --limit N        Only process N cars (e.g. a test run)
   --make NAME      Only this make, e.g. --make Mercedes
   --ids 1,2,3      Only these generation ids
-  --no-upload      (start) Generate images but do not upload
-  --retry-failed   (start) Give cars that used up all their attempts a fresh start
+  --no-upload      (start, apps) Generate images but do not upload
+  --retry-failed   (start, apps) Give cars that used up all their attempts a fresh start
+  --only APP       (apps) Use only one app: chatgpt or gemini
   --redo           (names) Regenerate all names
   --show N         (status) Print the next N prompts
 `;
@@ -40,6 +43,7 @@ async function main() {
       'retry-failed': { type: 'boolean', default: false },
       redo: { type: 'boolean', default: false },
       show: { type: 'string' },
+      only: { type: 'string' },
     },
   });
   const filters = {
@@ -55,6 +59,11 @@ async function main() {
     case 'run': {
       const { run } = await import('./run.js');
       return run(config, { ...filters, limit: values.limit ? Number(values.limit) : undefined, upload: !values['no-upload'], retryFailed: values['retry-failed'] });
+    }
+    case 'apps': {
+      if (process.platform !== 'darwin') throw new Error('The apps command drives the ChatGPT and Gemini desktop apps and only works on macOS.');
+      const { runApps } = await import('./run-apps.js');
+      return runApps(config, { ...filters, limit: values.limit ? Number(values.limit) : undefined, upload: !values['no-upload'], retryFailed: values['retry-failed'], only: values.only });
     }
     case 'upload': {
       const { uploadPending } = await import('./run.js');

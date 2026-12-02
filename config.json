@@ -6,6 +6,45 @@
     "path": "assets/style-reference-v2-white.jpg",
     "instruction": "Generate a new image. Match the style of the attached reference image exactly (same clay material, colour, camera angle, framing, lighting, closed windows, no shadow and white background), but show the car described below instead of the car in the reference."
   },
+  "apps": {
+    "maxAttemptsPerCar": 3,
+    "chatgpt": {
+      "enabled": true,
+      "name": "ChatGPT",
+      "from": "start",
+      "bundleId": "com.openai.codex",
+      "processName": "ChatGPT",
+      "web": true,
+      "composerLabel": "Ask ChatGPT",
+      "responseTimeoutSec": 300,
+      "textOnlyAnswerSec": 15,
+      "minDelaySec": 5,
+      "maxDelaySec": 15,
+      "retryDelaySec": 30,
+      "maxConsecutiveFailures": 5,
+      "failurePauseMinutes": 30,
+      "limitPattern": "(hit|reached) (the|your) .{0,40}limit|(rate|usage) limit|please wait .{0,40}(minute|hour)|try again (later|in|after)|can't (create|generate) (more|any more) images",
+      "limitWaitMinutes": 60
+    },
+    "gemini": {
+      "enabled": true,
+      "name": "Gemini",
+      "from": "end",
+      "bundleId": "com.google.GeminiMacOS",
+      "processName": "Gemini",
+      "web": false,
+      "composerLabel": "Ask Gemini",
+      "responseTimeoutSec": 240,
+      "minDelaySec": 5,
+      "maxDelaySec": 15,
+      "retryDelaySec": 30,
+      "maxConsecutiveFailures": 5,
+      "failurePauseMinutes": 30,
+      "limitPattern": "(reached|hit|used up) (your|the) .{0,30}limit|limit (resets|will reset)|try again (later|tomorrow)|can't (create|generate) (more|any more) images",
+      "outOfImagesPattern": "out of images for now|images will be available again",
+      "limitWaitMinutes": 30
+    }
+  },
   "server": {
     "sshTarget": "root@62.171.145.28",
     "dbContainer": "autoparts-services-db-1",
@@ -105,7 +144,7 @@
     "edgeFeatherPx": 0.6,
     "whiteMinBrightness": 235,
     "shadowMinBrightness": 60,
-    "shadowStepTolerance": 3,
+    "shadowStepTolerance": 0,
     "maxSaturation": 25,
     "holeMinAreaPx": 300
   },
