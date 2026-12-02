@@ -109,19 +109,29 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
 
         const attempts = state.get(car.id).attempts + 1;
         state.update(car.id, { status: 'failed', attempts, error: error.message.split('\n')[0] });
-        consecutiveFailures++;
         const shot = path.join(PATHS.logs, `fail-${car.id}-${attempts}.png`);
         await session.screenshot(shot);
         log.error(`  failed (attempt ${attempts}/${gemini.maxAttemptsPerCar}): ${error.message.split('\n')[0]} (screenshot: logs/${path.basename(shot)})`);
 
-        // Gemini has random bad moments, so a streak of failures first causes a
-        // pause (the machine runs unattended). A very long streak usually means
-        // Gemini changed its page: then stop instead of burning every car's attempts.
+        // Gemini's "something went wrong" errors are usually one-off, so retry the
+        // same car soon, waiting a bit longer each time (backoff: 45s, 90s, ...).
+        if (attempts < gemini.maxAttemptsPerCar) {
+          const retryDelaySec = gemini.retryDelaySec * attempts;
+          log.info(`  retrying #${car.id} in ${retryDelaySec}s`);
+          await sleep(retryDelaySec * 1000);
+          i--; continue;
+        }
+
+        // The car used up all its attempts. If many cars in a row end like this,
+        // Gemini is really having problems: pause, and after a very long streak
+        // stop (that usually means Gemini changed its page).
+        consecutiveFailures++;
+        log.error(`  gave up on #${car.id} for now (retry later with --retry-failed)`);
         if (consecutiveFailures >= gemini.maxConsecutiveFailures * 3) {
-          throw new Error(`${consecutiveFailures} failures in a row; stopping. Check logs/ and the selectors in config.json.`);
+          throw new Error(`${consecutiveFailures} cars in a row failed all attempts; stopping. Check logs/ and the selectors in config.json.`);
         }
         if (consecutiveFailures % gemini.maxConsecutiveFailures === 0) {
-          log.warn(`${consecutiveFailures} failures in a row. Pausing ${gemini.failurePauseMinutes} minutes before continuing.`);
+          log.warn(`${consecutiveFailures} cars in a row failed. Pausing ${gemini.failurePauseMinutes} minutes before continuing.`);
           await sleep(gemini.failurePauseMinutes * 60_000);
         }
       }

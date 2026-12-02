@@ -30,6 +30,7 @@
     "minDelaySec": 60,
     "maxDelaySec": 150,
     "maxAttemptsPerCar": 3,
+    "retryDelaySec": 45,
     "maxConsecutiveFailures": 5,
     "failurePauseMinutes": 30,
     "maxImagesPerDay": 0,
