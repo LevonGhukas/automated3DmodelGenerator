@@ -1,5 +1,5 @@
 {
-  "provider": "chatgpt",
+  "provider": "gemini",
   "promptTemplate": "3D render of a [CAR NAME], matte dark grey clay model,\nfront three-quarter view from slightly above, car facing left,\nwhole car visible with space around it, windows closed (glass in the same matte clay, interior not visible),\nno shadow under the car, plain solid white background, no text, no logo, studio lighting",
   "referenceImage": {
     "enabled": true,
@@ -31,12 +31,12 @@
     "useImageTool": true,
     "imageToolName": "Create image",
     "limitPattern": "(reached|hit|used up) (your|the) .{0,30}limit|limit (resets|will reset)|try again (later|tomorrow)|can't (create|generate) (more|any more) images",
-    "limitWaitMinutes": 360,
+    "limitWaitMinutes": 30,
     "responseTimeoutSec": 240,
-    "minDelaySec": 60,
-    "maxDelaySec": 150,
+    "minDelaySec": 15,
+    "maxDelaySec": 35,
     "maxAttemptsPerCar": 3,
-    "retryDelaySec": 45,
+    "retryDelaySec": 20,
     "maxConsecutiveFailures": 5,
     "failurePauseMinutes": 30,
     "maxImagesPerDay": 0,
@@ -52,7 +52,11 @@
       "modelResponse": "model-response",
       "generatedImage": "model-response generated-image img, model-response single-image img",
       "downloadButton": "download-generated-image-button button, button[aria-label*=\"Download full size\" i], button[aria-label*=\"Download\" i]"
-    }
+    },
+    "humanCheck": false,
+    "imageSettleSec": 0,
+    "textOnlyAnswerSec": 10,
+    "outOfImagesPattern": "out of images for now|images will be available again"
   },
   "chatgpt": {
     "name": "ChatGPT",
@@ -77,15 +81,21 @@
     "failurePauseMinutes": 30,
     "maxImagesPerDay": 0,
     "selectors": {
-      "input": "#prompt-textarea",
-      "sendButton": "button[data-testid=\"send-button\"]",
-      "stopButton": "button[data-testid=\"stop-button\"]",
-      "imageFileInput": "input[type=\"file\"][accept*=\"image\"], input[type=\"file\"]",
-      "attachmentPreview": "",
+      "input": "#prompt-textarea, textarea[name=\"prompt\"], div[contenteditable=\"true\"][role=\"textbox\"]",
+      "sendButton": "button[data-testid=\"send-button\"], button[aria-label=\"Send message\"], button[aria-label*=\"Send\" i]",
+      "stopButton": "button[data-testid=\"stop-button\"], button[aria-label*=\"Stop\" i]",
+      "imageFileInput": "input[type=\"file\"]",
+      "attachmentPreview": "img[alt=\"{file}\"]",
       "modelResponse": "[data-message-author-role=\"assistant\"]",
       "generatedImage": "img[alt*=\"Generated image\" i]",
-      "downloadButton": "button[aria-label*=\"Download\" i]"
-    }
+      "downloadButton": "button[aria-label*=\"Download\" i]",
+      "loggedOutIndicator": "button[data-testid=\"login-button\"], button:has-text(\"Log in\")",
+      "uploadBusy": "form [role=\"progressbar\"], form .animate-spin, form circle[stroke-dashoffset]"
+    },
+    "uploadSettleSec": 3,
+    "humanCheck": true,
+    "imageSettleSec": 2,
+    "textOnlyAnswerSec": 20
   },
   "output": {
     "enabled": true,

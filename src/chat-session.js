@@ -1,10 +1,16 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import { chromium } from 'playwright';
 import { resolveFromRoot } from './config.js';
 import { log } from './log.js';
 
 /** The provider said its image limit is used up. Not counted as a car failure. */
-export class DailyLimitError extends Error {}
+export class DailyLimitError extends Error {
+  constructor(message, resetAt = null) {
+    super(message);
+    this.resetAt = resetAt; // Date when images are available again, if the site said so
+  }
+}
 /** The browser profile is not signed in. */
 export class NotLoggedInError extends Error {}
 
@@ -64,11 +70,61 @@ export class ChatSession {
     if (this.chat.loginUrlHints.some((hint) => this.page.url().includes(hint))) {
       throw new NotLoggedInError(`Not signed in to ${this.chat.name}. Run \`npm run login\` first.`);
     }
+    await this.waitForHumanCheck();
     try {
       await this.page.locator(this.sel.input).first().waitFor({ state: 'visible', timeout: 45_000 });
-    } catch {
+      await this.throwIfOutOfImages();
+    } catch (error) {
+      if (error instanceof DailyLimitError) throw error;
       throw new NotLoggedInError(`${this.chat.name} chat input not found. Either you are not signed in (run \`npm run login\`), a bot check is shown, or the page changed (update "selectors" in config.json).`);
     }
+    // Some sites (ChatGPT) also show the chat box when logged out, but without
+    // image generation. A visible "Log in" button means the session is missing.
+    if (this.sel.loggedOutIndicator && await this.page.locator(this.sel.loggedOutIndicator).first().isVisible().catch(() => false)) {
+      throw new NotLoggedInError(`${this.chat.name} shows a "Log in" button: the browser profile is not signed in. Run \`npm run login\` and finish signing in before closing Chrome.`);
+    }
+  }
+
+  /**
+   * Some sites show a "verify you are human" page (Cloudflare). We do NOT try to
+   * get around it: the script pauses and waits for a person to solve it in the
+   * Chrome window, then continues. Unattended runs stop being unattended here.
+   */
+  async waitForHumanCheck() {
+    if (!this.chat.humanCheck) return; // only sites that use such a check (ChatGPT)
+    const isCheckShown = async () => {
+      const title = await this.page.title().catch(() => '');
+      return /just a moment|verify you are human|attention required/i.test(title)
+        || this.page.frames().some((frame) => frame.url().includes('challenges.cloudflare.com'));
+    };
+    await this.page.waitForTimeout(3_000); // the check page appears shortly after loading
+    if (!(await isCheckShown())) return;
+
+    const waitMinutes = this.chat.humanCheckWaitMinutes ?? 30;
+    log.warn(`${this.chat.name} shows a "verify you are human" check. Please solve it in the Chrome window. Waiting up to ${waitMinutes} minutes ...`);
+    const deadline = Date.now() + waitMinutes * 60_000;
+    while (Date.now() < deadline) {
+      await this.page.waitForTimeout(5_000);
+      if (!(await isCheckShown())) {
+        log.info('  human check solved, continuing.');
+        return;
+      }
+    }
+    throw new NotLoggedInError(`The "verify you are human" check was not solved within ${waitMinutes} minutes; stopping.`);
+  }
+
+  /**
+   * Gemini shows a banner (not an answer) when the account is out of images:
+   * "You're out of images for now. Images will be available again on Dec 3 at 1:13 PM."
+   * Read it from the page, including the exact time, so the run can sleep until then.
+   */
+  async throwIfOutOfImages() {
+    if (!this.chat.outOfImagesPattern) return;
+    const text = await this.page.locator('body').innerText({ timeout: 2_000 }).catch(() => '');
+    const match = text.match(new RegExp(this.chat.outOfImagesPattern, 'i'));
+    if (!match) return;
+    const line = text.slice(match.index, match.index + 160).replace(/\s+/g, ' ').trim();
+    throw new DailyLimitError(line, parseResetTime(line));
   }
 
   async attachImage(filePath) {
@@ -76,21 +132,42 @@ export class ChatSession {
     // clicking through the OS file dialog, which automation cannot control well.
     // On Gemini that input only exists after opening the "Upload & tools" menu.
     if (this.chat.attachOpensMenu) await this.page.locator(this.sel.toolsMenuButton).first().click();
-    const input = this.page.locator(this.sel.imageFileInput).first();
-    await input.waitFor({ state: 'attached', timeout: 10_000 });
-    await input.setInputFiles(filePath);
-    if (this.chat.attachOpensMenu) await this.page.keyboard.press('Escape'); // close the menu
-    if (this.sel.attachmentPreview) {
-      await this.page.locator(this.sel.attachmentPreview).first().waitFor({ state: 'visible', timeout: 30_000 });
-    } else {
-      await this.page.waitForTimeout(3_000); // no preview selector known: give the upload a moment
+    const inputs = this.page.locator(this.sel.imageFileInput);
+    await inputs.first().waitFor({ state: 'attached', timeout: 10_000 });
+
+    // A page can have several hidden file inputs (ChatGPT also has one for the
+    // mobile camera). Try them one by one, camera/mobile ones last, until the
+    // image really shows up in the message box.
+    const ids = await inputs.evaluateAll((elements) => elements.map((el) => el.id || ''));
+    const order = ids.map((id, index) => ({ index, last: /camera|mobile/i.test(id) }))
+      .sort((a, b) => Number(a.last) - Number(b.last))
+      .map(({ index }) => index);
+    // "{file}" in the selector is replaced by the file name (ChatGPT uses it as the thumbnail's alt text).
+    const previewSelector = this.sel.attachmentPreview?.replaceAll('{file}', path.basename(filePath));
+
+    let attached = false;
+    for (const index of order) {
+      await inputs.nth(index).setInputFiles(filePath);
+      if (!previewSelector) { await this.page.waitForTimeout(3_000); attached = true; break; }
+      attached = await this.page.locator(previewSelector).first()
+        .waitFor({ state: 'visible', timeout: 10_000 }).then(() => true, () => false);
+      if (attached) break;
     }
+    if (this.chat.attachOpensMenu) await this.page.keyboard.press('Escape'); // close the menu
+    if (!attached) throw new Error('the reference image did not appear in the message box');
+
+    // The site uploads the image to its server after attaching. Sending before
+    // that finishes sends the message WITHOUT the image, so wait for it.
+    if (this.sel.uploadBusy) {
+      await waitUntil(async () => (await this.page.locator(this.sel.uploadBusy).count()) === 0, 60_000, 'the reference image upload did not finish');
+    }
+    await this.page.waitForTimeout((this.chat.uploadSettleSec ?? 0) * 1000);
   }
 
   /** Gemini only: switch the chat to "Create image" mode, so it always answers with an image. */
   async selectImageTool() {
     const menuItems = this.page.locator(this.sel.toolsMenuItem);
-    const imageItem = menuItems.filter({ hasText: this.chat.imageToolName }).first();
+    const imageItem = menuItems.filter({ hasText: this.chat.imageToolName }).filter({ visible: true }).first();
 
     // The menu has a closing animation. Clicking the button while the previous menu
     // is still closing does nothing, so wait until it is gone, then retry the click
@@ -104,7 +181,15 @@ export class ChatSession {
       await this.page.keyboard.press('Escape');
       await this.page.waitForTimeout(1_000);
     }
-    await imageItem.click();
+    // Gemini greys out "Create image" when the account is out of images. That is
+    // the daily limit (not a broken page), so report it as such.
+    const disabled = await imageItem.evaluate((el) => el.matches('[aria-disabled="true"], .disabled')
+      || !!el.querySelector('.disabled, [aria-disabled="true"]')).catch(() => false);
+    if (disabled) {
+      await this.page.keyboard.press('Escape');
+      throw new DailyLimitError(`"${this.chat.imageToolName}" is disabled: the account is out of images for now`);
+    }
+    await imageItem.click({ timeout: 10_000 });
     await this.page.locator(this.sel.imageToolActive).first().waitFor({ state: 'visible', timeout: 10_000 });
   }
 
@@ -140,7 +225,7 @@ export class ChatSession {
       const busy = await this.page.locator(this.sel.stopButton).first().isVisible().catch(() => false);
       const image = this.page.locator(this.sel.generatedImage).last();
       if (!busy && await image.count() > 0 && await isLoaded(image)) {
-        await this.page.waitForTimeout(2_000); // let the final image settle
+        await this.page.waitForTimeout((this.chat.imageSettleSec ?? 0) * 1000); // ChatGPT: let the final image settle
         return this.saveImage(image, outBase);
       }
 
@@ -148,11 +233,12 @@ export class ChatSession {
       const answer = (await this.page.locator(this.sel.modelResponse).last().innerText({ timeout: 1_000 }).catch(() => ''))
         .replace(new RegExp(`^\\s*${this.chat.name} said\\s*`, 'i'), '');
       if (this.limitPattern.test(answer)) throw new DailyLimitError(answer.trim().slice(0, 300));
+      await this.throwIfOutOfImages();
 
       // The answer finished, but with text only (refusal, question, error, ...).
       if (!busy && answer.trim()) {
         idleSince ??= Date.now();
-        if (Date.now() - idleSince > 20_000) throw new Error(`${this.chat.name} answered without an image: ${answer.trim().slice(0, 200)}`);
+        if (Date.now() - idleSince > (this.chat.textOnlyAnswerSec ?? 20) * 1000) throw new Error(`${this.chat.name} answered without an image: ${answer.trim().slice(0, 200)}`);
       } else {
         idleSince = null;
       }
@@ -247,4 +333,22 @@ function extensionFromBytes(buffer) {
   if (buffer[0] === 0xff && buffer[1] === 0xd8) return '.jpg';
   if (buffer.subarray(0, 4).toString() === 'RIFF') return '.webp';
   return '.png';
+}
+
+/**
+ * Parses "available again on Dec 3 at 1:13 PM" into a Date (local time of this
+ * computer, which is also the browser's time zone). Returns null if not found.
+ */
+export function parseResetTime(text, now = new Date()) {
+  const match = text.match(/on ([A-Z][a-z]{2,8})\.? (\d{1,2}),? at (\d{1,2}):(\d{2})\s*([AP]M)/i);
+  if (!match) return null;
+  const [, monthName, day, hour, minute, ampm] = match;
+  const month = new Date(`${monthName} 1, 2000`).getMonth();
+  if (Number.isNaN(month)) return null;
+  let hours = Number(hour) % 12;
+  if (/pm/i.test(ampm)) hours += 12;
+  const reset = new Date(now.getFullYear(), month, Number(day), hours, Number(minute));
+  // "Jan 2" seen on Dec 31 means next year.
+  if (reset < now - 24 * 3600_000) reset.setFullYear(reset.getFullYear() + 1);
+  return reset;
 }

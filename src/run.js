@@ -104,8 +104,14 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
 
         if (error instanceof DailyLimitError) {
           // Not the car's fault: retry the same car after waiting.
-          log.warn(`${chat.name} usage limit reached: "${error.message}". Waiting ${chat.limitWaitMinutes} minutes before trying again.`);
-          await sleep(chat.limitWaitMinutes * 60_000);
+          // If the site told us when images come back, sleep exactly until then
+          // (+2 min margin); otherwise fall back to the configured wait.
+          const waitMs = error.resetAt
+            ? Math.max(60_000, error.resetAt - Date.now() + 2 * 60_000)
+            : chat.limitWaitMinutes * 60_000;
+          const until = new Date(Date.now() + waitMs);
+          log.warn(`${chat.name} usage limit reached: "${error.message}". Sleeping until ${until.toLocaleString()} (${Math.round(waitMs / 60_000)} min).`);
+          await sleep(waitMs);
           i--; continue;
         }
 
