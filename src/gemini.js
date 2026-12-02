@@ -36,12 +36,16 @@ export class GeminiSession {
     this.gemini = gemini;
     this.sel = gemini.selectors;
     this.page = null;
+    // Becomes true if Chrome closes or crashes, so the run loop can open a new one.
+    this.closed = false;
+    context.on('close', () => { this.closed = true; });
   }
 
   static async open(gemini) {
     const context = await openBrowser(gemini);
     const session = new GeminiSession(context, gemini);
     session.page = context.pages()[0] ?? await context.newPage();
+    session.page.on('close', () => { session.closed = true; });
     return session;
   }
 

@@ -53,9 +53,10 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
   log.info(`${queue.length} cars to generate (${cars.length} selected in total).`);
   if (queue.length === 0) return;
 
-  const session = await GeminiSession.open(gemini);
+  let session = await GeminiSession.open(gemini);
   let consecutiveFailures = 0;
   let generatedThisRun = 0;
+  let browserRestarts = 0;
 
   try {
     for (let i = 0; i < queue.length && !stopRequested; i++) {
@@ -65,6 +66,15 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
         log.info(`Reached your own maxImagesPerDay (${gemini.maxImagesPerDay}). Waiting until tomorrow.`);
         await sleep(msUntilTomorrow());
         i--; continue;
+      }
+
+      // Chrome can disappear (window closed by hand, crash, out of memory). Open a
+      // new one instead of failing every remaining car without a browser.
+      if (session.closed) {
+        browserRestarts++;
+        if (browserRestarts > 10) throw new Error('The browser closed more than 10 times; stopping. Check that nobody closes the Chrome window and that the computer has enough memory.');
+        log.warn(`The browser was closed. Opening a new one (restart ${browserRestarts}/10).`);
+        session = await GeminiSession.open(gemini);
       }
 
       const carName = nameFor(car, names);
@@ -82,6 +92,13 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
         if (doUpload) await uploadOne(config, client, state, car);
       } catch (error) {
         if (error instanceof NotLoggedInError) throw error;
+
+        if (session.closed) {
+          // The browser went away mid-car: not the car's fault, so do not count
+          // an attempt. The check at the top of the loop opens a new browser.
+          log.warn(`  the browser closed while working on #${car.id}; retrying this car with a new browser.`);
+          i--; continue;
+        }
 
         if (error instanceof DailyLimitError) {
           // Not the car's fault: retry the same car after waiting.
