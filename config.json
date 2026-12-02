@@ -52,6 +52,19 @@
     }
   },
 
+  "output": {
+    "enabled": true,
+    "size": 450,
+    "marginPercent": 4,
+    "webpQuality": 90,
+    "edgeFeatherPx": 0.6,
+    "whiteMinBrightness": 235,
+    "shadowMinBrightness": 60,
+    "shadowStepTolerance": 3,
+    "maxSaturation": 25,
+    "holeMinAreaPx": 300
+  },
+
   "minio": {
     "bucket": "car-renders",
     "prefix": "generations",

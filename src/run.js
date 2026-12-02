@@ -6,6 +6,7 @@ import { nameFor, buildPrompt } from './names.js';
 import { State } from './state.js';
 import { GeminiSession, DailyLimitError, NotLoggedInError } from './gemini.js';
 import { createMinioClient, ensureBucket, objectKeyFor, uploadImage } from './upload.js';
+import { processImage } from './process.js';
 import { log } from './log.js';
 
 // Ctrl+C once = finish the current car and stop cleanly. Twice = quit right away.
@@ -160,9 +161,17 @@ export async function uploadPending(config, client, state = new State(), cars = 
 
 async function uploadOne(config, client, state, car) {
   const { bucket } = config.minio;
-  const filePath = path.join(PATHS.images, state.get(car.id).file);
-  const objectKey = objectKeyFor(car, config.minio, filePath);
+  const originalPath = path.join(PATHS.images, state.get(car.id).file);
   try {
+    // The Gemini JPEG stays in images/ as the master copy; what gets uploaded is
+    // the converted file (transparent 450x450 WebP), kept in images/webp/.
+    let filePath = originalPath;
+    if (config.output?.enabled) {
+      fs.mkdirSync(path.join(PATHS.images, 'webp'), { recursive: true });
+      filePath = path.join(PATHS.images, 'webp', `${car.id}.webp`);
+      await processImage(originalPath, filePath, config.output);
+    }
+    const objectKey = objectKeyFor(car, config.minio, filePath);
     await uploadImage(client, bucket, objectKey, filePath);
     state.update(car.id, { status: 'uploaded', objectKey });
     log.info(`  uploaded to ${bucket}/${objectKey}`);
