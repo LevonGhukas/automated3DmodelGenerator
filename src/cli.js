@@ -83,9 +83,22 @@ const DEFAULT_CHROME_PATHS = {
  * usual way. The automated runs then reuse the saved session from that profile.
  */
 async function login(config) {
-  const { spawn } = await import('node:child_process');
+  const { spawn, spawnSync } = await import('node:child_process');
   const chromePath = config.gemini.chromePath || DEFAULT_CHROME_PATHS[process.platform];
   const profileDir = resolveFromRoot(config.gemini.profileDir);
+
+  // If a Chrome with this profile is already running (e.g. the automated one from
+  // `npm start`), a new Chrome would just open a window INSIDE that automated
+  // browser, and Google blocks sign-in there. So refuse instead.
+  if (process.platform !== 'win32') {
+    const running = spawnSync('pgrep', ['-f', `--user-data-dir=${profileDir}`], { encoding: 'utf8' });
+    if (running.stdout.trim()) {
+      throw new Error(
+        `A Chrome using ${profileDir} is still running (process ids: ${running.stdout.trim().split('\n').join(', ')}).\n` +
+        'Stop `npm start` first (Ctrl+C) and close that Chrome window, then run `npm run login` again.',
+      );
+    }
+  }
   const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', config.gemini.url], { stdio: 'ignore' });
 
   console.log(`\nGoogle Chrome opened with the project profile (${profileDir}).`);
