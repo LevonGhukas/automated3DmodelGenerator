@@ -16,6 +16,7 @@ Commands:
   start     Generate images in Gemini and upload them to MinIO (resumable)
   upload    Upload images that are generated but not uploaded yet
   status    Show progress, and with --show N the next N prompts
+  stats     Measure Gemini success rates from logs/run.log (retries, gaps, per hour/day)
 
 Options:
   --limit N        Only process N cars (e.g. a test run)
@@ -63,6 +64,10 @@ async function main() {
       return uploadPending(config, client, new State(), filterCars(loadCars(), filters));
     }
     case 'status': return status(config, filters, Number(values.show ?? 0));
+    case 'stats': {
+      const { printStats } = await import('./stats.js');
+      return printStats();
+    }
     default:
       console.log(HELP);
       process.exitCode = command ? 1 : 0;

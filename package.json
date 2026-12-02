@@ -13,7 +13,8 @@
     "names": "node src/cli.js names",
     "start": "node src/cli.js run",
     "upload": "node src/cli.js upload",
-    "status": "node src/cli.js status"
+    "status": "node src/cli.js status",
+    "stats": "node src/cli.js stats"
   },
   "dependencies": {
     "minio": "^8.0.0",

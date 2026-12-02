@@ -107,17 +107,21 @@ export class GeminiSession {
    */
   async generate(prompt, outBase, referenceImagePath) {
     await this.newChat();
-    if (referenceImagePath) await this.attachImage(referenceImagePath);
-    if (this.gemini.useImageTool) await this.selectImageTool();
+    if (referenceImagePath) await this.step('attach reference image', () => this.attachImage(referenceImagePath));
+    if (this.gemini.useImageTool) await this.step('select "Create image"', () => this.selectImageTool());
 
     const input = this.page.locator(this.sel.input).first();
-    await input.click();
-    await input.fill(prompt);
+    await this.step('type prompt', async () => {
+      await input.click({ timeout: 15_000 });
+      await input.fill(prompt);
+    });
 
     // The send button stays disabled while the reference image is still uploading.
     const send = this.page.locator(this.sel.sendButton).first();
-    await waitUntil(() => send.isEnabled(), 60_000, 'Send button never became enabled');
-    await send.click();
+    await this.step('send', async () => {
+      await waitUntil(() => send.isEnabled(), 60_000, 'Send button never became enabled');
+      await send.click({ timeout: 15_000 });
+    });
 
     const deadline = Date.now() + this.gemini.responseTimeoutSec * 1000;
     let idleSince = null;
@@ -142,6 +146,34 @@ export class GeminiSession {
       }
     }
     throw new Error(`No image after ${this.gemini.responseTimeoutSec}s`);
+  }
+
+  /**
+   * Runs one step of the flow. If it fails, the error says WHICH step failed and
+   * what dialog/popup (if any) was covering the page, instead of a bare
+   * "locator.click: Timeout" that could come from anywhere.
+   */
+  async step(name, action) {
+    try {
+      return await action();
+    } catch (error) {
+      if (error instanceof DailyLimitError || error instanceof NotLoggedInError) throw error;
+      const popup = await this.visiblePopupText();
+      throw new Error(`step "${name}" failed: ${error.message.split('\n')[0]}${popup ? ` | popup on page: "${popup}"` : ''}`);
+    }
+  }
+
+  /** Text of a visible dialog / overlay, if any (often the reason a click fails). */
+  async visiblePopupText() {
+    const dialogs = this.page.locator('[role="dialog"], [role="alertdialog"], mat-dialog-container, .cdk-overlay-pane');
+    const count = await dialogs.count().catch(() => 0);
+    for (let i = 0; i < count; i++) {
+      const dialog = dialogs.nth(i);
+      if (!(await dialog.isVisible().catch(() => false))) continue;
+      const text = (await dialog.innerText({ timeout: 1_000 }).catch(() => '')).replace(/\s+/g, ' ').trim();
+      if (text) return text.slice(0, 200);
+    }
+    return '';
   }
 
   async saveImage(image, outBase) {
