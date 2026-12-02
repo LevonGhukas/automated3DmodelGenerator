@@ -1,0 +1,22 @@
+{
+  "name": "automated-3d-model-generator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generates clay-style car renders with the Gemini web app (free plan) and uploads them to MinIO. Car names are cleaned up with DeepSeek. No Claude/Anthropic APIs are used.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "login": "node src/cli.js login",
+    "export": "node src/cli.js export",
+    "names": "node src/cli.js names",
+    "start": "node src/cli.js run",
+    "upload": "node src/cli.js upload",
+    "status": "node src/cli.js status"
+  },
+  "dependencies": {
+    "minio": "^8.0.0",
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.env
+
+# Logged-in Google session of the automation browser: never commit it.
+browser-profile/
+
+# Generated output and run state (machine-specific).
+images/
+logs/
+data/state.json
+data/*.tmp
+
+.DS_Store

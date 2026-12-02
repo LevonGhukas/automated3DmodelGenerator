@@ -1,0 +1,165 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { PATHS, resolveFromRoot } from './config.js';
+import { loadCars, loadNames, filterCars } from './cars.js';
+import { nameFor, buildPrompt } from './names.js';
+import { State } from './state.js';
+import { GeminiSession, DailyLimitError, NotLoggedInError } from './gemini.js';
+import { createMinioClient, ensureBucket, objectKeyFor, uploadImage } from './upload.js';
+import { log } from './log.js';
+
+// Ctrl+C once = finish the current car and stop cleanly. Twice = quit right away.
+let stopRequested = false;
+process.on('SIGINT', () => {
+  if (stopRequested) process.exit(130);
+  stopRequested = true;
+  log.warn('Stop requested: finishing the current step, then exiting. Press Ctrl+C again to quit immediately.');
+});
+
+/**
+ * The long-running job: for every car that has no image yet, generate it in Gemini,
+ * then upload it to MinIO. Safe to stop and restart at any time.
+ */
+export async function run(config, { limit, make, ids, upload = true, retryFailed = false } = {}) {
+  const { gemini, minio } = config;
+  const cars = filterCars(loadCars(), { make, ids });
+  const names = loadNames();
+  const state = new State();
+  fs.mkdirSync(PATHS.images, { recursive: true });
+
+  if (retryFailed) {
+    const failed = cars.filter((car) => state.get(car.id).status === 'failed');
+    for (const car of failed) state.update(car.id, { attempts: 0 });
+    log.info(`--retry-failed: reset the attempt counter of ${failed.length} failed cars.`);
+  }
+
+  const doUpload = upload && minio.uploadAfterEachImage;
+  let client = null;
+  if (doUpload) {
+    client = createMinioClient();
+    await ensureBucket(client, minio.bucket);
+    await uploadPending(config, client, state, cars);
+  }
+
+  const referenceImage = config.referenceImage.enabled ? resolveFromRoot(config.referenceImage.path) : null;
+  if (referenceImage && !fs.existsSync(referenceImage)) throw new Error(`Reference image not found: ${referenceImage}`);
+
+  const needsImage = (car) => {
+    const s = state.get(car.id);
+    return (s.status === 'pending' || s.status === 'failed') && s.attempts < gemini.maxAttemptsPerCar;
+  };
+  let queue = cars.filter(needsImage);
+  if (limit) queue = queue.slice(0, limit);
+  log.info(`${queue.length} cars to generate (${cars.length} selected in total).`);
+  if (queue.length === 0) return;
+
+  const session = await GeminiSession.open(gemini);
+  let consecutiveFailures = 0;
+  let generatedThisRun = 0;
+
+  try {
+    for (let i = 0; i < queue.length && !stopRequested; i++) {
+      const car = queue[i];
+
+      if (gemini.maxImagesPerDay > 0 && state.imagesToday() >= gemini.maxImagesPerDay) {
+        log.info(`Reached your own maxImagesPerDay (${gemini.maxImagesPerDay}). Waiting until tomorrow.`);
+        await sleep(msUntilTomorrow());
+        i--; continue;
+      }
+
+      const carName = nameFor(car, names);
+      const outBase = path.join(PATHS.images, String(car.id));
+      log.info(`[${i + 1}/${queue.length}] #${car.id} ${carName}`);
+
+      try {
+        const filePath = await session.generate(buildPrompt(config, carName), outBase, referenceImage);
+        state.update(car.id, { status: 'generated', file: path.relative(PATHS.images, filePath), name: carName, error: null });
+        state.countImageToday();
+        generatedThisRun++;
+        consecutiveFailures = 0;
+        log.info(`  saved images/${path.basename(filePath)}`);
+
+        if (doUpload) await uploadOne(config, client, state, car);
+      } catch (error) {
+        if (error instanceof NotLoggedInError) throw error;
+
+        if (error instanceof DailyLimitError) {
+          // Not the car's fault: retry the same car after waiting.
+          log.warn(`Gemini usage limit reached: "${error.message}". Waiting ${gemini.dailyLimitWaitHours}h before trying again.`);
+          await sleep(gemini.dailyLimitWaitHours * 3600_000);
+          i--; continue;
+        }
+
+        const attempts = state.get(car.id).attempts + 1;
+        state.update(car.id, { status: 'failed', attempts, error: error.message.split('\n')[0] });
+        consecutiveFailures++;
+        const shot = path.join(PATHS.logs, `fail-${car.id}-${attempts}.png`);
+        await session.screenshot(shot);
+        log.error(`  failed (attempt ${attempts}/${gemini.maxAttemptsPerCar}): ${error.message.split('\n')[0]} (screenshot: logs/${path.basename(shot)})`);
+
+        // Gemini has random bad moments, so a streak of failures first causes a
+        // pause (the machine runs unattended). A very long streak usually means
+        // Gemini changed its page: then stop instead of burning every car's attempts.
+        if (consecutiveFailures >= gemini.maxConsecutiveFailures * 3) {
+          throw new Error(`${consecutiveFailures} failures in a row; stopping. Check logs/ and the selectors in config.json.`);
+        }
+        if (consecutiveFailures % gemini.maxConsecutiveFailures === 0) {
+          log.warn(`${consecutiveFailures} failures in a row. Pausing ${gemini.failurePauseMinutes} minutes before continuing.`);
+          await sleep(gemini.failurePauseMinutes * 60_000);
+        }
+      }
+
+      if (i < queue.length - 1 && !stopRequested) {
+        const delaySec = randomBetween(gemini.minDelaySec, gemini.maxDelaySec);
+        log.info(`  waiting ${delaySec}s`);
+        await sleep(delaySec * 1000);
+      }
+    }
+  } finally {
+    await session.close();
+    log.info(`Run finished: ${generatedThisRun} images generated this run.`);
+  }
+}
+
+/** Uploads images that were generated but not uploaded yet (e.g. MinIO was down). */
+export async function uploadPending(config, client, state = new State(), cars = loadCars()) {
+  const pending = cars.filter((car) => state.get(car.id).status === 'generated');
+  if (pending.length) log.info(`Uploading ${pending.length} images that were generated earlier ...`);
+  for (const car of pending) {
+    if (stopRequested) break;
+    await uploadOne(config, client, state, car);
+  }
+}
+
+async function uploadOne(config, client, state, car) {
+  const { bucket } = config.minio;
+  const filePath = path.join(PATHS.images, state.get(car.id).file);
+  const objectKey = objectKeyFor(car, config.minio, filePath);
+  try {
+    await uploadImage(client, bucket, objectKey, filePath);
+    state.update(car.id, { status: 'uploaded', objectKey });
+    log.info(`  uploaded to ${bucket}/${objectKey}`);
+  } catch (error) {
+    // The image stays on disk with status 'generated' and is retried next run.
+    log.error(`  upload failed for #${car.id}: ${error.message}`);
+  }
+}
+
+function randomBetween(min, max) {
+  return Math.round(min + Math.random() * (max - min));
+}
+
+function msUntilTomorrow() {
+  const next = new Date();
+  next.setHours(24, 5, 0, 0);
+  return next - Date.now();
+}
+
+/** Sleep that wakes up early when Ctrl+C is pressed. */
+function sleep(ms) {
+  return new Promise((resolve) => {
+    const end = Date.now() + ms;
+    const tick = () => (stopRequested || Date.now() >= end ? resolve() : setTimeout(tick, Math.min(1000, end - Date.now())));
+    tick();
+  });
+}

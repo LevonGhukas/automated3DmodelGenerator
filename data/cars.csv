@@ -1,0 +1,2517 @@
+generation_id,make,make_slug,model,model_slug,generation,generation_slug,start_year,end_year
+1031,Acura,acura,ADX,adx,ADX,adx,2025,
+1032,Acura,acura,CDX,cdx,CDX,cdx,2016,2022
+1033,Acura,acura,CL,cl,CL,cl,1998,2001
+1034,Acura,acura,CL,cl,CL II,cl-ii,2001,2003
+1035,Acura,acura,EL,el,EL,el,1997,2005
+1036,Acura,acura,ILX,ilx,ILX,ilx,2012,2022
+1039,Acura,acura,Integra,integra,Integra,integra,1995,2001
+1037,Acura,acura,Integra,integra,Integra Type-R,integra-type-r,1998,2001
+1038,Acura,acura,Integra,integra,Integra Type-S,integra-type-s,2023,
+1040,Acura,acura,Integra,integra,Integra IV,integra-iv,2023,
+1041,Acura,acura,MDX,mdx,MDX,mdx,2001,2006
+1042,Acura,acura,MDX,mdx,MDX II (YD2),mdx-ii-yd2,2007,2013
+1043,Acura,acura,MDX,mdx,MDX III (YD3),mdx-iii-yd3,2013,2021
+1044,Acura,acura,MDX,mdx,MDX IV,mdx-iv,2021,
+1045,Acura,acura,NSX,nsx,NSX,nsx,2001,2005
+1046,Acura,acura,NSX,nsx,NSX II,nsx-ii,2016,2023
+1047,Acura,acura,RDX,rdx,RDX,rdx,2006,2012
+1048,Acura,acura,RDX,rdx,RDX II,rdx-ii,2012,2018
+1049,Acura,acura,RDX,rdx,RDX III,rdx-iii,2018,
+1050,Acura,acura,RL,rl,RL,rl,1995,2004
+1051,Acura,acura,RL,rl,RL II,rl-ii,2005,2012
+1052,Acura,acura,RLX,rlx,RLX,rlx,2013,2021
+1053,Acura,acura,RSX,rsx,RSX,rsx,2002,2006
+1054,Acura,acura,TL,tl,TL,tl,1999,2003
+1055,Acura,acura,TL,tl,TL III,tl-iii,2004,2008
+1056,Acura,acura,TL,tl,TL IV,tl-iv,2007,2014
+1057,Acura,acura,TLX,tlx,TLX,tlx,2014,2020
+1058,Acura,acura,TLX,tlx,TLX II,tlx-ii,2021,
+1059,Acura,acura,TLX-L,tlx-l,TLX-L,tlx-l,2018,2021
+1060,Acura,acura,TSX,tsx,TSX,tsx,2003,2008
+1061,Acura,acura,TSX,tsx,TSX II (CU2),tsx-ii-cu2,2008,2014
+1062,Acura,acura,ZDX,zdx,ZDX,zdx,2010,2013
+1063,Acura,acura,ZDX,zdx,ZDX II,zdx-ii,2023,
+1064,Alfa Romeo,alfa-romeo,146,146,146,146,1994,2001
+1065,Alfa Romeo,alfa-romeo,147,147,147,147,1998,2010
+1066,Alfa Romeo,alfa-romeo,147 GTA,147-gta,147 GTA,147-gta,2002,2010
+1067,Alfa Romeo,alfa-romeo,156,156,156,156,1997,2007
+1068,Alfa Romeo,alfa-romeo,156 GTA,156-gta,156 GTA,156-gta,2002,2007
+1069,Alfa Romeo,alfa-romeo,159,159,159,159,2005,2011
+1070,Alfa Romeo,alfa-romeo,166,166,166,166,1998,2007
+1071,Alfa Romeo,alfa-romeo,4C,4c,4C,4c,2013,2020
+1072,Alfa Romeo,alfa-romeo,8C Competizione,8c-competizione,8C Competizione,8c-competizione,2008,2010
+1073,Alfa Romeo,alfa-romeo,Brera,brera,Brera,brera,2005,2010
+1076,Alfa Romeo,alfa-romeo,GT,gt,GT,gt,2003,2010
+1077,Alfa Romeo,alfa-romeo,GTV,gtv,GTV,gtv,1995,2006
+1074,Alfa Romeo,alfa-romeo,Giulia,giulia,Giulia,giulia,2016,
+1075,Alfa Romeo,alfa-romeo,Giulietta,giulietta,Giulietta,giulietta,2010,2021
+1078,Alfa Romeo,alfa-romeo,Junior,junior,Junior,junior,2024,
+1079,Alfa Romeo,alfa-romeo,MiTo,mito,MiTo,mito,2008,2018
+1080,Alfa Romeo,alfa-romeo,Spider,spider,Spider,spider,1998,2005
+1081,Alfa Romeo,alfa-romeo,Spider,spider,Spider (Type 939),spider-type-939,2006,2010
+1082,Alfa Romeo,alfa-romeo,Stelvio,stelvio,Stelvio,stelvio,2017,
+1083,Alfa Romeo,alfa-romeo,Tonale,tonale,Tonale,tonale,2022,
+1084,Aston Martin,aston-martin,Cygnet,cygnet,Cygnet,cygnet,2011,2013
+1085,Aston Martin,aston-martin,DB11,db11,DB11,db11,2016,2023
+1086,Aston Martin,aston-martin,DB12,db12,DB12,db12,2023,
+1087,Aston Martin,aston-martin,DB9,db9,DB9,db9,2004,2016
+1088,Aston Martin,aston-martin,DBS,dbs,DBS,dbs,2003,2012
+1089,Aston Martin,aston-martin,DBS 770 Ultimate,dbs-770-ultimate,DBS 770 Ultimate,dbs-770-ultimate,2023,
+1090,Aston Martin,aston-martin,DBS Superleggera,dbs-superleggera,DBS Superleggera,dbs-superleggera,2018,2023
+1091,Aston Martin,aston-martin,DBS Violante,dbs-violante,DBS Violante,dbs-violante,2007,2012
+1092,Aston Martin,aston-martin,DBX,dbx,DBX,dbx,2020,
+1093,Aston Martin,aston-martin,DBX707,dbx707,DBX707,dbx707,2022,
+1095,Aston Martin,aston-martin,Rapide,rapide,Rapide,rapide,2010,2013
+1094,Aston Martin,aston-martin,Rapide,rapide,Rapide S,rapide-s,2013,2019
+1096,Aston Martin,aston-martin,V12 Vanquish,v12-vanquish,V12 Vanquish I,v12-vanquish-i,2001,2008
+1097,Aston Martin,aston-martin,V12 Vantage,v12-vantage,V12 Vantage,v12-vantage,2010,2018
+1098,Aston Martin,aston-martin,V12 Vantage,v12-vantage,V12 Vantage (2),v12-vantage-2,2022,
+1099,Aston Martin,aston-martin,V8 Vantage,v8-vantage,V8 Vantage,v8-vantage,2005,2007
+1100,Aston Martin,aston-martin,Valkyrie,valkyrie,Valkyrie,valkyrie,2019,2020
+1101,Aston Martin,aston-martin,Valour,valour,Valour,valour,2023,
+1102,Aston Martin,aston-martin,Vanquish,vanquish,Vanquish II (VH),vanquish-ii-vh,2011,2018
+1103,Aston Martin,aston-martin,Vanquish,vanquish,Vanquish III,vanquish-iii,2024,
+1104,Aston Martin,aston-martin,Vantage,vantage,Vantage,vantage,2018,
+1105,Aston Martin,aston-martin,Virage,virage,Virage,virage,2011,2012
+1106,Aston Martin,aston-martin,Zagato Coupe,zagato-coupe,Zagato Coupe,zagato-coupe,2016,2016
+1107,Audi,audi,A1,a1,A1,a1,2010,2018
+1108,Audi,audi,A1,a1,A1 II (GB),a1-ii-gb,2018,
+1109,Audi,audi,A1 Allstreet,a1-allstreet,A1 Allstreet,a1-allstreet,2022,
+1110,Audi,audi,A1 Citycarver,a1-citycarver,A1 Citycarver,a1-citycarver,2019,2022
+1111,Audi,audi,A2,a2,A2,a2,2000,2006
+1112,Audi,audi,A3,a3,A3 (8L),a3-8l,1996,2003
+1113,Audi,audi,A3,a3,A3 II (8P),a3-ii-8p,2003,2012
+1114,Audi,audi,A3,a3,A3 III (8V),a3-iii-8v,2012,2020
+1115,Audi,audi,A3,a3,A3 IV (8Y),a3-iv-8y,2020,
+1116,Audi,audi,A3 Allstreet,a3-allstreet,A3 Allstreet,a3-allstreet,2024,
+1117,Audi,audi,A4,a4,A4,a4,1995,2014
+1118,Audi,audi,A4,a4,"A4 (B9, 8W)",a4-b9-8w,2015,
+1119,Audi,audi,A4 Allroad Quattro,a4-allroad-quattro,A4 Allroad Quattro,a4-allroad-quattro,2009,2016
+1120,Audi,audi,A4 Allroad Quattro,a4-allroad-quattro,A4 Allroad Quattro (8W),a4-allroad-quattro-8w,2016,
+1121,Audi,audi,A5,a5,"A5 (8T, 8F)",a5-8t-8f,2007,2016
+1122,Audi,audi,A5,a5,A5 II (F5),a5-ii-f5,2016,2025
+1123,Audi,audi,A5,a5,A5 III (B10),a5-iii-b10,2024,
+1124,Audi,audi,A6,a6,A6,a6,1998,2011
+1125,Audi,audi,A6,a6,"A6 (C7, 4G)",a6-c7-4g,2011,2018
+1126,Audi,audi,A6,a6,A6 (C8),a6-c8,2018,2025
+1127,Audi,audi,A6,a6,A6 (C9),a6-c9,2025,
+1128,Audi,audi,A6 e-tron,a6-e-tron,A6 e-tron,a6-e-tron,2024,
+1129,Audi,audi,A7,a7,A7,a7,2010,2018
+1130,Audi,audi,A7,a7,A7 II (4G9),a7-ii-4g9,2018,
+1131,Audi,audi,A8,a8,A8,a8,1994,2010
+1132,Audi,audi,A8,a8,"A8 (D4, 4H)",a8-d4-4h,2010,2018
+1133,Audi,audi,A8,a8,A8 (D5),a8-d5,2018,
+1134,Audi,audi,Allroad,allroad,Allroad,allroad,2000,2011
+1140,Audi,audi,Q2,q2,Q2,q2,2016,
+1141,Audi,audi,Q2L,q2l,Q2L,q2l,2019,
+1142,Audi,audi,Q3,q3,Q3,q3,2011,2018
+1143,Audi,audi,Q3,q3,Q3 II (F3),q3-ii-f3,2018,
+1144,Audi,audi,Q3 Sportback,q3-sportback,Q3 Sportback (F3),q3-sportback-f3,2019,
+1146,Audi,audi,Q4 Sportback,q4-sportback,Q4 Sportback e-tron,q4-sportback-e-tron,2021,
+1145,Audi,audi,Q4 e-tron,q4-e-tron,Q4 e-tron,q4-e-tron,2022,
+1147,Audi,audi,Q5,q5,Q5,q5,2008,2017
+1148,Audi,audi,Q5,q5,Q5 II (FY),q5-ii-fy,2017,
+1149,Audi,audi,Q5 Sportback,q5-sportback,Q5 Sportback (FY),q5-sportback-fy,2021,
+1150,Audi,audi,Q6,q6,Q6,q6,2022,
+1152,Audi,audi,Q6 Sportback e-tron,q6-sportback-e-tron,Q6 Sportback e-tron,q6-sportback-e-tron,2025,
+1151,Audi,audi,Q6 e-tron,q6-e-tron,Q6 e-tron,q6-e-tron,2024,
+1153,Audi,audi,Q7,q7,Q7,q7,2006,2015
+1154,Audi,audi,Q7,q7,Q7 II (4M),q7-ii-4m,2015,
+1155,Audi,audi,Q8,q8,Q8,q8,2018,
+1157,Audi,audi,Q8 Sportback e-tron,q8-sportback-e-tron,Q8 Sportback e-tron,q8-sportback-e-tron,2023,
+1156,Audi,audi,Q8 e-tron,q8-e-tron,Q8 e-tron,q8-e-tron,2023,
+1158,Audi,audi,R8,r8,R8,r8,2006,2015
+1159,Audi,audi,R8,r8,R8 II,r8-ii,2015,2023
+1161,Audi,audi,RS Q3,rs-q3,RS Q3,rs-q3,2012,2018
+1162,Audi,audi,RS Q3,rs-q3,RS Q3 II (F3),rs-q3-ii-f3,2019,
+1163,Audi,audi,RS Q3 Sportback,rs-q3-sportback,RS Q3 Sportback (F3),rs-q3-sportback-f3,2019,
+1164,Audi,audi,RS Q7,rs-q7,RS Q7,rs-q7,0,
+1165,Audi,audi,RS Q8,rs-q8,RS Q8,rs-q8,2019,
+1160,Audi,audi,RS e-tron GT,rs-e-tron-gt,RS e-tron GT,rs-e-tron-gt,2021,
+1166,Audi,audi,RS3,rs3,RS3 (8PA),rs3-8pa,2011,2012
+1167,Audi,audi,RS3,rs3,RS3 II (8VA),rs3-ii-8va,2015,2021
+1168,Audi,audi,RS3,rs3,RS3 III (8Y),rs3-iii-8y,2021,
+1169,Audi,audi,RS4,rs4,RS4,rs4,2005,2008
+1170,Audi,audi,RS4,rs4,RS4 III (B8),rs4-iii-b8,2012,2015
+1171,Audi,audi,RS4,rs4,RS4 IV (B9),rs4-iv-b9,2016,
+1172,Audi,audi,RS5,rs5,"RS5 (8T, 8F)",rs5-8t-8f,2010,2016
+1173,Audi,audi,RS5,rs5,RS5 II (F5),rs5-ii-f5,2017,
+1174,Audi,audi,RS6,rs6,RS6,rs6,2002,2004
+1175,Audi,audi,RS6,rs6,"RS6 II (C6, 4F)",rs6-ii-c6-4f,2007,2010
+1176,Audi,audi,RS6,rs6,"RS6 III (C7, 4G)",rs6-iii-c7-4g,2013,2018
+1177,Audi,audi,RS6,rs6,RS6 IV (C8),rs6-iv-c8,2019,
+1178,Audi,audi,RS7,rs7,RS7,rs7,2013,2018
+1179,Audi,audi,RS7,rs7,RS7 II (C8),rs7-ii-c8,2019,
+1180,Audi,audi,S e-tron GT,s-e-tron-gt,S e-tron GT,s-e-tron-gt,2024,
+1181,Audi,audi,S1,s1,S1 (8X),s1-8x,2014,2018
+1182,Audi,audi,S3,s3,S3 (8P),s3-8p,2006,2013
+1183,Audi,audi,S3,s3,S3 III (8V),s3-iii-8v,2013,2020
+1184,Audi,audi,S3,s3,S3 IV (8Y),s3-iv-8y,2020,
+1185,Audi,audi,S4,s4,S4,s4,2003,2005
+1186,Audi,audi,S4,s4,S4 (B7),s4-b7,2005,2009
+1187,Audi,audi,S4,s4,"S4 (B8, 8E)",s4-b8-8e,2009,2015
+1188,Audi,audi,S4,s4,"S4 (B9, 8K)",s4-b9-8k,2016,
+1189,Audi,audi,S5,s5,"S5 (8T, 8F)",s5-8t-8f,2007,2016
+1190,Audi,audi,S5,s5,S5 II (F5),s5-ii-f5,2016,2025
+1191,Audi,audi,S5,s5,S5 III (B10),s5-iii-b10,2024,
+1192,Audi,audi,S6,s6,S6,s6,1999,2011
+1193,Audi,audi,S6,s6,"S6 (C7, 4G)",s6-c7-4g,2012,2018
+1194,Audi,audi,S6,s6,S6 V (C8),s6-v-c8,2019,
+1195,Audi,audi,S6 e-tron,s6-e-tron,S6 e-tron,s6-e-tron,2024,
+1196,Audi,audi,S7,s7,S7,s7,2012,2018
+1197,Audi,audi,S7,s7,S7 II (4K8),s7-ii-4k8,2019,
+1198,Audi,audi,S8,s8,S8,s8,1996,2002
+1199,Audi,audi,S8,s8,S8 II (D3),s8-ii-d3,2005,2009
+1200,Audi,audi,S8,s8,"S8 III (D4, 4H)",s8-iii-d4-4h,2012,2018
+1201,Audi,audi,S8,s8,S8 IV (D5),s8-iv-d5,2019,
+1202,Audi,audi,SQ2,sq2,SQ2,sq2,2019,
+1203,Audi,audi,SQ5,sq5,SQ5,sq5,2012,2017
+1204,Audi,audi,SQ5,sq5,SQ5 II (FY),sq5-ii-fy,2017,2025
+1205,Audi,audi,SQ5,sq5,SQ5 III (GU),sq5-iii-gu,2024,
+1206,Audi,audi,SQ5 Sportback,sq5-sportback,SQ5 Sportback (FY),sq5-sportback-fy,2021,2025
+1207,Audi,audi,SQ5 Sportback,sq5-sportback,SQ5 Sportback II (GU),sq5-sportback-ii-gu,2025,
+1209,Audi,audi,SQ6 Sportback e-tron,sq6-sportback-e-tron,SQ6 Sportback e-tron,sq6-sportback-e-tron,2025,
+1208,Audi,audi,SQ6 e-tron,sq6-e-tron,SQ6 e-tron,sq6-e-tron,2024,
+1210,Audi,audi,SQ7,sq7,SQ7,sq7,2016,
+1211,Audi,audi,SQ8,sq8,SQ8,sq8,2019,
+1213,Audi,audi,SQ8 Sportback e-tron,sq8-sportback-e-tron,SQ8 Sportback e-tron,sq8-sportback-e-tron,2023,
+1212,Audi,audi,SQ8 e-tron,sq8-e-tron,SQ8 e-tron,sq8-e-tron,2023,
+1214,Audi,audi,TT,tt,TT,tt,1998,2005
+1215,Audi,audi,TT,tt,TT II (8J),tt-ii-8j,2006,2014
+1216,Audi,audi,TT,tt,TT III (8S),tt-iii-8s,2014,2023
+1217,Audi,audi,TT RS,tt-rs,TT RS,tt-rs,2008,2014
+1218,Audi,audi,TT RS,tt-rs,TT RS II (FV),tt-rs-ii-fv,2016,2023
+1219,Audi,audi,TTS,tts,TTS,tts,2008,2014
+1220,Audi,audi,TTS,tts,TTS II (8S),tts-ii-8s,2015,2023
+1135,Audi,audi,e-tron,e-tron,e-tron,e-tron,2019,2023
+1136,Audi,audi,e-tron GT,e-tron-gt,e-tron GT,e-tron-gt,2020,
+1137,Audi,audi,e-tron S,e-tron-s,e-tron S,e-tron-s,2020,2023
+1138,Audi,audi,e-tron S Sportback,e-tron-s-sportback,e-tron S Sportback,e-tron-s-sportback,2020,2023
+1139,Audi,audi,e-tron Sportback,e-tron-sportback,e-tron Sportback,e-tron-sportback,2020,2023
+1221,Aurus,aurus,Komendant,komendant,Komendant,komendant,2022,
+1222,Aurus,aurus,Senat,senat,Senat,senat,2021,
+1223,Avatr,avatr,11,11,11,11,2022,
+1224,Avatr,avatr,12,12,12,12,2023,
+1225,BAIC,baic,BJ40,bj40,BJ40 II,bj40-ii,2021,
+1226,BAIC,baic,BJ40 Plus,bj40-plus,BJ40 Plus,bj40-plus,2018,
+1227,BAIC,baic,EV5,ev5,EV5,ev5,2022,
+1228,BAIC,baic,U5 Plus,u5-plus,U5 Plus,u5-plus,2021,
+1229,BAIC,baic,X35,x35,X35,x35,2020,
+1230,BAIC,baic,X55,x55,X55,x55,2020,2023
+1231,BAIC,baic,X55,x55,X55 II,x55-ii,2023,
+1232,BAIC,baic,X7,x7,X7,x7,2020,
+1233,BAIC,baic,X75,x75,X75,x75,2024,
+1251,BMW,bmw,1 series,1-series,"1 series (E87, E81, E82, E88)",1-series-e87-e81-e82-e88,2004,2013
+1252,BMW,bmw,1 series,1-series,"1 series (F20, F21)",1-series-f20-f21,2011,2020
+1253,BMW,bmw,1 series,1-series,1 series (F40),1-series-f40,2019,2024
+1254,BMW,bmw,1 series,1-series,1 series (F70),1-series-f70,2024,
+1255,BMW,bmw,2 series,2-series,"2 series (F22, F23)",2-series-f22-f23,2013,2021
+1257,BMW,bmw,2 series,2-series,2 series Active Tourer (F45),2-series-active-tourer-f45,2014,2021
+1256,BMW,bmw,2 series,2-series,2 series Gran Tourer (F46),2-series-gran-tourer-f46,2015,2022
+1259,BMW,bmw,2 series,2-series,2 series (F44),2-series-f44,2020,2024
+1261,BMW,bmw,2 series,2-series,2 series (G42),2-series-g42,2021,
+1260,BMW,bmw,2 series,2-series,2 Series Active Tourer II (U06),2-series-active-tourer-ii-u06,2022,
+1258,BMW,bmw,2 series,2-series,2 series (F74),2-series-f74,2025,
+1263,BMW,bmw,3 series,3-series,3 series (E30),3-series-e30,1982,1994
+1264,BMW,bmw,3 series,3-series,3 series (E36),3-series-e36,1991,1998
+1265,BMW,bmw,3 series,3-series,3 series (E46),3-series-e46,1998,2004
+1266,BMW,bmw,3 series,3-series,"3 series (E90, E91, E92, E93)",3-series-e90-e91-e92-e93,2005,2012
+1267,BMW,bmw,3 series,3-series,"3 series (F30, F31, F34)",3-series-f30-f31-f34,2012,2019
+1262,BMW,bmw,3 series,3-series,3 series Gran Turismo (F34),3-series-gran-turismo-f34,2013,2019
+1268,BMW,bmw,3 series,3-series,"3 series (G20, G21)",3-series-g20-g21,2018,
+1269,BMW,bmw,4 series,4-series,"4 series (F32, F33)",4-series-f32-f33,2013,2020
+1270,BMW,bmw,4 series,4-series,4 series Gran Coupe (F36),4-series-gran-coupe-f36,2014,2020
+1271,BMW,bmw,4 series,4-series,"4 series (G22, G23)",4-series-g22-g23,2020,
+1273,BMW,bmw,5 series,5-series,5 series (E34),5-series-e34,1988,1995
+1274,BMW,bmw,5 series,5-series,5 series (E39),5-series-e39,1996,2003
+1275,BMW,bmw,5 series,5-series,5 series (E60),5-series-e60,2004,2010
+1272,BMW,bmw,5 series,5-series,5 series Gran Turismo (F07),5-series-gran-turismo-f07,2009,2017
+1276,BMW,bmw,5 series,5-series,"5 series (F10, F11)",5-series-f10-f11,2010,2017
+1277,BMW,bmw,5 series,5-series,"5 series (G30, G31)",5-series-g30-g31,2016,2024
+1278,BMW,bmw,5 series,5-series,"5 series (G60, G61, G68)",5-series-g60-g61-g68,2023,
+1281,BMW,bmw,6 series,6-series,6 series (E63),6-series-e63,2004,2010
+1282,BMW,bmw,6 series,6-series,"6 series (F12, F13)",6-series-f12-f13,2011,2019
+1280,BMW,bmw,6 series,6-series,6 series Gran Coupe (F14),6-series-gran-coupe-f14,2012,2019
+1279,BMW,bmw,6 series,6-series,6 series Gran Turismo (G32),6-series-gran-turismo-g32,2017,2023
+1283,BMW,bmw,7 series,7-series,7 series (E38),7-series-e38,1995,2001
+1284,BMW,bmw,7 series,7-series,"7 series (E65, E66)",7-series-e65-e66,2002,2008
+1285,BMW,bmw,7 series,7-series,"7 series (F01, F02, F03, F04)",7-series-f01-f02-f03-f04,2008,2015
+1286,BMW,bmw,7 series,7-series,"7 series (G11, G12)",7-series-g11-g12,2015,2022
+1287,BMW,bmw,7 series,7-series,7 series VII (G70),7-series-vii-g70,2022,
+1288,BMW,bmw,8 series,8-series,8 series (E31),8-series-e31,1990,1999
+1289,BMW,bmw,8 series,8-series,"8 series (G14, G15, G16)",8-series-g14-g15-g16,2018,
+1299,BMW,bmw,M2,m2,M2 (F87),m2-f87,2015,2021
+1300,BMW,bmw,M2,m2,M2 II (G87),m2-ii-g87,2023,
+1301,BMW,bmw,M3,m3,M3 (E36),m3-e36,1992,1999
+1302,BMW,bmw,M3,m3,M3 (E46),m3-e46,2000,2006
+1303,BMW,bmw,M3,m3,"M3 (E90, E92, E93)",m3-e90-e92-e93,2007,2013
+1304,BMW,bmw,M3,m3,M3 (F80),m3-f80,2014,2019
+1305,BMW,bmw,M3,m3,M3 (G80),m3-g80,2020,
+1306,BMW,bmw,M4,m4,"M4 (F82, F83)",m4-f82-f83,2014,2020
+1307,BMW,bmw,M4,m4,"M4 (G82, G83)",m4-g82-g83,2021,
+1308,BMW,bmw,M5,m5,M5 (E39),m5-e39,1998,2005
+1309,BMW,bmw,M5,m5,M5 (E60),m5-e60,2006,2010
+1310,BMW,bmw,M5,m5,M5 (F10),m5-f10,2010,2017
+1311,BMW,bmw,M5,m5,M5 (F90),m5-f90,2017,
+1312,BMW,bmw,M6,m6,"M6 (E63, 64)",m6-e63-64,2005,2010
+1313,BMW,bmw,M6,m6,"M6 (F06, F12, F13)",m6-f06-f12-f13,2012,2018
+1314,BMW,bmw,M8,m8,"M8 (F91, F92, F93)",m8-f91-f92-f93,2019,
+1315,BMW,bmw,X1,x1,X1 (E84),x1-e84,2009,2015
+1316,BMW,bmw,X1,x1,"X1 II (F48, F49)",x1-ii-f48-f49,2015,2022
+1317,BMW,bmw,X1,x1,X1 III (U11),x1-iii-u11,2022,
+1318,BMW,bmw,X2,x2,X2 (F39),x2-f39,2017,2023
+1319,BMW,bmw,X2,x2,X2 II (U10),x2-ii-u10,2024,
+1320,BMW,bmw,X3,x3,X3 (E83),x3-e83,2004,2007
+1321,BMW,bmw,X3,x3,X3 II (F25),x3-ii-f25,2010,2017
+1322,BMW,bmw,X3,x3,X3 III (G01),x3-iii-g01,2017,2024
+1323,BMW,bmw,X3,x3,X3 IV (G45),x3-iv-g45,2024,
+1324,BMW,bmw,X3 M,x3-m,X3 M (F97),x3-m-f97,2019,
+1325,BMW,bmw,X4,x4,X4 (F26),x4-f26,2014,2018
+1326,BMW,bmw,X4,x4,X4 (G02),x4-g02,2018,
+1327,BMW,bmw,X4 M,x4-m,X4 M (F98),x4-m-f98,2019,
+1328,BMW,bmw,X5,x5,X5 (E53),x5-e53,2000,2005
+1329,BMW,bmw,X5,x5,X5 (E70),x5-e70,2006,2013
+1330,BMW,bmw,X5,x5,X5 (F15),x5-f15,2013,2018
+1331,BMW,bmw,X5,x5,"X5 (G05, G18)",x5-g05-g18,2018,
+1332,BMW,bmw,X5 M,x5-m,X5 M (E70),x5-m-e70,2009,2013
+1333,BMW,bmw,X5 M,x5-m,X5 M (F85),x5-m-f85,2014,2018
+1334,BMW,bmw,X5 M,x5-m,X5 M (F95),x5-m-f95,2020,
+1335,BMW,bmw,X6,x6,"X6 (E71, E72)",x6-e71-e72,2008,2014
+1336,BMW,bmw,X6,x6,X6 (F16),x6-f16,2014,2019
+1337,BMW,bmw,X6,x6,X6 (G06),x6-g06,2019,
+1338,BMW,bmw,X6 M,x6-m,X6 M,x6-m,2009,2014
+1339,BMW,bmw,X6 M,x6-m,X6 M (F86),x6-m-f86,2014,2019
+1340,BMW,bmw,X6 M,x6-m,X6 M (F96),x6-m-f96,2020,
+1341,BMW,bmw,X7,x7,X7 (G07),x7-g07,2018,
+1342,BMW,bmw,XM,xm,XM (G09),xm-g09,2023,
+1343,BMW,bmw,Z3,z3,Z3,z3,1996,2003
+1344,BMW,bmw,Z4,z4,Z4 (E85),z4-e85,2002,2008
+1345,BMW,bmw,Z4,z4,Z4 (E89),z4-e89,2008,2016
+1346,BMW,bmw,Z4,z4,Z4 (G29),z4-g29,2018,
+1347,BMW,bmw,Z8,z8,Z8,z8,2000,2006
+1290,BMW,bmw,i3,i3,i3,i3,2013,2022
+1291,BMW,bmw,i4,i4,i4 (G26),i4-g26,2021,
+1292,BMW,bmw,i5,i5,"i5 (G60, G61)",i5-g60-g61,2023,
+1293,BMW,bmw,i7,i7,i7 (G70),i7-g70,2022,
+1294,BMW,bmw,i8,i8,i8,i8,2014,2020
+1295,BMW,bmw,iX,ix,iX,ix,2021,
+1296,BMW,bmw,iX1,ix1,iX1,ix1,2022,
+1297,BMW,bmw,iX2,ix2,iX2,ix2,2024,
+1298,BMW,bmw,iX3,ix3,iX3,ix3,2020,
+1376,BYD,byd,Dolphin,dolphin,Dolphin,dolphin,2021,
+1377,BYD,byd,Dolphin Plus,dolphin-plus,Dolphin Plus,dolphin-plus,2023,
+1378,BYD,byd,Han,han,Han,han,2022,
+1379,BYD,byd,Qin,qin,Qin,qin,2014,2020
+1380,BYD,byd,Seal,seal,Seal,seal,2022,
+1381,BYD,byd,Tang,tang,Tang II,tang-ii,2021,
+1382,BYD,byd,Yangwang U8,yangwang-u8,Yangwang U8,yangwang-u8,2023,
+1234,Belgee,belgee,X50,x50,X50,x50,2023,
+1235,Belgee,belgee,X70,x70,X70,x70,2024,
+1236,Bentley,bentley,Arnage,arnage,Arnage,arnage,1999,2007
+1237,Bentley,bentley,Azure,azure,Azure,azure,1999,2009
+1238,Bentley,bentley,Bentayga,bentayga,Bentayga,bentayga,2015,
+1239,Bentley,bentley,Brooklands,brooklands,Brooklands,brooklands,2008,2011
+1240,Bentley,bentley,Continental,continental,Continental,continental,2003,2011
+1241,Bentley,bentley,Continental Flying Spur,continental-flying-spur,Continental Flying Spur,continental-flying-spur,2005,2013
+1242,Bentley,bentley,Continental GT,continental-gt,Continental GT II,continental-gt-ii,2011,2018
+1243,Bentley,bentley,Continental GT,continental-gt,Continental GT III,continental-gt-iii,2018,2024
+1244,Bentley,bentley,Continental GT,continental-gt,Continental GT IV,continental-gt-iv,2024,
+1245,Bentley,bentley,Continental GTC,continental-gtc,Continental GTC II,continental-gtc-ii,2011,2018
+1246,Bentley,bentley,Continental GTC,continental-gtc,Continental GTC III,continental-gtc-iii,2019,2024
+1247,Bentley,bentley,Continental GTC,continental-gtc,Continental GTC IV,continental-gtc-iv,2024,
+1248,Bentley,bentley,Flying Spur,flying-spur,Flying Spur,flying-spur,2013,2019
+1249,Bentley,bentley,Flying Spur,flying-spur,Flying Spur III,flying-spur-iii,2019,
+1250,Bentley,bentley,Mulsanne,mulsanne,Mulsanne,mulsanne,2010,2020
+1348,Brilliance,brilliance,H230,h230,H230,h230,2012,2019
+1349,Brilliance,brilliance,V3,v3,V3,v3,2014,2020
+1350,Brilliance,brilliance,V5,v5,V5,v5,2011,2020
+1351,Bugatti,bugatti,Chiron,chiron,Chiron,chiron,2015,2022
+1352,Bugatti,bugatti,Divo,divo,Divo,divo,2019,2021
+1353,Bugatti,bugatti,Veyron,veyron,Veyron,veyron,2005,2015
+1354,Bugatti,bugatti,W16 Mistral,w16-mistral,W16 Mistral,w16-mistral,2022,
+1355,Buick,buick,Century,century,Century,century,1997,2005
+1356,Buick,buick,Enclave,enclave,Enclave,enclave,2007,2017
+1357,Buick,buick,Enclave,enclave,Enclave II,enclave-ii,2018,2024
+1358,Buick,buick,Enclave,enclave,Enclave III,enclave-iii,2024,
+1359,Buick,buick,Encore,encore,Encore II,encore-ii,2020,
+1360,Buick,buick,Envision,envision,Envision,envision,2014,2021
+1361,Buick,buick,Envision,envision,Envision II (E2XX),envision-ii-e2xx,2021,
+1362,Buick,buick,GL8 ES,gl8-es,GL8 ES,gl8-es,2021,
+1363,Buick,buick,La Crosse,la-crosse,La Crosse,la-crosse,2004,2009
+1364,Buick,buick,La Crosse,la-crosse,La Crosse II,la-crosse-ii,2009,2016
+1365,Buick,buick,LaCrosse,lacrosse,LaCrosse III,lacrosse-iii,2016,2023
+1366,Buick,buick,Le Sabre,le-sabre,Le Sabre,le-sabre,1999,2005
+1367,Buick,buick,Lucerne,lucerne,Lucerne,lucerne,2005,2011
+1368,Buick,buick,Park Avenue,park-avenue,Park Avenue,park-avenue,1996,2005
+1369,Buick,buick,Park Avenue,park-avenue,Park Avenue III,park-avenue-iii,2007,2012
+1370,Buick,buick,Rainier,rainier,Rainier,rainier,2003,2007
+1371,Buick,buick,Regal,regal,Regal,regal,2009,2017
+1372,Buick,buick,Regal,regal,Regal VI,regal-vi,2017,
+1373,Buick,buick,Rendezvouz,rendezvouz,Rendezvouz,rendezvouz,2001,2007
+1374,Buick,buick,Terraza,terraza,Terraza,terraza,2005,2007
+1375,Buick,buick,Verano,verano,Verano,verano,2012,2016
+1383,Cadillac,cadillac,ATS,ats,ATS,ats,2012,2019
+1384,Cadillac,cadillac,ATS-V,ats-v,ATS-V,ats-v,2016,2019
+1385,Cadillac,cadillac,BLS,bls,BLS,bls,2006,2010
+1386,Cadillac,cadillac,CT4,ct4,CT4,ct4,2020,
+1387,Cadillac,cadillac,CT4-V,ct4-v,CT4-V,ct4-v,2020,
+1388,Cadillac,cadillac,CT5,ct5,CT5,ct5,2019,
+1389,Cadillac,cadillac,CT5-V,ct5-v,CT5-V,ct5-v,2020,
+1390,Cadillac,cadillac,CT6,ct6,CT6,ct6,2016,
+1391,Cadillac,cadillac,CTS,cts,CTS,cts,2002,2007
+1392,Cadillac,cadillac,CTS,cts,CTS II,cts-ii,2008,2014
+1393,Cadillac,cadillac,CTS,cts,CTS III,cts-iii,2014,2019
+1395,Cadillac,cadillac,DTS,dts,DTS,dts,2006,2011
+1394,Cadillac,cadillac,De Ville,de-ville,De Ville,de-ville,2000,2005
+1397,Cadillac,cadillac,ELR,elr,ELR,elr,2013,2016
+1396,Cadillac,cadillac,Eldorado,eldorado,Eldorado,eldorado,1992,2002
+1398,Cadillac,cadillac,Escalade,escalade,Escalade,escalade,2002,2006
+1399,Cadillac,cadillac,Escalade,escalade,Escalade III (GMT 900),escalade-iii-gmt-900,2007,2014
+1400,Cadillac,cadillac,Escalade,escalade,Escalade IV (GMT K2XL),escalade-iv-gmt-k2xl,2014,2020
+1401,Cadillac,cadillac,Escalade,escalade,Escalade V (GMT1XX),escalade-v-gmt1xx,2021,
+1402,Cadillac,cadillac,Escalade IQ,escalade-iq,Escalade IQ,escalade-iq,2024,
+1403,Cadillac,cadillac,Lyriq,lyriq,Lyriq,lyriq,2023,
+1404,Cadillac,cadillac,Lyriq-V,lyriq-v,Lyriq-V,lyriq-v,2025,
+1405,Cadillac,cadillac,Optiq-V,optiq-v,Optiq-V,optiq-v,2025,
+1407,Cadillac,cadillac,SRX,srx,SRX,srx,2004,2009
+1408,Cadillac,cadillac,SRX,srx,SRX II,srx-ii,2009,2016
+1409,Cadillac,cadillac,STS,sts,STS,sts,2004,2007
+1410,Cadillac,cadillac,STS,sts,STS II,sts-ii,2008,2012
+1406,Cadillac,cadillac,Seville,seville,Seville,seville,1998,2004
+1411,Cadillac,cadillac,Vistiq,vistiq,Vistiq,vistiq,2025,
+1412,Cadillac,cadillac,XLR,xlr,XLR,xlr,2003,2009
+1413,Cadillac,cadillac,XT4,xt4,XT4,xt4,2018,
+1414,Cadillac,cadillac,XT5,xt5,XT5,xt5,2016,
+1415,Cadillac,cadillac,XT6,xt6,XT6,xt6,2019,
+1416,Cadillac,cadillac,XTS,xts,XTS,xts,2012,2019
+1417,Changan,changan,Alsvin,alsvin,Alsvin III,alsvin-iii,2018,
+1418,Changan,changan,CS35,cs35,CS35,cs35,2012,2021
+1419,Changan,changan,CS35 Plus,cs35-plus,CS35 Plus,cs35-plus,2018,
+1420,Changan,changan,CS55,cs55,CS55,cs55,2017,
+1421,Changan,changan,CS55 Plus,cs55-plus,CS55 Plus,cs55-plus,2019,2021
+1422,Changan,changan,CS55 Plus,cs55-plus,CS55 Plus II,cs55-plus-ii,2021,
+1423,Changan,changan,CS75,cs75,CS75,cs75,2013,
+1424,Changan,changan,CS75 Plus,cs75-plus,CS75 Plus,cs75-plus,2019,2022
+1425,Changan,changan,CS75 Plus,cs75-plus,CS75 Plus II,cs75-plus-ii,2022,
+1426,Changan,changan,CS85 Coupe,cs85-coupe,CS85 Coupe,cs85-coupe,2019,
+1427,Changan,changan,CS95,cs95,CS95,cs95,2017,2024
+1428,Changan,changan,CS95,cs95,CS95 II,cs95-ii,2023,
+1429,Changan,changan,Eado,eado,Eado,eado,2011,2017
+1430,Changan,changan,Eado,eado,Eado II,eado-ii,2018,2021
+1431,Changan,changan,Eado Plus,eado-plus,Eado Plus,eado-plus,2020,
+1432,Changan,changan,Hunter Plus,hunter-plus,Hunter Plus,hunter-plus,2023,
+1433,Changan,changan,Lamore,lamore,Lamore,lamore,2023,
+1434,Changan,changan,Raeton,raeton,Raeton,raeton,2013,2017
+1435,Changan,changan,Raeton CC,raeton-cc,Raeton CC,raeton-cc,2017,
+1436,Changan,changan,Raeton Plus,raeton-plus,Raeton Plus,raeton-plus,2021,
+1437,Changan,changan,Uni-K,uni-k,Uni-K,uni-k,2021,
+1438,Changan,changan,Uni-T,uni-t,Uni-T,uni-t,2020,
+1439,Changan,changan,Uni-V,uni-v,Uni-V,uni-v,2021,
+1440,Chery,chery,Amulet,amulet,Amulet,amulet,2003,2010
+1441,Chery,chery,Arrizo 5 Plus,arrizo-5-plus,Arrizo 5 Plus,arrizo-5-plus,2021,
+1442,Chery,chery,Arrizo 6,arrizo-6,Arrizo 6,arrizo-6,2021,
+1443,Chery,chery,Arrizo 6 Pro,arrizo-6-pro,Arrizo 6 Pro,arrizo-6-pro,2021,
+1444,Chery,chery,Arrizo 7,arrizo-7,Arrizo 7,arrizo-7,2013,2020
+1445,Chery,chery,Arrizo 8,arrizo-8,Arrizo 8,arrizo-8,2022,
+1446,Chery,chery,Bonus,bonus,Bonus,bonus,2011,2016
+1447,Chery,chery,Bonus 3,bonus-3,Bonus 3,bonus-3,2013,2016
+1448,Chery,chery,CrossEastar,crosseastar,CrossEastar,crosseastar,2006,2015
+1449,Chery,chery,Eastar,eastar,Eastar,eastar,2003,2015
+1455,Chery,chery,FX,fx,FX,fx,2024,
+1454,Chery,chery,Fora,fora,Fora,fora,2006,2010
+1457,Chery,chery,IndiS,indis,IndiS,indis,2011,2016
+1458,Chery,chery,Kimo,kimo,Kimo,kimo,2008,2014
+1459,Chery,chery,Kimo,kimo,Kimo II,kimo-ii,2020,
+1460,Chery,chery,M11,m11,M11,m11,2008,2017
+1461,Chery,chery,Omoda 5,omoda-5,Omoda 5,omoda-5,2022,
+1462,Chery,chery,QQ,qq,QQ,qq,2003,2013
+1463,Chery,chery,QQ,qq,QQ II,qq-ii,2013,
+1464,Chery,chery,QQ3,qq3,QQ3,qq3,2003,2018
+1465,Chery,chery,QQ6,qq6,QQ6,qq6,2006,2010
+1466,Chery,chery,Tiggo,tiggo,Tiggo,tiggo,2006,2016
+1467,Chery,chery,Tiggo 2,tiggo-2,Tiggo 2,tiggo-2,2017,
+1468,Chery,chery,Tiggo 2 Pro,tiggo-2-pro,Tiggo 2 Pro,tiggo-2-pro,2020,
+1469,Chery,chery,Tiggo 3,tiggo-3,Tiggo 3,tiggo-3,2014,
+1470,Chery,chery,Tiggo 4,tiggo-4,Tiggo 4,tiggo-4,2017,
+1471,Chery,chery,Tiggo 4 Pro,tiggo-4-pro,Tiggo 4 Pro,tiggo-4-pro,2021,
+1472,Chery,chery,Tiggo 5,tiggo-5,Tiggo 5,tiggo-5,2014,2022
+1473,Chery,chery,Tiggo 7,tiggo-7,Tiggo 7,tiggo-7,2016,
+1474,Chery,chery,Tiggo 7 Pro,tiggo-7-pro,Tiggo 7 Pro,tiggo-7-pro,2020,
+1475,Chery,chery,Tiggo 7 Pro Max,tiggo-7-pro-max,Tiggo 7 Pro Max,tiggo-7-pro-max,2023,
+1476,Chery,chery,Tiggo 8,tiggo-8,Tiggo 8,tiggo-8,2018,
+1477,Chery,chery,Tiggo 8 Plus,tiggo-8-plus,Tiggo 8 Plus,tiggo-8-plus,2020,
+1478,Chery,chery,Tiggo 8 Pro,tiggo-8-pro,Tiggo 8 Pro,tiggo-8-pro,2021,
+1479,Chery,chery,Tiggo 8 Pro Max,tiggo-8-pro-max,Tiggo 8 Pro Max,tiggo-8-pro-max,2021,
+1480,Chery,chery,Tiggo 9,tiggo-9,Tiggo 9,tiggo-9,2023,
+1481,Chery,chery,Tiggo e,tiggo-e,Tiggo e,tiggo-e,2019,2021
+1482,Chery,chery,Very,very,Very,very,2011,2016
+1450,Chery,chery,eQ,eq,eQ,eq,2015,2020
+1451,Chery,chery,eQ1,eq1,eQ1,eq1,2017,2021
+1452,Chery,chery,eQ5,eq5,eQ5,eq5,2020,
+1453,Chery,chery,eQ7,eq7,eQ7,eq7,2023,
+1456,Chery,chery,iCar,icar,iCar,icar,2022,
+1483,Chevrolet,chevrolet,Astro,astro,Astro,astro,1995,2005
+1484,Chevrolet,chevrolet,Avalanche,avalanche,Avalanche,avalanche,2002,2013
+1485,Chevrolet,chevrolet,Aveo,aveo,Aveo,aveo,2004,2011
+1486,Chevrolet,chevrolet,Aveo,aveo,Aveo II,aveo-ii,2011,2020
+1487,Chevrolet,chevrolet,Beat,beat,Beat,beat,2010,2018
+1488,Chevrolet,chevrolet,Beat,beat,Beat II,beat-ii,2018,2022
+1489,Chevrolet,chevrolet,Blazer,blazer,Blazer,blazer,1994,2005
+1490,Chevrolet,chevrolet,Blazer EV,blazer-ev,Blazer EV,blazer-ev,2024,
+1491,Chevrolet,chevrolet,Bolt,bolt,Bolt,bolt,2017,
+1492,Chevrolet,chevrolet,Bolt EUV,bolt-euv,Bolt EUV,bolt-euv,2021,
+1493,Chevrolet,chevrolet,Bolt EV,bolt-ev,Bolt EV,bolt-ev,2017,
+1494,Chevrolet,chevrolet,Camaro,camaro,Camaro,camaro,1998,2002
+1495,Chevrolet,chevrolet,Camaro,camaro,Camaro V,camaro-v,2009,2015
+1496,Chevrolet,chevrolet,Camaro,camaro,Camaro VI,camaro-vi,2015,
+1497,Chevrolet,chevrolet,Captiva,captiva,Captiva,captiva,2006,2018
+1498,Chevrolet,chevrolet,Captiva,captiva,Captiva II,captiva-ii,2019,
+1499,Chevrolet,chevrolet,Cavalier,cavalier,Cavalier,cavalier,1995,2005
+1500,Chevrolet,chevrolet,Cobalt,cobalt,Cobalt,cobalt,2005,2010
+1501,Chevrolet,chevrolet,Cobalt,cobalt,Cobalt II,cobalt-ii,2012,2023
+1502,Chevrolet,chevrolet,Colorado,colorado,Colorado,colorado,2004,2012
+1503,Chevrolet,chevrolet,Colorado,colorado,Colorado II,colorado-ii,2012,2016
+1504,Chevrolet,chevrolet,Colorado,colorado,Colorado II Facelift,colorado-ii-facelift,2015,
+1505,Chevrolet,chevrolet,Colorado,colorado,Colorado III,colorado-iii,2023,
+1506,Chevrolet,chevrolet,Corvette,corvette,Corvette,corvette,2005,2013
+1507,Chevrolet,chevrolet,Corvette,corvette,Corvette VII (C7),corvette-vii-c7,2013,2019
+1508,Chevrolet,chevrolet,Corvette,corvette,Corvette VIII (C8),corvette-viii-c8,2020,
+1509,Chevrolet,chevrolet,Cruze,cruze,Cruze,cruze,2009,2016
+1510,Chevrolet,chevrolet,Cruze,cruze,Cruze II,cruze-ii,2016,
+1511,Chevrolet,chevrolet,Epica,epica,Epica,epica,2006,2012
+1512,Chevrolet,chevrolet,Equinox,equinox,Equinox,equinox,2005,2009
+1513,Chevrolet,chevrolet,Equinox,equinox,Equinox II,equinox-ii,2010,2017
+1514,Chevrolet,chevrolet,Equinox,equinox,Equinox III,equinox-iii,2017,2025
+1515,Chevrolet,chevrolet,Equinox,equinox,Equinox IV,equinox-iv,2024,
+1516,Chevrolet,chevrolet,Equinox EV,equinox-ev,Equinox EV,equinox-ev,2024,
+1517,Chevrolet,chevrolet,Express,express,Express,express,2003,
+1518,Chevrolet,chevrolet,HHR,hhr,HHR,hhr,2006,2011
+1519,Chevrolet,chevrolet,Impala,impala,Impala,impala,2006,2013
+1520,Chevrolet,chevrolet,Impala,impala,Impala X,impala-x,2013,2020
+1521,Chevrolet,chevrolet,Joy Plus,joy-plus,Joy Plus,joy-plus,2019,
+1522,Chevrolet,chevrolet,Lacetti,lacetti,Lacetti,lacetti,2004,2012
+1523,Chevrolet,chevrolet,Lanos,lanos,Lanos,lanos,2002,2012
+1524,Chevrolet,chevrolet,Malibu,malibu,Malibu,malibu,2004,2008
+1525,Chevrolet,chevrolet,Malibu,malibu,Malibu VII,malibu-vii,2008,2012
+1526,Chevrolet,chevrolet,Malibu,malibu,Malibu VIII,malibu-viii,2012,2015
+1527,Chevrolet,chevrolet,Malibu,malibu,Malibu IX,malibu-ix,2015,
+1528,Chevrolet,chevrolet,Monte Carlo,monte-carlo,Monte Carlo,monte-carlo,2005,2007
+1529,Chevrolet,chevrolet,Niva,niva,Niva,niva,2002,2020
+1530,Chevrolet,chevrolet,Onix,onix,Onix,onix,2012,2019
+1531,Chevrolet,chevrolet,Onix,onix,Onix II,onix-ii,2019,
+1532,Chevrolet,chevrolet,Orlando,orlando,Orlando,orlando,2011,2018
+1533,Chevrolet,chevrolet,Rezzo,rezzo,Rezzo,rezzo,2004,2012
+1549,Chevrolet,chevrolet,SSR,ssr,SSR,ssr,2003,2006
+1535,Chevrolet,chevrolet,Silverado,silverado,Silverado,silverado,1999,2007
+1534,Chevrolet,chevrolet,Silverado,silverado,Silverado 1500 HD,silverado-1500-hd,2001,2006
+1536,Chevrolet,chevrolet,Silverado,silverado,Silverado III,silverado-iii,2014,2018
+1537,Chevrolet,chevrolet,Silverado,silverado,Silverado IV,silverado-iv,2019,
+1538,Chevrolet,chevrolet,Silverado 1500,silverado-1500,Silverado 1500 (GMT800),silverado-1500-gmt800,1999,2006
+1539,Chevrolet,chevrolet,Silverado 1500,silverado-1500,Silverado 1500 II (GMT900),silverado-1500-ii-gmt900,2007,2013
+1540,Chevrolet,chevrolet,Silverado 1500,silverado-1500,Silverado 1500 III (K2XX),silverado-1500-iii-k2xx,2014,2018
+1541,Chevrolet,chevrolet,Silverado 1500,silverado-1500,Silverado 1500 IV,silverado-1500-iv,2019,
+1542,Chevrolet,chevrolet,Silverado 2500 HD,silverado-2500-hd,Silverado 2500 HD (GMT800),silverado-2500-hd-gmt800,2001,2006
+1543,Chevrolet,chevrolet,Silverado 2500 HD,silverado-2500-hd,Silverado 2500 HD II (GMT900),silverado-2500-hd-ii-gmt900,2007,2014
+1544,Chevrolet,chevrolet,Silverado 2500 HD,silverado-2500-hd,Silverado 2500 HD III (GMTK2XX),silverado-2500-hd-iii-gmtk2xx,2015,2019
+1545,Chevrolet,chevrolet,Silverado 2500 HD,silverado-2500-hd,Silverado 2500 HD IV (GMTT1XX),silverado-2500-hd-iv-gmtt1xx,2020,
+1546,Chevrolet,chevrolet,Spark,spark,Spark,spark,2005,2009
+1547,Chevrolet,chevrolet,Spark,spark,Spark III (M300),spark-iii-m300,2009,2015
+1548,Chevrolet,chevrolet,Spark,spark,Spark IV (M400),spark-iv-m400,2015,2023
+1550,Chevrolet,chevrolet,Suburban,suburban,Suburban,suburban,2001,2020
+1551,Chevrolet,chevrolet,Suburban,suburban,Suburban XII,suburban-xii,2021,
+1552,Chevrolet,chevrolet,Tahoe,tahoe,Tahoe,tahoe,2000,2006
+1553,Chevrolet,chevrolet,Tahoe,tahoe,Tahoe III,tahoe-iii,2007,2014
+1554,Chevrolet,chevrolet,Tahoe,tahoe,Tahoe IV,tahoe-iv,2015,2020
+1555,Chevrolet,chevrolet,Tahoe,tahoe,Tahoe V,tahoe-v,2021,
+1556,Chevrolet,chevrolet,Tracker,tracker,Tracker II,tracker-ii,1999,2009
+1557,Chevrolet,chevrolet,Tracker,tracker,Tracker III,tracker-iii,2013,2016
+1558,Chevrolet,chevrolet,Tracker,tracker,Tracker IV,tracker-iv,2019,
+1559,Chevrolet,chevrolet,TrailBlazer,trailblazer,TrailBlazer,trailblazer,2002,2009
+1560,Chevrolet,chevrolet,TrailBlazer,trailblazer,TrailBlazer II,trailblazer-ii,2012,2020
+1561,Chevrolet,chevrolet,TrailBlazer,trailblazer,TrailBlazer III,trailblazer-iii,2019,
+1562,Chevrolet,chevrolet,Traverse,traverse,Traverse,traverse,2009,2017
+1563,Chevrolet,chevrolet,Traverse,traverse,Traverse II,traverse-ii,2018,2024
+1564,Chevrolet,chevrolet,Traverse,traverse,Traverse III,traverse-iii,2024,
+1565,Chevrolet,chevrolet,Trax,trax,Trax,trax,2013,2022
+1566,Chevrolet,chevrolet,Trax,trax,Trax II,trax-ii,2023,
+1567,Chevrolet,chevrolet,Uplander,uplander,Uplander,uplander,2005,2009
+1568,Chevrolet,chevrolet,Venture,venture,Venture,venture,1996,2005
+1569,Chrysler,chrysler,200,200,200,200,2010,2014
+1570,Chrysler,chrysler,200,200,200 II,200-ii,2015,2017
+1571,Chrysler,chrysler,300,300,300C,300c,2004,2010
+1572,Chrysler,chrysler,300,300,300 II,300-ii,2011,
+1573,Chrysler,chrysler,300M,300m,300M,300m,1998,2004
+1574,Chrysler,chrysler,Aspen,aspen,Aspen,aspen,2006,2009
+1575,Chrysler,chrysler,Concorde,concorde,Concorde,concorde,1998,2004
+1576,Chrysler,chrysler,Crossfire,crossfire,Crossfire,crossfire,2003,2007
+1577,Chrysler,chrysler,Grand Caravan,grand-caravan,Grand Caravan,grand-caravan,2021,
+1578,Chrysler,chrysler,Grand Voyager,grand-voyager,Grand Voyager,grand-voyager,2008,2015
+1581,Chrysler,chrysler,PT Cruiser,pt-cruiser,PT Cruiser,pt-cruiser,2000,2010
+1579,Chrysler,chrysler,Pacifica,pacifica,Pacifica,pacifica,2004,2008
+1580,Chrysler,chrysler,Pacifica,pacifica,Pacifica (RU),pacifica-ru,2016,
+1582,Chrysler,chrysler,Sebring,sebring,Sebring,sebring,2000,2006
+1583,Chrysler,chrysler,Sebring,sebring,Sebring III,sebring-iii,2007,2010
+1584,Chrysler,chrysler,Town & Country,town-country,Town & Country,town-country,2008,2016
+1585,Chrysler,chrysler,Voyager,voyager,Voyager,voyager,1995,2008
+1586,Chrysler,chrysler,Voyager,voyager,Voyager V (RT),voyager-v-rt,2008,2016
+1587,Chrysler,chrysler,Voyager,voyager,Voyager VI,voyager-vi,2020,
+1588,Citroen,citroen,Berlingo,berlingo,Berlingo,berlingo,1996,
+1589,Citroen,citroen,C-Crosser,c-crosser,C-Crosser,c-crosser,2007,2012
+1590,Citroen,citroen,C-Elysee,c-elysee,C-Elysee,c-elysee,2012,2020
+1591,Citroen,citroen,C1,c1,C1,c1,2005,2014
+1592,Citroen,citroen,C1,c1,C1 II (AB40),c1-ii-ab40,2014,2022
+1593,Citroen,citroen,C2,c2,C2,c2,2003,2009
+1594,Citroen,citroen,C3,c3,C3,c3,2002,2009
+1595,Citroen,citroen,C3,c3,C3 II (PF1),c3-ii-pf1,2009,2015
+1596,Citroen,citroen,C3,c3,C3 III (SX/SY),c3-iii-sx-sy,2016,2024
+1597,Citroen,citroen,C3,c3,C3 IV,c3-iv,2024,
+1598,Citroen,citroen,C3 Aircross,c3-aircross,C3 Aircross,c3-aircross,2017,2024
+1599,Citroen,citroen,C3 Aircross,c3-aircross,C3 Aircross II,c3-aircross-ii,2024,
+1600,Citroen,citroen,C3 Picasso,c3-picasso,C3 Picasso,c3-picasso,2009,2017
+1601,Citroen,citroen,C3 Pluriel,c3-pluriel,C3 Pluriel,c3-pluriel,2003,2010
+1602,Citroen,citroen,C4,c4,C4,c4,2004,2010
+1603,Citroen,citroen,C4,c4,C4 II,c4-ii,2010,2022
+1604,Citroen,citroen,C4,c4,C4 III,c4-iii,2020,
+1605,Citroen,citroen,C4 Aircross,c4-aircross,C4 Aircross,c4-aircross,2012,2017
+1606,Citroen,citroen,C4 Cactus,c4-cactus,C4 Cactus,c4-cactus,2014,
+1607,Citroen,citroen,C4 Picasso,c4-picasso,C4 Picasso,c4-picasso,2006,2012
+1608,Citroen,citroen,C4 Picasso,c4-picasso,C4 Picasso II,c4-picasso-ii,2013,2021
+1609,Citroen,citroen,C4 SpaceTourer,c4-spacetourer,C4 SpaceTourer,c4-spacetourer,2018,2021
+1610,Citroen,citroen,C4 X,c4-x,C4 X,c4-x,2022,
+1611,Citroen,citroen,C5,c5,C5,c5,2001,2007
+1612,Citroen,citroen,C5,c5,C5 III (RD/TD),c5-iii-rd-td,2008,2021
+1613,Citroen,citroen,C5 Aircross,c5-aircross,C5 Aircross,c5-aircross,2017,
+1614,Citroen,citroen,C5 X,c5-x,C5 X,c5-x,2021,
+1615,Citroen,citroen,C6,c6,C6,c6,2004,2012
+1616,Citroen,citroen,C8,c8,C8,c8,2002,2014
+1617,Citroen,citroen,DS 7 Crossback,ds-7-crossback,DS 7 Crossback,ds-7-crossback,2018,
+1618,Citroen,citroen,DS 9,ds-9,DS 9,ds-9,2020,
+1619,Citroen,citroen,DS3,ds3,DS3,ds3,2009,2019
+1620,Citroen,citroen,DS4,ds4,DS4,ds4,2010,2018
+1621,Citroen,citroen,DS5,ds5,DS5,ds5,2011,2018
+1622,Citroen,citroen,Grand C4 Picasso,grand-c4-picasso,Grand C4 Picasso,grand-c4-picasso,2006,2012
+1623,Citroen,citroen,Grand C4 Picasso,grand-c4-picasso,Grand C4 Picasso II,grand-c4-picasso-ii,2013,2021
+1624,Citroen,citroen,Grand C4 SpaceTourer,grand-c4-spacetourer,Grand C4 SpaceTourer,grand-c4-spacetourer,2018,2022
+1625,Citroen,citroen,Holidays,holidays,Holidays,holidays,2024,
+1626,Citroen,citroen,Jumper,jumper,Jumper IV,jumper-iv,2014,
+1627,Citroen,citroen,Jumpy,jumpy,Jumpy II,jumpy-ii,2007,2016
+1628,Citroen,citroen,Nemo,nemo,Nemo,nemo,2008,2018
+1629,Citroen,citroen,Saxo,saxo,Saxo,saxo,1996,2004
+1630,Citroen,citroen,Spacetourer,spacetourer,Spacetourer,spacetourer,2016,
+1631,Citroen,citroen,Xsara,xsara,Xsara,xsara,1997,2006
+1632,Citroen,citroen,Xsara Picasso,xsara-picasso,Xsara Picasso,xsara-picasso,1999,2012
+1633,Dacia,dacia,Bigster,bigster,Bigster,bigster,2025,
+1634,Dacia,dacia,Dokker,dokker,Dokker,dokker,2012,2021
+1636,Dacia,dacia,Duster,duster,Duster,duster,2010,2017
+1637,Dacia,dacia,Duster,duster,Duster II,duster-ii,2017,
+1635,Dacia,dacia,Duster,duster,Duster III,duster-iii,2024,
+1638,Dacia,dacia,Jogger,jogger,Jogger,jogger,2021,
+1639,Dacia,dacia,Lodgy,lodgy,Lodgy,lodgy,2012,2022
+1641,Dacia,dacia,Sandero,sandero,Sandero II,sandero-ii,2013,2016
+1640,Dacia,dacia,Sandero,sandero,Sandero II Facelift,sandero-ii-facelift,2017,2021
+1642,Dacia,dacia,Sandero,sandero,Sandero III,sandero-iii,2021,
+1643,Dacia,dacia,Solenza,solenza,Solenza,solenza,2003,2005
+1644,Dacia,dacia,Spring,spring,Spring,spring,2021,
+1645,Dacia,dacia,SupeRNova,supernova,SupeRNova,supernova,2000,2003
+1646,Daewoo,daewoo,Evanda,evanda,Evanda,evanda,2002,2007
+1647,Daewoo,daewoo,Kalos,kalos,Kalos,kalos,2002,2007
+1648,Daewoo,daewoo,Lacetti,lacetti,Lacetti,lacetti,2002,2008
+1649,Daewoo,daewoo,Lacetti,lacetti,Lacetti II (J300),lacetti-ii-j300,2009,2011
+1650,Daewoo,daewoo,Lanos,lanos,Lanos,lanos,1997,2007
+1651,Daewoo,daewoo,Leganza,leganza,Leganza,leganza,1997,2002
+1652,Daewoo,daewoo,Magnus,magnus,Magnus,magnus,2000,2006
+1653,Daewoo,daewoo,Matiz,matiz,Matiz,matiz,2000,2009
+1654,Daewoo,daewoo,Matiz,matiz,Matiz III (M300),matiz-iii-m300,2010,2015
+1655,Daewoo,daewoo,Nexia,nexia,Nexia,nexia,1995,2016
+1656,Daewoo,daewoo,Nubira,nubira,Nubira,nubira,1997,2008
+1657,Daewoo,daewoo,Rezzo,rezzo,Rezzo,rezzo,2000,2008
+1658,Daihatsu,daihatsu,Applause,applause,Applause,applause,1997,2000
+1659,Daihatsu,daihatsu,Cast,cast,Cast,cast,2015,2023
+1660,Daihatsu,daihatsu,Copen,copen,Copen,copen,2002,2012
+1661,Daihatsu,daihatsu,Copen,copen,Copen II (LA400),copen-ii-la400,2014,
+1662,Daihatsu,daihatsu,Cuore,cuore,Cuore,cuore,2003,2006
+1663,Daihatsu,daihatsu,Cuore,cuore,Cuore VII (L275),cuore-vii-l275,2007,2011
+1664,Daihatsu,daihatsu,Gran Move,gran-move,Gran Move,gran-move,1996,2002
+1665,Daihatsu,daihatsu,Luxio,luxio,Luxio,luxio,2009,
+1666,Daihatsu,daihatsu,Materia,materia,Materia,materia,2006,2012
+1667,Daihatsu,daihatsu,Mebius,mebius,Mebius,mebius,2013,2021
+1668,Daihatsu,daihatsu,Move,move,"Move VI (LA150, LA160)",move-vi-la150-la160,2014,
+1669,Daihatsu,daihatsu,Rocky,rocky,Rocky,rocky,2019,
+1670,Daihatsu,daihatsu,Sirion,sirion,Sirion,sirion,1998,2004
+1671,Daihatsu,daihatsu,Terios,terios,Terios,terios,1997,2005
+1672,Daihatsu,daihatsu,Terios,terios,Terios II (J200),terios-ii-j200,2006,2017
+1673,Daihatsu,daihatsu,Trevis,trevis,Trevis,trevis,2006,2011
+1674,Daihatsu,daihatsu,YRV,yrv,YRV,yrv,2000,2005
+1675,Datsun,datsun,mi-DO,mi-do,mi-DO,mi-do,2014,2021
+1676,Datsun,datsun,on-DO,on-do,on-DO,on-do,2014,2021
+1677,Dodge,dodge,Avenger,avenger,Avenger,avenger,1994,2014
+1678,Dodge,dodge,Caliber,caliber,Caliber,caliber,2006,2012
+1679,Dodge,dodge,Caliber SRT4,caliber-srt4,Caliber SRT4,caliber-srt4,2007,2010
+1680,Dodge,dodge,Caravan,caravan,Caravan,caravan,1995,2016
+1681,Dodge,dodge,Challenger,challenger,Challenger,challenger,2008,
+1682,Dodge,dodge,Charger,charger,Charger (LX),charger-lx,2006,2010
+1683,Dodge,dodge,Charger,charger,Charger II (LD),charger-ii-ld,2011,
+1684,Dodge,dodge,Dakota,dakota,Dakota,dakota,2005,2011
+1685,Dodge,dodge,Dart,dart,Dart,dart,2012,2017
+1686,Dodge,dodge,Durango,durango,Durango,durango,1998,2003
+1687,Dodge,dodge,Durango,durango,Durango II (ND),durango-ii-nd,2004,2009
+1688,Dodge,dodge,Durango,durango,Durango III,durango-iii,2010,
+1689,Dodge,dodge,Hornet,hornet,Hornet,hornet,2023,
+1690,Dodge,dodge,Intrepid,intrepid,Intrepid,intrepid,1998,2004
+1691,Dodge,dodge,Journey,journey,Journey,journey,2008,2020
+1692,Dodge,dodge,Magnum,magnum,Magnum,magnum,2004,2008
+1693,Dodge,dodge,Neon,neon,Neon,neon,2000,2005
+1694,Dodge,dodge,Neon,neon,Neon III,neon-iii,2016,2020
+1695,Dodge,dodge,Nitro,nitro,Nitro,nitro,2007,2012
+1696,Dodge,dodge,Ram 1500,ram-1500,Ram 1500,ram-1500,2001,2008
+1697,Dodge,dodge,Ram 1500,ram-1500,"Ram 1500 IV (DS, DJ)",ram-1500-iv-ds-dj,2009,2018
+1698,Dodge,dodge,Ram 2500,ram-2500,Ram 2500,ram-2500,2002,2008
+1699,Dodge,dodge,Ram 2500,ram-2500,"Ram 2500 IV (DS, DJ)",ram-2500-iv-ds-dj,2009,
+1700,Dodge,dodge,Ram 3500,ram-3500,"Ram 3500 III (DR, DH)",ram-3500-iii-dr-dh,2002,2008
+1701,Dodge,dodge,Ram 3500,ram-3500,"Ram 3500 IV (DS, DJ)",ram-3500-iv-ds-dj,2009,
+1702,Dodge,dodge,Ram SRT10,ram-srt10,Ram SRT10,ram-srt10,2004,2007
+1703,Dodge,dodge,Stratus,stratus,Stratus,stratus,2001,2006
+1704,Dodge,dodge,Viper,viper,Viper,viper,1996,2002
+1705,Dodge,dodge,Viper,viper,Viper II (SR2),viper-ii-sr2,1996,2002
+1706,Dodge,dodge,Viper,viper,Viper III (ZB1),viper-iii-zb1,2003,2006
+1707,Dodge,dodge,Viper,viper,Viper IV (ZB2),viper-iv-zb2,2008,2010
+1708,Dodge,dodge,Viper,viper,Viper V (VX1),viper-v-vx1,2012,2017
+1709,Dongfeng,dongfeng,580,580,580,580,2016,
+1710,Dongfeng,dongfeng,A30,a30,A30,a30,2014,2017
+1713,Dongfeng,dongfeng,AX7,ax7,AX7,ax7,2014,2020
+1711,Dongfeng,dongfeng,Aeolus AX7,aeolus-ax7,Aeolus AX7 III,aeolus-ax7-iii,2022,
+1712,Dongfeng,dongfeng,Aeolus Yixuan MAX,aeolus-yixuan-max,Aeolus Yixuan MAX,aeolus-yixuan-max,2021,
+1714,Dongfeng,dongfeng,Fengon 5,fengon-5,Fengon 5,fengon-5,2020,
+1715,Dongfeng,dongfeng,Fengon 7,fengon-7,Fengon 7,fengon-7,2020,
+1716,Dongfeng,dongfeng,H30 Cross,h30-cross,H30 Cross,h30-cross,2013,2018
+1717,Dongfeng,dongfeng,Rich 6,rich-6,Rich 6,rich-6,2018,
+1718,Evolute,evolute,i-Jet,i-jet,i-Jet,i-jet,2023,
+1719,Evolute,evolute,i-Joy,i-joy,i-Joy,i-joy,2022,
+1720,Evolute,evolute,i-Pro,i-pro,i-Pro,i-pro,2022,
+1721,Evolute,evolute,i-Sky,i-sky,i-Sky,i-sky,2023,
+1722,Evolute,evolute,i-Space,i-space,i-Space,i-space,2023,
+1723,Evolute,evolute,i-Van,i-van,i-Van,i-van,2023,
+1724,Exeed,exeed,LX,lx,LX,lx,2019,
+1725,Exeed,exeed,RX,rx,RX,rx,2022,
+1726,Exeed,exeed,TXL,txl,TXL,txl,2019,
+1727,Exeed,exeed,VX,vx,VX,vx,2020,
+1728,FAW,faw,Bestune B70,bestune-b70,Bestune B70 III,bestune-b70-iii,2020,
+1729,FAW,faw,Bestune T55,bestune-t55,Bestune T55,bestune-t55,2021,
+1730,FAW,faw,Bestune T77,bestune-t77,Bestune T77,bestune-t77,2019,
+1731,FAW,faw,Bestune T99,bestune-t99,Bestune T99,bestune-t99,2020,
+1732,FAW,faw,Besturn B30,besturn-b30,Besturn B30,besturn-b30,2016,2020
+1733,FAW,faw,Besturn B50,besturn-b50,Besturn B50,besturn-b50,2009,2016
+1734,FAW,faw,Besturn X40,besturn-x40,Besturn X40,besturn-x40,2017,
+1735,FAW,faw,Besturn X80,besturn-x80,Besturn X80,besturn-x80,2014,
+1736,FAW,faw,Oley,oley,Oley,oley,2012,2018
+1737,FAW,faw,V5,v5,V5,v5,2012,2015
+1738,FAW,faw,Vita,vita,Vita,vita,2006,2012
+1739,Ferrari,ferrari,12Cilindri,12cilindri,12Cilindri,12cilindri,2024,
+1740,Ferrari,ferrari,12Cilindri Spider,12cilindri-spider,12Cilindri Spider,12cilindri-spider,2024,
+1741,Ferrari,ferrari,296,296,296 GTS,296-gts,2022,
+1742,Ferrari,ferrari,296,296,296 GT3,296-gt3,2022,
+1743,Ferrari,ferrari,296,296,296 GTB,296-gtb,2022,
+1744,Ferrari,ferrari,348,348,348 GT,348-gt,1993,1994
+1745,Ferrari,ferrari,348,348,348 Spider,348-spider,1993,1995
+1747,Ferrari,ferrari,360,360,360 Modena,360-modena,1999,2005
+1746,Ferrari,ferrari,360,360,360 Spider,360-spider,2000,2005
+1748,Ferrari,ferrari,456,456,456,456,1992,1997
+1749,Ferrari,ferrari,456,456,456 M,456-m,1998,2003
+1751,Ferrari,ferrari,458,458,458 Italia,458-italia,2009,2015
+1750,Ferrari,ferrari,458,458,458 Speciale,458-speciale,2013,2016
+1752,Ferrari,ferrari,488,488,488 GTB,488-gtb,2015,2020
+1754,Ferrari,ferrari,488,488,488 Spider,488-spider,2016,2020
+1753,Ferrari,ferrari,488,488,488 Pista Spider,488-pista-spider,2018,2020
+1755,Ferrari,ferrari,488,488,488 Pista,488-pista,2018,2020
+1756,Ferrari,ferrari,512,512,512 TR,512-tr,1991,2004
+1758,Ferrari,ferrari,550,550,550 Maranello,550-maranello,1996,2001
+1757,Ferrari,ferrari,550,550,550 Barchetta Pininfarina,550-barchetta-pininfarina,2000,2002
+1759,Ferrari,ferrari,575 M,575-m,575 M Maranello,575-m-maranello,2002,2006
+1760,Ferrari,ferrari,575 M,575-m,575 M Superamerica,575-m-superamerica,2005,2006
+1761,Ferrari,ferrari,599 GTB Fiorano,599-gtb-fiorano,599 GTB Fiorano,599-gtb-fiorano,2006,2012
+1762,Ferrari,ferrari,599 GTO,599-gto,599 GTO,599-gto,2010,2012
+1763,Ferrari,ferrari,612,612,612 Scaglietti,612-scaglietti,2004,2011
+1765,Ferrari,ferrari,812,812,812 Superfast,812-superfast,2017,2023
+1764,Ferrari,ferrari,812,812,812 GTS,812-gts,2019,2023
+1766,Ferrari,ferrari,California,california,California,california,2008,2014
+1767,Ferrari,ferrari,California T,california-t,California T,california-t,2014,2017
+1768,Ferrari,ferrari,Challenge Stradale,challenge-stradale,Challenge Stradale,challenge-stradale,2003,2003
+1769,Ferrari,ferrari,Enzo,enzo,Enzo,enzo,2002,2004
+1770,Ferrari,ferrari,F12,f12,F12 Berlinetta,f12-berlinetta,2012,2017
+1771,Ferrari,ferrari,F355,f355,F355 Spider,f355-spider,1994,1999
+1772,Ferrari,ferrari,F355,f355,F355 Berlinetta,f355-berlinetta,1994,1999
+1773,Ferrari,ferrari,F355,f355,F355 GTS,f355-gts,1994,1999
+1774,Ferrari,ferrari,F430,f430,F430,f430,2004,2009
+1776,Ferrari,ferrari,F430,f430,F430 Spider,f430-spider,2005,2009
+1775,Ferrari,ferrari,F430,f430,F430 Challenge,f430-challenge,2007,2010
+1777,Ferrari,ferrari,F50,f50,F50,f50,1995,1997
+1778,Ferrari,ferrari,F512 M,f512-m,F512 M,f512-m,1994,1996
+1779,Ferrari,ferrari,F8 Spider,f8-spider,F8 Spider,f8-spider,2019,2023
+1780,Ferrari,ferrari,F8 Tributo,f8-tributo,F8 Tributo,f8-tributo,2019,2023
+1781,Ferrari,ferrari,FF,ff,FF,ff,2011,2017
+1782,Ferrari,ferrari,GTC4 Lusso,gtc4-lusso,GTC4 Lusso,gtc4-lusso,2016,2020
+1783,Ferrari,ferrari,LaFerrari,laferrari,LaFerrari,laferrari,2013,2015
+1784,Ferrari,ferrari,Portofino,portofino,Portofino,portofino,2017,2021
+1785,Ferrari,ferrari,Portofino M,portofino-m,Portofino M,portofino-m,2020,2023
+1786,Ferrari,ferrari,Roma,roma,Roma,roma,2020,
+1787,Ferrari,ferrari,Roma Spider,roma-spider,Roma Spider,roma-spider,2023,
+1788,Ferrari,ferrari,SF90 Spider,sf90-spider,SF90 Spider,sf90-spider,2020,
+1789,Ferrari,ferrari,SF90 Stradale,sf90-stradale,SF90 Stradale,sf90-stradale,2019,
+1790,Fiat,fiat,124 Spider,124-spider,124 Spider,124-spider,2015,2020
+1791,Fiat,fiat,500,500,500,500,2007,
+1792,Fiat,fiat,500,500,500e (New 500),500e-new-500,2021,
+1793,Fiat,fiat,500L,500l,500L,500l,2012,2022
+1794,Fiat,fiat,500X,500x,500X,500x,2014,
+1795,Fiat,fiat,595,595,595,595,2022,
+1796,Fiat,fiat,600e,600e,600e,600e,2023,
+1797,Fiat,fiat,695,695,695,695,2023,
+1798,Fiat,fiat,Albea,albea,Albea,albea,2002,2012
+1799,Fiat,fiat,Argo,argo,Argo,argo,2017,
+1800,Fiat,fiat,Brava,brava,Brava,brava,1995,2003
+1801,Fiat,fiat,Bravo,bravo,Bravo,bravo,1995,2001
+1802,Fiat,fiat,Bravo,bravo,Bravo II,bravo-ii,2007,2016
+1803,Fiat,fiat,Coupe,coupe,Coupe,coupe,1993,2001
+1804,Fiat,fiat,Croma,croma,Croma,croma,2005,2011
+1805,Fiat,fiat,Doblo,doblo,Doblo,doblo,2001,2010
+1806,Fiat,fiat,Doblo,doblo,Doblo II,doblo-ii,2010,
+1807,Fiat,fiat,Ducato,ducato,Ducato,ducato,2006,
+1808,Fiat,fiat,E-Doblo,e-doblo,E-Doblo,e-doblo,2022,
+1809,Fiat,fiat,E-Ulysse,e-ulysse,E-Ulysse,e-ulysse,2022,
+1810,Fiat,fiat,Egea,egea,Egea,egea,2015,
+1811,Fiat,fiat,Freemont,freemont,Freemont,freemont,2011,2016
+1812,Fiat,fiat,Grande Panda,grande-panda,Grande Panda,grande-panda,2025,
+1813,Fiat,fiat,Grande Punto,grande-punto,Grande Punto,grande-punto,2005,2009
+1814,Fiat,fiat,Idea,idea,Idea,idea,2004,2016
+1815,Fiat,fiat,Linea,linea,Linea,linea,2007,2015
+1816,Fiat,fiat,Marea,marea,Marea,marea,1996,2006
+1817,Fiat,fiat,Multipla,multipla,Multipla,multipla,1998,2010
+1818,Fiat,fiat,Palio,palio,Palio,palio,1996,2003
+1819,Fiat,fiat,Palio,palio,Palio II,palio-ii,2010,2017
+1820,Fiat,fiat,Panda,panda,Panda,panda,2003,2012
+1821,Fiat,fiat,Panda,panda,Panda III,panda-iii,2012,
+1822,Fiat,fiat,Panda 4x4,panda-4x4,Panda 4x4,panda-4x4,2003,2012
+1823,Fiat,fiat,Panda Cross,panda-cross,Panda Cross II,panda-cross-ii,2014,
+1824,Fiat,fiat,Pulse,pulse,Pulse,pulse,2021,
+1825,Fiat,fiat,Punto,punto,Punto,punto,1999,2008
+1827,Fiat,fiat,Punto,punto,Punto III Evo,punto-iii-evo,2009,2012
+1826,Fiat,fiat,Punto,punto,Punto III,punto-iii,2012,2018
+1828,Fiat,fiat,Qubo,qubo,Qubo,qubo,2008,2021
+1829,Fiat,fiat,Sedici,sedici,Sedici,sedici,2005,2014
+1830,Fiat,fiat,Siena,siena,Siena II,siena-ii,2014,2021
+1831,Fiat,fiat,Stilo,stilo,Stilo,stilo,2001,2010
+1832,Fiat,fiat,Strada,strada,Strada V,strada-v,2014,
+1833,Fiat,fiat,Tipo,tipo,Tipo,tipo,2015,
+1834,Fiat,fiat,Ulysse,ulysse,Ulysse,ulysse,2002,2010
+1835,Fiat,fiat,Ulysse,ulysse,Ulysse III,ulysse-iii,2022,
+1836,Fisker,fisker,Karma,karma,Karma,karma,2011,2012
+1837,Fisker,fisker,Ocean,ocean,Ocean,ocean,2022,
+1838,Ford,ford,B-Max,b-max,B-Max,b-max,2012,2017
+1839,Ford,ford,Bronco,bronco,Bronco VI (U725),bronco-vi-u725,2021,
+1840,Ford,ford,Bronco Sport,bronco-sport,Bronco Sport,bronco-sport,2021,
+1841,Ford,ford,C-Max,c-max,C-Max,c-max,2003,2010
+1842,Ford,ford,C-Max,c-max,C-Max II,c-max-ii,2010,2019
+1843,Ford,ford,Capri EV,capri-ev,Capri EV,capri-ev,2024,
+1844,Ford,ford,Cougar,cougar,Cougar,cougar,1998,2004
+1845,Ford,ford,Crown Victoria,crown-victoria,Crown Victoria,crown-victoria,1999,2011
+1846,Ford,ford,EcoSport,ecosport,EcoSport,ecosport,2003,2012
+1847,Ford,ford,EcoSport,ecosport,EcoSport II,ecosport-ii,2012,
+1848,Ford,ford,Edge,edge,Edge,edge,2007,2014
+1849,Ford,ford,Edge,edge,Edge II (CD4),edge-ii-cd4,2014,
+1850,Ford,ford,Endura,endura,Endura,endura,2018,2021
+1851,Ford,ford,Equator,equator,Equator,equator,2021,
+1852,Ford,ford,Escape,escape,Escape,escape,2001,2006
+1853,Ford,ford,Escape,escape,Escape II,escape-ii,2007,2012
+1854,Ford,ford,Escape,escape,Escape III,escape-iii,2012,2019
+1855,Ford,ford,Escape,escape,Escape IV,escape-iv,2020,
+1856,Ford,ford,Excursion,excursion,Excursion,excursion,1999,2005
+1857,Ford,ford,Expedition,expedition,Expedition,expedition,1998,2002
+1858,Ford,ford,Expedition,expedition,Expedition II,expedition-ii,2003,2006
+1859,Ford,ford,Expedition,expedition,Expedition III,expedition-iii,2007,2017
+1860,Ford,ford,Expedition,expedition,Expedition IV (U553),expedition-iv-u553,2018,
+1861,Ford,ford,Explorer,explorer,Explorer,explorer,1995,2007
+1862,Ford,ford,Explorer,explorer,Explorer IV (U251),explorer-iv-u251,2006,2010
+1863,Ford,ford,Explorer,explorer,Explorer V (U502),explorer-v-u502,2011,2019
+1864,Ford,ford,Explorer,explorer,Explorer VI (U625),explorer-vi-u625,2020,
+1865,Ford,ford,Explorer EV,explorer-ev,Explorer EV,explorer-ev,2024,
+1866,Ford,ford,Explorer Sport Trac,explorer-sport-trac,Explorer Sport Trac II,explorer-sport-trac-ii,2007,2010
+1867,Ford,ford,F-150,f-150,F-150,f-150,1992,1996
+1868,Ford,ford,F-150,f-150,F-150 X,f-150-x,1997,2004
+1869,Ford,ford,F-150,f-150,F-150 XI,f-150-xi,2004,2008
+1870,Ford,ford,F-150,f-150,F-150 XII,f-150-xii,2009,2014
+1871,Ford,ford,F-150,f-150,F-150 XIII,f-150-xiii,2015,2020
+1872,Ford,ford,F-150,f-150,F-150 XIV,f-150-xiv,2020,
+1873,Ford,ford,F-150 Lightning,f-150-lightning,F-150 Lightning,f-150-lightning,2022,
+1874,Ford,ford,F-250,f-250,F-250 Super Duty III,f-250-super-duty-iii,2011,2016
+1875,Ford,ford,F-250,f-250,F-250 Super Duty IV,f-250-super-duty-iv,2017,
+1876,Ford,ford,F-350,f-350,F-350 Super Duty IV,f-350-super-duty-iv,2017,
+1878,Ford,ford,Falcon,falcon,Falcon (BF),falcon-bf,2005,2010
+1877,Ford,ford,Falcon,falcon,Falcon (FG),falcon-fg,2008,2014
+1879,Ford,ford,Falcon,falcon,Falcon (FG X),falcon-fg-x,2014,2017
+1880,Ford,ford,Fiesta,fiesta,Fiesta,fiesta,2002,2008
+1881,Ford,ford,Fiesta,fiesta,Fiesta VI,fiesta-vi,2008,2017
+1882,Ford,ford,Fiesta,fiesta,Fiesta VII,fiesta-vii,2017,
+1883,Ford,ford,Fiesta Active,fiesta-active,Fiesta Active,fiesta-active,2018,
+1884,Ford,ford,Five Hundred,five-hundred,Five Hundred,five-hundred,2005,2007
+1885,Ford,ford,Flex,flex,Flex,flex,2008,2019
+1886,Ford,ford,Focus,focus,Focus,focus,1998,2004
+1887,Ford,ford,Focus,focus,Focus II,focus-ii,2005,2010
+1888,Ford,ford,Focus,focus,Focus III,focus-iii,2011,2018
+1889,Ford,ford,Focus,focus,Focus IV,focus-iv,2018,
+1890,Ford,ford,Focus Active,focus-active,Focus Active,focus-active,2018,
+1891,Ford,ford,Focus Electric,focus-electric,Focus Electric,focus-electric,2012,2018
+1892,Ford,ford,Freestar,freestar,Freestar,freestar,2003,2009
+1893,Ford,ford,Freestyle,freestyle,Freestyle,freestyle,2004,2007
+1894,Ford,ford,Fusion,fusion,Fusion,fusion,2002,2012
+1898,Ford,ford,GT,gt,GT,gt,2005,2007
+1899,Ford,ford,GT,gt,GT II,gt-ii,2016,2020
+1895,Ford,ford,Galaxy,galaxy,Galaxy,galaxy,1995,2005
+1896,Ford,ford,Galaxy,galaxy,Galaxy II,galaxy-ii,2006,2015
+1897,Ford,ford,Galaxy,galaxy,Galaxy III,galaxy-iii,2015,
+1900,Ford,ford,Ka,ka,Ka,ka,2003,2008
+1901,Ford,ford,Ka,ka,Ka II,ka-ii,2008,2015
+1902,Ford,ford,Ka,ka,Ka III,ka-iii,2015,2021
+1903,Ford,ford,Kuga,kuga,Kuga,kuga,2008,2012
+1904,Ford,ford,Kuga,kuga,Kuga II,kuga-ii,2012,2019
+1905,Ford,ford,Kuga,kuga,Kuga III,kuga-iii,2020,
+1906,Ford,ford,Maverick,maverick,Maverick,maverick,1992,2009
+1907,Ford,ford,Mondeo,mondeo,Mondeo,mondeo,2000,2014
+1908,Ford,ford,Mondeo,mondeo,Mondeo V,mondeo-v,2014,
+1909,Ford,ford,Mustang,mustang,Mustang,mustang,1995,2007
+1910,Ford,ford,Mustang,mustang,Mustang V,mustang-v,2006,2014
+1911,Ford,ford,Mustang,mustang,Mustang VI,mustang-vi,2014,
+1912,Ford,ford,Mustang Mach-E,mustang-mach-e,Mustang Mach-E,mustang-mach-e,2020,
+1913,Ford,ford,Mustang Shelby GT350,mustang-shelby-gt350,Mustang Shelby GT350 III,mustang-shelby-gt350-iii,2016,
+1914,Ford,ford,Mustang Shelby GT500,mustang-shelby-gt500,Mustang Shelby GT500 III,mustang-shelby-gt500-iii,2020,
+1915,Ford,ford,Puma,puma,Puma,puma,1997,2004
+1916,Ford,ford,Puma,puma,Puma II,puma-ii,2019,
+1917,Ford,ford,Ranger,ranger,Ranger,ranger,2006,2011
+1918,Ford,ford,Ranger,ranger,Ranger III,ranger-iii,2011,2020
+1919,Ford,ford,Ranger,ranger,Ranger IV,ranger-iv,2019,
+1920,Ford,ford,Ranger,ranger,Ranger V,ranger-v,2022,
+1921,Ford,ford,S-Max,s-max,S-Max,s-max,2006,2015
+1922,Ford,ford,S-Max,s-max,S-Max II,s-max-ii,2015,
+1923,Ford,ford,Taurus,taurus,Taurus,taurus,2000,2007
+1924,Ford,ford,Taurus,taurus,Taurus V,taurus-v,2008,2009
+1925,Ford,ford,Taurus,taurus,Taurus VI,taurus-vi,2010,
+1926,Ford,ford,Taurus X,taurus-x,Taurus X,taurus-x,2007,2009
+1927,Ford,ford,Thunderbird,thunderbird,Thunderbird,thunderbird,2000,2006
+1928,Ford,ford,Tourneo Connect,tourneo-connect,Tourneo Connect,tourneo-connect,2002,2013
+1929,Ford,ford,Tourneo Connect,tourneo-connect,Tourneo Connect II,tourneo-connect-ii,2013,
+1930,Ford,ford,Transit,transit,Transit,transit,2001,2014
+1931,Ford,ford,Transit,transit,Transit IV,transit-iv,2013,
+1932,Ford,ford,Transit Connect,transit-connect,Transit Connect,transit-connect,2002,2013
+1933,Ford,ford,Transit Connect,transit-connect,Transit Connect II,transit-connect-ii,2013,
+1934,Foton,foton,Sauvana,sauvana,Sauvana,sauvana,2015,2020
+1935,Foton,foton,Toano,toano,Toano,toano,2015,
+1936,Foton,foton,Tunland G7,tunland-g7,Tunland G7,tunland-g7,2022,
+1937,Foton,foton,Tunland V7,tunland-v7,Tunland V7,tunland-v7,2024,
+1938,Foton,foton,Tunland V9,tunland-v9,Tunland V9,tunland-v9,2024,
+1939,GAC,gac,GM8,gm8,GM8 / GN8,gm8-gn8,2018,2023
+1940,GAC,gac,GN8,gn8,GN8,gn8,2020,
+1941,GAC,gac,GS3,gs3,GS3 II,gs3-ii,2023,
+1942,GAC,gac,GS5,gs5,GS5,gs5,2011,2017
+1943,GAC,gac,GS5,gs5,GS5 II,gs5-ii,2018,
+1944,GAC,gac,GS8,gs8,GS8,gs8,2017,2023
+1945,GAC,gac,GS8,gs8,GS8 II,gs8-ii,2021,
+1946,GAZ,gaz,3102,3102,3102,3102,1997,2009
+1947,GAZ,gaz,31105,31105,31105,31105,1997,2009
+1948,GAZ,gaz,Gazelle,gazelle,Gazelle,gazelle,1994,2010
+1949,GAZ,gaz,Gazelle Business,gazelle-business,Gazelle Business,gazelle-business,2010,
+1950,GAZ,gaz,Gazelle City,gazelle-city,Gazelle City,gazelle-city,2020,
+1952,GAZ,gaz,Gazelle NN,gazelle-nn,Gazelle NN,gazelle-nn,2019,
+1951,GAZ,gaz,Gazelle Next,gazelle-next,Gazelle Next,gazelle-next,2013,
+1953,GAZ,gaz,Siber,siber,Siber,siber,2008,2010
+1954,GAZ,gaz,Sobol,sobol,Sobol,sobol,2002,
+1955,GAZ,gaz,Sobol NN,sobol-nn,Sobol NN,sobol-nn,2023,
+1988,GMC,gmc,Acadia,acadia,Acadia,acadia,2007,2016
+1989,GMC,gmc,Acadia,acadia,Acadia II,acadia-ii,2017,
+1990,GMC,gmc,Canyon,canyon,Canyon,canyon,2004,2014
+1991,GMC,gmc,Canyon,canyon,Canyon II,canyon-ii,2014,2022
+1992,GMC,gmc,Canyon,canyon,Canyon III,canyon-iii,2023,
+1993,GMC,gmc,Envoy,envoy,Envoy,envoy,2001,2009
+1994,GMC,gmc,Hummer EV,hummer-ev,Hummer EV,hummer-ev,2022,
+1995,GMC,gmc,Sierra 1500,sierra-1500,Sierra 1500 (GMT800),sierra-1500-gmt800,1999,2006
+1996,GMC,gmc,Sierra 1500,sierra-1500,Sierra 1500 (GMT900),sierra-1500-gmt900,2007,2013
+1997,GMC,gmc,Sierra 1500,sierra-1500,Sierra 1500 (GMTK2),sierra-1500-gmtk2,2014,2018
+1998,GMC,gmc,Sierra 1500,sierra-1500,Sierra 1500 (GMTT1),sierra-1500-gmtt1,2019,
+1999,GMC,gmc,Sierra 2500,sierra-2500,Sierra 2500 (GMT800),sierra-2500-gmt800,1999,2006
+2000,GMC,gmc,Sierra 2500,sierra-2500,Sierra 2500 II (GMT900),sierra-2500-ii-gmt900,2007,2013
+2001,GMC,gmc,Sierra 2500,sierra-2500,Sierra 2500 III (GMTK2),sierra-2500-iii-gmtk2,2014,2019
+2002,GMC,gmc,Sierra 2500,sierra-2500,Sierra 2500 IV (GMT T1XX),sierra-2500-iv-gmt-t1xx,2020,
+2003,GMC,gmc,Sierra 3500,sierra-3500,Sierra 3500 IV (GMT T1XX),sierra-3500-iv-gmt-t1xx,2020,
+2004,GMC,gmc,Terrain,terrain,Terrain,terrain,2010,2017
+2005,GMC,gmc,Terrain,terrain,Terrain II,terrain-ii,2017,
+2006,GMC,gmc,Terrain,terrain,Terrain III,terrain-iii,2025,
+2007,GMC,gmc,Yukon,yukon,Yukon,yukon,2000,2014
+2008,GMC,gmc,Yukon,yukon,Yukon IV,yukon-iv,2014,2020
+2009,GMC,gmc,Yukon,yukon,Yukon V,yukon-v,2021,
+1956,Geely,geely,Atlas,atlas,Atlas,atlas,2018,2022
+1957,Geely,geely,Atlas,atlas,Atlas II,atlas-ii,2023,
+1958,Geely,geely,Atlas Pro,atlas-pro,Atlas Pro,atlas-pro,2021,
+1959,Geely,geely,Azkarra,azkarra,Azkarra,azkarra,2019,
+1960,Geely,geely,Belgee X50,belgee-x50,Belgee X50,belgee-x50,2023,
+1961,Geely,geely,Cityray,cityray,Cityray,cityray,2024,
+1962,Geely,geely,Coolray,coolray,Coolray SX11,coolray-sx11,2018,
+1969,Geely,geely,EX5,ex5,EX5,ex5,2025,
+1963,Geely,geely,Emgrand,emgrand,Emgrand IV,emgrand-iv,2021,
+1964,Geely,geely,Emgrand 7,emgrand-7,Emgrand 7,emgrand-7,2016,2022
+1965,Geely,geely,Emgrand EC7,emgrand-ec7,Emgrand EC7,emgrand-ec7,2009,2017
+1966,Geely,geely,Emgrand GS,emgrand-gs,Emgrand GS,emgrand-gs,2016,2022
+1967,Geely,geely,Emgrand GSe,emgrand-gse,Emgrand GSe,emgrand-gse,2018,2022
+1968,Geely,geely,Emgrand X7,emgrand-x7,Emgrand X7,emgrand-x7,2011,2021
+1970,Geely,geely,GC9,gc9,GC9,gc9,2015,2019
+1971,Geely,geely,Geometry C,geometry-c,Geometry C,geometry-c,2019,
+1972,Geely,geely,GС6,g-6,GС6,g-6,2014,2016
+1973,Geely,geely,MK,mk,MK,mk,2008,2019
+1974,Geely,geely,Monjaro,monjaro,Monjaro,monjaro,2021,
+1975,Geely,geely,Okavango,okavango,Okavango,okavango,2020,
+1976,Geely,geely,Otaka,otaka,Otaka,otaka,2006,2009
+1977,Geely,geely,Preface,preface,Preface,preface,2020,
+1978,Geely,geely,Tugella,tugella,Tugella,tugella,2019,
+1979,Geely,geely,Vision,vision,Vision,vision,2006,2013
+1980,Genesis,genesis,G70,g70,G70,g70,2018,
+1981,Genesis,genesis,G80,g80,G80,g80,2017,2020
+1982,Genesis,genesis,G80,g80,G80 II (RG3),g80-ii-rg3,2020,
+1983,Genesis,genesis,G90,g90,G90,g90,2016,2022
+1984,Genesis,genesis,G90,g90,G90 II,g90-ii,2022,
+1985,Genesis,genesis,GV60,gv60,GV60,gv60,2021,
+1986,Genesis,genesis,GV70,gv70,GV70,gv70,2020,
+1987,Genesis,genesis,GV80,gv80,GV80,gv80,2020,
+2010,Great Wall,great-wall,Cowry,cowry,Cowry,cowry,2007,2014
+2011,Great Wall,great-wall,Deer,deer,Deer,deer,2003,2013
+2012,Great Wall,great-wall,Hover,hover,Hover,hover,2005,2010
+2013,Great Wall,great-wall,Hover,hover,Hover H5,hover-h5,2011,2020
+2014,Great Wall,great-wall,Hover,hover,Hover H6,hover-h6,2011,2016
+2015,Great Wall,great-wall,Hover M2,hover-m2,Hover M2,hover-m2,2010,2014
+2016,Great Wall,great-wall,M4,m4,M4,m4,2012,2020
+2017,Great Wall,great-wall,Pegasus,pegasus,Pegasus,pegasus,2005,2007
+2018,Great Wall,great-wall,Peri,peri,Peri,peri,2007,2015
+2019,Great Wall,great-wall,Poer,poer,Poer,poer,2020,
+2020,Great Wall,great-wall,Poer King Kong,poer-king-kong,Poer King Kong,poer-king-kong,2022,
+2021,Great Wall,great-wall,Safe,safe,Safe,safe,2002,2010
+2022,Great Wall,great-wall,Sailor,sailor,Sailor,sailor,2004,2012
+2023,Great Wall,great-wall,Sing,sing,Sing,sing,2004,2012
+2024,Great Wall,great-wall,Socool,socool,Socool,socool,2004,2012
+2025,Great Wall,great-wall,Wingle,wingle,Wingle,wingle,2008,2012
+2027,Great Wall,great-wall,Wingle,wingle,Wingle 5,wingle-5,2011,2021
+2026,Great Wall,great-wall,Wingle,wingle,Wingle 6,wingle-6,2014,2017
+2028,Great Wall,great-wall,Wingle 7,wingle-7,Wingle 7,wingle-7,2018,2021
+2029,Haima,haima,7X,7x,7X,7x,2020,
+2030,Haima,haima,M3,m3,M3,m3,2013,2022
+2031,Haval,haval,Cool Dog,cool-dog,Cool Dog,cool-dog,2022,
+2032,Haval,haval,Dargo,dargo,Dargo,dargo,2020,
+2033,Haval,haval,Dargo X,dargo-x,Dargo X,dargo-x,2023,
+2034,Haval,haval,F7,f7,F7,f7,2018,2024
+2035,Haval,haval,F7,f7,F7 II,f7-ii,2024,
+2036,Haval,haval,F7x,f7x,F7x,f7x,2019,
+2037,Haval,haval,H3,h3,H3,h3,2024,
+2038,Haval,haval,H4,h4,H4,h4,2018,2021
+2039,Haval,haval,H5,h5,H5,h5,2020,
+2040,Haval,haval,H6,h6,H6 II,h6-ii,2017,2021
+2041,Haval,haval,H6,h6,H6 III,h6-iii,2020,
+2042,Haval,haval,H7,h7,H7 II,h7-ii,2024,
+2043,Haval,haval,H9,h9,H9,h9,2015,2024
+2044,Haval,haval,H9,h9,H9 II,h9-ii,2024,
+2045,Haval,haval,Jolion,jolion,Jolion,jolion,2021,
+2046,Haval,haval,M6,m6,M6,m6,2017,2021
+2047,Haval,haval,M6,m6,M6 II,m6-ii,2022,
+2048,Haval,haval,M6 Plus,m6-plus,M6 Plus,m6-plus,2021,
+2049,Holden,holden,Colorado,colorado,Colorado II,colorado-ii,2016,2021
+2050,Holden,holden,Commodore,commodore,Commodore III (VZ),commodore-iii-vz,2004,2007
+2052,Holden,holden,Commodore,commodore,Commodore IV (VE),commodore-iv-ve,2006,2013
+2051,Holden,holden,Commodore,commodore,Commodore IV (VF),commodore-iv-vf,2013,2017
+2053,Holden,holden,Corvette C8,corvette-c8,Corvette C8,corvette-c8,2020,2021
+2054,Honda,honda,Accord,accord,Accord,accord,1998,2012
+2055,Honda,honda,Accord,accord,Accord IX,accord-ix,2012,2018
+2056,Honda,honda,Accord,accord,Accord X,accord-x,2017,2024
+2057,Honda,honda,Accord,accord,Accord XI,accord-xi,2022,
+2058,Honda,honda,Amaze,amaze,Amaze,amaze,2011,2018
+2059,Honda,honda,Amaze,amaze,Amaze II,amaze-ii,2018,2024
+2069,Honda,honda,CR-V,cr-v,CR-V,cr-v,1995,2006
+2070,Honda,honda,CR-V,cr-v,CR-V III (RE),cr-v-iii-re,2007,2011
+2071,Honda,honda,CR-V,cr-v,CR-V IV (RM),cr-v-iv-rm,2012,2018
+2072,Honda,honda,CR-V,cr-v,CR-V V (RW),cr-v-v-rw,2017,2023
+2073,Honda,honda,CR-V,cr-v,CR-V VI,cr-v-vi,2022,
+2074,Honda,honda,CR-Z,cr-z,CR-Z (ZF1),cr-z-zf1,2010,2016
+2060,Honda,honda,City,city,City VI,city-vi,2014,2022
+2061,Honda,honda,City,city,City VII (GN),city-vii-gn,2019,
+2062,Honda,honda,Civic,civic,Civic,civic,2001,2010
+2063,Honda,honda,Civic,civic,"Civic IX (FB, FG)",civic-ix-fb-fg,2011,2015
+2064,Honda,honda,Civic,civic,Civic X (FC),civic-x-fc,2016,2022
+2065,Honda,honda,Civic,civic,Civic XI,civic-xi,2022,
+2066,Honda,honda,Civic Type R,civic-type-r,Civic Type R IV (FK2),civic-type-r-iv-fk2,2015,2017
+2067,Honda,honda,Civic Type R,civic-type-r,Civic Type R V (FK8),civic-type-r-v-fk8,2017,2021
+2068,Honda,honda,Civic Type R,civic-type-r,Civic Type R VI (FL5),civic-type-r-vi-fl5,2022,
+2075,Honda,honda,Crosstour,crosstour,Crosstour,crosstour,2010,2015
+2078,Honda,honda,Edix,edix,Edix,edix,2004,2009
+2079,Honda,honda,Element,element,Element,element,2003,2011
+2083,Honda,honda,FR-V,fr-v,FR-V,fr-v,2004,2009
+2080,Honda,honda,Fit,fit,Fit,fit,2001,2007
+2081,Honda,honda,Fit,fit,Fit II (GE8),fit-ii-ge8,2007,2014
+2082,Honda,honda,Fit,fit,Fit III (GK5),fit-iii-gk5,2013,2022
+2084,Honda,honda,HR-V,hr-v,HR-V I (GH),hr-v-i-gh,1998,2006
+2085,Honda,honda,HR-V,hr-v,HR-V II (GJ),hr-v-ii-gj,2014,2022
+2086,Honda,honda,Insight,insight,Insight,insight,1999,2006
+2087,Honda,honda,Insight,insight,Insight II (ZE2),insight-ii-ze2,2009,2014
+2088,Honda,honda,Insight,insight,Insight III (ZE4),insight-iii-ze4,2018,2022
+2089,Honda,honda,Integra,integra,Integra,integra,2001,2006
+2090,Honda,honda,Jade,jade,Jade,jade,2013,2020
+2091,Honda,honda,Jazz,jazz,Jazz,jazz,2001,2008
+2092,Honda,honda,Jazz,jazz,Jazz II (GE),jazz-ii-ge,2007,2014
+2093,Honda,honda,Jazz,jazz,Jazz III (GK),jazz-iii-gk,2014,2019
+2094,Honda,honda,Jazz,jazz,Jazz IV (GR),jazz-iv-gr,2020,
+2095,Honda,honda,Jazz Crosstar,jazz-crosstar,Jazz Crosstar,jazz-crosstar,2020,
+2096,Honda,honda,Legend,legend,Legend,legend,2006,2012
+2097,Honda,honda,Legend,legend,Legend V (KC),legend-v-kc,2013,2021
+2098,Honda,honda,Odyssey,odyssey,Odyssey,odyssey,1999,2008
+2099,Honda,honda,Odyssey,odyssey,Odyssey IV (RB3-RB4),odyssey-iv-rb3-rb4,2008,2013
+2100,Honda,honda,Odyssey,odyssey,Odyssey V (RC1-RC2),odyssey-v-rc1-rc2,2013,2017
+2101,Honda,honda,Passport,passport,Passport III,passport-iii,2019,
+2102,Honda,honda,Pilot,pilot,Pilot,pilot,2002,2008
+2103,Honda,honda,Pilot,pilot,Pilot II,pilot-ii,2008,2015
+2104,Honda,honda,Pilot,pilot,Pilot III,pilot-iii,2015,2022
+2105,Honda,honda,Pilot,pilot,Pilot IV,pilot-iv,2022,
+2106,Honda,honda,Prelude,prelude,Prelude,prelude,1996,2001
+2107,Honda,honda,Ridgeline,ridgeline,Ridgeline,ridgeline,2005,2014
+2108,Honda,honda,Ridgeline,ridgeline,Ridgeline II,ridgeline-ii,2016,
+2109,Honda,honda,S2000,s2000,S2000,s2000,1999,2009
+2110,Honda,honda,Shuttle,shuttle,Shuttle,shuttle,1994,2002
+2111,Honda,honda,Stepwgn,stepwgn,Stepwgn VI (RP6-8),stepwgn-vi-rp6-8,2022,
+2112,Honda,honda,Stream,stream,Stream,stream,2001,2007
+2113,Honda,honda,Stream,stream,Stream II,stream-ii,2008,2015
+2114,Honda,honda,UR-V,ur-v,UR-V,ur-v,2017,
+2116,Honda,honda,Vezel,vezel,Vezel,vezel,2013,2022
+2115,Honda,honda,Vezel,vezel,Vezel II,vezel-ii,2021,
+2117,Honda,honda,ZR-V,zr-v,ZR-V,zr-v,2022,
+2076,Honda,honda,e,e,e,e,2020,
+2077,Honda,honda,e-Ny1,e-ny1,e-Ny1,e-ny1,2023,
+2118,Hongqi,hongqi,E-HS9,e-hs9,E-HS9,e-hs9,2020,
+2119,Hongqi,hongqi,H5,h5,H5 II,h5-ii,2022,
+2120,Hongqi,hongqi,H9,h9,H9,h9,2020,
+2121,Hongqi,hongqi,HS3,hs3,HS3,hs3,2023,
+2122,Hongqi,hongqi,HS5,hs5,HS5,hs5,2019,
+2123,Hummer,hummer,H1,h1,H1,h1,1992,2006
+2124,Hummer,hummer,H2,h2,H2,h2,2003,2010
+2125,Hummer,hummer,H3,h3,H3,h3,2005,2010
+2126,Hyundai,hyundai,Accent,accent,Accent,accent,2000,2005
+2127,Hyundai,hyundai,Accent,accent,Accent III (MC),accent-iii-mc,2005,2011
+2128,Hyundai,hyundai,Accent,accent,Accent IV (RB),accent-iv-rb,2010,2018
+2129,Hyundai,hyundai,Accent,accent,Accent V,accent-v,2017,
+2130,Hyundai,hyundai,Atos Prime,atos-prime,Atos Prime,atos-prime,1999,2014
+2131,Hyundai,hyundai,Aura,aura,Aura,aura,2020,
+2132,Hyundai,hyundai,Azera,azera,Azera,azera,2006,2011
+2133,Hyundai,hyundai,Bayon,bayon,Bayon,bayon,2021,
+2134,Hyundai,hyundai,Centennial,centennial,Centennial,centennial,1999,2008
+2135,Hyundai,hyundai,Coupe,coupe,Coupe,coupe,1996,2002
+2136,Hyundai,hyundai,Coupe,coupe,Coupe II (GK),coupe-ii-gk,2002,2009
+2137,Hyundai,hyundai,Creta,creta,Creta (ix25),creta-ix25,2015,
+2138,Hyundai,hyundai,Creta,creta,Creta II,creta-ii,2020,
+2139,Hyundai,hyundai,Creta Grand,creta-grand,Creta Grand,creta-grand,2021,
+2140,Hyundai,hyundai,Elantra,elantra,Elantra,elantra,2000,2010
+2141,Hyundai,hyundai,Elantra,elantra,Elantra IV (HD),elantra-iv-hd,2006,2011
+2142,Hyundai,hyundai,Elantra,elantra,Elantra V (MD),elantra-v-md,2011,2016
+2143,Hyundai,hyundai,Elantra,elantra,Elantra VI (AD),elantra-vi-ad,2016,2022
+2144,Hyundai,hyundai,Elantra,elantra,Elantra VII (CN7),elantra-vii-cn7,2020,
+2145,Hyundai,hyundai,Entourage,entourage,Entourage,entourage,2007,2007
+2146,Hyundai,hyundai,Eon,eon,Eon,eon,2011,2019
+2147,Hyundai,hyundai,Equus,equus,Equus II (VI),equus-ii-vi,2009,2016
+2148,Hyundai,hyundai,Galloper,galloper,Galloper,galloper,1998,2003
+2149,Hyundai,hyundai,Genesis,genesis,Genesis,genesis,2008,2013
+2150,Hyundai,hyundai,Genesis,genesis,Genesis II (DH),genesis-ii-dh,2013,2016
+2151,Hyundai,hyundai,Genesis Coupe,genesis-coupe,Genesis Coupe,genesis-coupe,2008,2016
+2152,Hyundai,hyundai,Getz,getz,Getz,getz,2002,2011
+2153,Hyundai,hyundai,Grandeur,grandeur,Grandeur,grandeur,2005,2011
+2154,Hyundai,hyundai,Grandeur,grandeur,Grandeur V (HG),grandeur-v-hg,2011,2017
+2155,Hyundai,hyundai,H-1,h-1,H-1,h-1,1998,2007
+2156,Hyundai,hyundai,H-1,h-1,H-1 II,h-1-ii,2007,
+2169,Hyundai,hyundai,Ioniq,ioniq,Ioniq,ioniq,2016,
+2170,Hyundai,hyundai,Ioniq 5,ioniq-5,Ioniq 5,ioniq-5,2021,
+2171,Hyundai,hyundai,Ioniq 6,ioniq-6,Ioniq 6,ioniq-6,2022,
+2174,Hyundai,hyundai,Kona,kona,Kona,kona,2017,
+2175,Hyundai,hyundai,Kona,kona,Kona II,kona-ii,2023,
+2176,Hyundai,hyundai,Kona N,kona-n,Kona N,kona-n,2021,
+2177,Hyundai,hyundai,Kusto,kusto,Kusto,kusto,2021,
+2178,Hyundai,hyundai,Matrix,matrix,Matrix,matrix,2001,2007
+2179,Hyundai,hyundai,Mistra,mistra,Mistra II (DU2),mistra-ii-du2,2021,
+2180,Hyundai,hyundai,Nexo,nexo,Nexo,nexo,2018,
+2181,Hyundai,hyundai,Palisade,palisade,Palisade,palisade,2018,
+2182,Hyundai,hyundai,Porter,porter,Porter,porter,1996,
+2183,Hyundai,hyundai,Santa Cruz,santa-cruz,Santa Cruz,santa-cruz,2022,
+2184,Hyundai,hyundai,Santa Fe,santa-fe,Santa Fe,santa-fe,2001,2006
+2185,Hyundai,hyundai,Santa Fe,santa-fe,Santa Fe II,santa-fe-ii,2006,2012
+2186,Hyundai,hyundai,Santa Fe,santa-fe,Santa Fe III (DM),santa-fe-iii-dm,2012,2018
+2187,Hyundai,hyundai,Santa Fe,santa-fe,Santa Fe IV (TM),santa-fe-iv-tm,2018,
+2188,Hyundai,hyundai,Solaris,solaris,Solaris,solaris,2010,2017
+2189,Hyundai,hyundai,Solaris,solaris,Solaris II,solaris-ii,2017,
+2190,Hyundai,hyundai,Sonata,sonata,Sonata,sonata,1998,2012
+2191,Hyundai,hyundai,Sonata,sonata,Sonata V (NF),sonata-v-nf,2004,2009
+2192,Hyundai,hyundai,Sonata,sonata,Sonata VI (YF),sonata-vi-yf,2009,2014
+2193,Hyundai,hyundai,Sonata,sonata,Sonata VII (LF),sonata-vii-lf,2014,2019
+2194,Hyundai,hyundai,Sonata,sonata,Sonata VIII (DN8),sonata-viii-dn8,2019,
+2195,Hyundai,hyundai,Staria,staria,Staria,staria,2021,
+2196,Hyundai,hyundai,Terracan,terracan,Terracan,terracan,2001,2007
+2197,Hyundai,hyundai,Trajet,trajet,Trajet,trajet,2000,2008
+2198,Hyundai,hyundai,Tucson,tucson,Tucson,tucson,2004,2010
+2199,Hyundai,hyundai,Tucson,tucson,Tucson II,tucson-ii,2010,2015
+2200,Hyundai,hyundai,Tucson,tucson,Tucson III,tucson-iii,2015,2020
+2201,Hyundai,hyundai,Tucson,tucson,Tucson IV (NX4),tucson-iv-nx4,2020,
+2202,Hyundai,hyundai,Veloster,veloster,Veloster,veloster,2011,2018
+2203,Hyundai,hyundai,Veloster,veloster,Veloster II (JS),veloster-ii-js,2018,
+2204,Hyundai,hyundai,Venue,venue,Venue,venue,2019,
+2205,Hyundai,hyundai,Veracruz,veracruz,Veracruz (ix55),veracruz-ix55,2007,2015
+2206,Hyundai,hyundai,Verna,verna,Verna,verna,2005,2011
+2208,Hyundai,hyundai,XG,xg,XG,xg,1998,2005
+2207,Hyundai,hyundai,Xcent,xcent,Xcent,xcent,2014,2021
+2157,Hyundai,hyundai,i10,i10,i10 (PA),i10-pa,2008,2013
+2158,Hyundai,hyundai,i10,i10,i10 II (IA),i10-ii-ia,2013,2019
+2159,Hyundai,hyundai,i10,i10,i10 III (AC3),i10-iii-ac3,2019,
+2160,Hyundai,hyundai,i20,i20,i20 (PB),i20-pb,2008,2014
+2161,Hyundai,hyundai,i20,i20,i20 II (GB),i20-ii-gb,2014,2020
+2162,Hyundai,hyundai,i20,i20,i20 III (BC3),i20-iii-bc3,2020,
+2163,Hyundai,hyundai,i20 N,i20-n,i20 N,i20-n,2021,
+2164,Hyundai,hyundai,i30,i30,i30 (FD),i30-fd,2007,2012
+2165,Hyundai,hyundai,i30,i30,i30 II (GD),i30-ii-gd,2012,2017
+2166,Hyundai,hyundai,i30,i30,i30 III (PD),i30-iii-pd,2017,
+2167,Hyundai,hyundai,i30 N,i30-n,i30 N,i30-n,2017,
+2168,Hyundai,hyundai,i40,i40,i40,i40,2011,2019
+2172,Hyundai,hyundai,ix20,ix20,ix20,ix20,2010,2020
+2173,Hyundai,hyundai,ix35,ix35,ix35,ix35,2010,2018
+2209,Infiniti,infiniti,EX,ex,EX,ex,2008,2014
+2210,Infiniti,infiniti,FX,fx,FX,fx,2003,2008
+2211,Infiniti,infiniti,FX,fx,FX II (S51),fx-ii-s51,2008,2014
+2212,Infiniti,infiniti,G,g,G III (V35),g-iii-v35,2003,2008
+2213,Infiniti,infiniti,G,g,G IV (V36),g-iv-v36,2008,2014
+2214,Infiniti,infiniti,I35,i35,I35,i35,2002,2004
+2215,Infiniti,infiniti,JX,jx,JX,jx,2012,2013
+2216,Infiniti,infiniti,M,m,M II (Y34),m-ii-y34,2001,2004
+2217,Infiniti,infiniti,M,m,M III (Y50),m-iii-y50,2005,2010
+2218,Infiniti,infiniti,M,m,M IV (Y51),m-iv-y51,2010,2013
+2219,Infiniti,infiniti,Q30,q30,Q30,q30,2016,2021
+2220,Infiniti,infiniti,Q40,q40,Q40,q40,2014,2015
+2221,Infiniti,infiniti,Q45,q45,Q45,q45,2002,2007
+2222,Infiniti,infiniti,Q50,q50,Q50,q50,2013,
+2223,Infiniti,infiniti,Q60,q60,Q60,q60,2013,2016
+2224,Infiniti,infiniti,Q60,q60,Q60 II (CV37),q60-ii-cv37,2016,2023
+2225,Infiniti,infiniti,Q70,q70,Q70,q70,2013,2021
+2226,Infiniti,infiniti,QX30,qx30,QX30,qx30,2016,2020
+2227,Infiniti,infiniti,QX4,qx4,QX4,qx4,1997,2003
+2228,Infiniti,infiniti,QX50,qx50,QX50,qx50,2013,2018
+2229,Infiniti,infiniti,QX50,qx50,QX50 II (J55),qx50-ii-j55,2018,
+2230,Infiniti,infiniti,QX55,qx55,QX55,qx55,2021,
+2231,Infiniti,infiniti,QX56,qx56,QX56,qx56,2004,2009
+2232,Infiniti,infiniti,QX56,qx56,QX56 II (Z62),qx56-ii-z62,2010,2013
+2233,Infiniti,infiniti,QX60,qx60,QX60,qx60,2013,2021
+2234,Infiniti,infiniti,QX60,qx60,QX60 II,qx60-ii,2021,
+2235,Infiniti,infiniti,QX70,qx70,QX70,qx70,2013,2017
+2236,Infiniti,infiniti,QX80,qx80,QX80,qx80,2013,2024
+2237,Infiniti,infiniti,QX80,qx80,QX80 II,qx80-ii,2024,
+2238,Isuzu,isuzu,Ascender,ascender,Ascender,ascender,2002,2008
+2239,Isuzu,isuzu,Axiom,axiom,Axiom,axiom,2002,2004
+2240,Isuzu,isuzu,D-Max,d-max,D-Max II,d-max-ii,2011,
+2241,Isuzu,isuzu,D-Max,d-max,D-Max III (RG01),d-max-iii-rg01,2019,
+2242,Isuzu,isuzu,D-Max Rodeo,d-max-rodeo,D-Max Rodeo,d-max-rodeo,2007,2007
+2243,Isuzu,isuzu,I280,i280,I280,i280,2005,2006
+2244,Isuzu,isuzu,I290,i290,I290,i290,2007,2007
+2245,Isuzu,isuzu,I350,i350,I350,i350,2005,2006
+2246,Isuzu,isuzu,I370,i370,I370,i370,2007,2007
+2248,Isuzu,isuzu,Rodeo,rodeo,Rodeo,rodeo,1998,2004
+2249,Isuzu,isuzu,Trooper,trooper,Trooper,trooper,1992,2002
+2250,Isuzu,isuzu,VehiCross,vehicross,VehiCross,vehicross,1997,2001
+2247,Isuzu,isuzu,mu-X,mu-x,mu-X II,mu-x-ii,2020,
+2251,Iveco,iveco,Daily,daily,Daily,daily,2006,2011
+2252,Iveco,iveco,Daily,daily,Daily V,daily-v,2011,2014
+2253,Iveco,iveco,Daily,daily,Daily VI,daily-vi,2014,
+2255,Jac,jac,J7,j7,J7,j7,2020,
+2256,Jac,jac,JS3,js3,JS3,js3,2021,
+2257,Jac,jac,JS4,js4,JS4,js4,2021,
+2258,Jac,jac,JS6,js6,JS6,js6,2022,
+2259,Jac,jac,S3,s3,S3,s3,2014,2018
+2260,Jac,jac,S3 Pro,s3-pro,S3 Pro,s3-pro,2020,
+2261,Jac,jac,S5,s5,S5,s5,2013,2017
+2262,Jac,jac,T6,t6,T6,t6,2015,
+2263,Jac,jac,T8,t8,T8,t8,2018,
+2264,Jac,jac,T8 Pro,t8-pro,T8 Pro,t8-pro,2020,
+2265,Jac,jac,T9,t9,T9,t9,2023,
+2254,Jac,jac,iEV7S,iev7s,iEV7S,iev7s,2017,
+2266,Jaecoo,jaecoo,J7,j7,J7,j7,2023,
+2267,Jaecoo,jaecoo,J8,j8,J8,j8,2024,
+2268,Jaguar,jaguar,E-Pace,e-pace,E-Pace,e-pace,2017,
+2269,Jaguar,jaguar,F-Pace,f-pace,F-Pace,f-pace,2015,
+2270,Jaguar,jaguar,F-Type,f-type,F-Type Coupe,f-type-coupe,2013,
+2271,Jaguar,jaguar,F-Type,f-type,F-Type Convertible,f-type-convertible,2013,
+2272,Jaguar,jaguar,I-Pace,i-pace,I-Pace,i-pace,2018,
+2273,Jaguar,jaguar,S-Type,s-type,S-Type,s-type,1998,2008
+2274,Jaguar,jaguar,X-Type,x-type,X-Type,x-type,2001,2009
+2275,Jaguar,jaguar,XE,xe,XE,xe,2015,
+2276,Jaguar,jaguar,XF,xf,XF,xf,2007,2015
+2277,Jaguar,jaguar,XF,xf,XF II (X260),xf-ii-x260,2015,
+2278,Jaguar,jaguar,XJ,xj,XJ,xj,1997,2003
+2279,Jaguar,jaguar,XJ,xj,XJ III (X350/X358),xj-iii-x350-x358,2003,2008
+2280,Jaguar,jaguar,XJ,xj,XJ IV (X351),xj-iv-x351,2009,2022
+2281,Jaguar,jaguar,XK/XKR,xk-xkr,XK/XKR,xk-xkr,2002,2006
+2282,Jaguar,jaguar,XK/XKR,xk-xkr,XK/XKR II (X150),xk-xkr-ii-x150,2006,2015
+2283,Jeep,jeep,Avenger,avenger,Avenger,avenger,2023,
+2284,Jeep,jeep,Cherokee,cherokee,Cherokee,cherokee,2002,2007
+2285,Jeep,jeep,Cherokee,cherokee,Cherokee IV (KK),cherokee-iv-kk,2008,2013
+2286,Jeep,jeep,Cherokee,cherokee,Cherokee V (KL),cherokee-v-kl,2013,
+2287,Jeep,jeep,Commander,commander,Commander,commander,2006,2010
+2288,Jeep,jeep,Commander,commander,Commander II,commander-ii,2021,
+2289,Jeep,jeep,Compass,compass,Compass,compass,2007,2017
+2290,Jeep,jeep,Compass,compass,Compass II (MP),compass-ii-mp,2017,
+2291,Jeep,jeep,Gladiator,gladiator,Gladiator (JT),gladiator-jt,2019,
+2292,Jeep,jeep,Grand Cherokee,grand-cherokee,Grand Cherokee,grand-cherokee,1999,2010
+2293,Jeep,jeep,Grand Cherokee,grand-cherokee,Grand Cherokee IV (WK2),grand-cherokee-iv-wk2,2011,2023
+2294,Jeep,jeep,Grand Cherokee,grand-cherokee,Grand Cherokee V (WL),grand-cherokee-v-wl,2021,
+2295,Jeep,jeep,Grand Wagoneer,grand-wagoneer,Grand Wagoneer,grand-wagoneer,2022,
+2297,Jeep,jeep,Liberty,liberty,Liberty II,liberty-ii,2006,2013
+2296,Jeep,jeep,Liberty,liberty,Liberty,liberty,2007,2013
+2298,Jeep,jeep,Meridian,meridian,Meridian,meridian,2021,
+2299,Jeep,jeep,Patriot,patriot,Patriot,patriot,2006,2016
+2300,Jeep,jeep,Renegade,renegade,Renegade,renegade,2014,
+2301,Jeep,jeep,Wagoneer,wagoneer,Wagoneer,wagoneer,2021,
+2302,Jeep,jeep,Wrangler,wrangler,Wrangler II (TJ),wrangler-ii-tj,1997,2006
+2303,Jeep,jeep,Wrangler,wrangler,Wrangler III (JK),wrangler-iii-jk,2007,2018
+2304,Jeep,jeep,Wrangler,wrangler,Wrangler IV (JL),wrangler-iv-jl,2018,
+2305,Jetour,jetour,Dashing,dashing,Dashing,dashing,2022,
+2306,Jetour,jetour,T1,t1,T1,t1,2024,
+2307,Jetour,jetour,T2,t2,T2,t2,2024,
+2308,Jetour,jetour,Traveler,traveler,Traveler,traveler,2023,
+2309,Jetour,jetour,X50,x50,X50,x50,2024,
+2310,Jetour,jetour,X70 Plus,x70-plus,X70 Plus,x70-plus,2022,
+2311,Jetour,jetour,X90 Plus,x90-plus,X90 Plus,x90-plus,2021,
+2312,Jetta,jetta,VA3,va3,VA3,va3,2019,
+2313,Jetta,jetta,VS5,vs5,VS5,vs5,2019,
+2314,Jetta,jetta,VS7,vs7,VS7,vs7,2019,
+2315,Kaiyi,kaiyi,E5,e5,E5,e5,2021,
+2316,Kaiyi,kaiyi,X3,x3,X3,x3,2023,
+2317,Kaiyi,kaiyi,X3 Pro,x3-pro,X3 Pro,x3-pro,2023,
+2318,Kaiyi,kaiyi,X7 Kunlun,x7-kunlun,X7 Kunlun,x7-kunlun,2023,
+2319,Kia,kia,Carens,carens,Carens,carens,2002,2005
+2320,Kia,kia,Carens,carens,Carens II,carens-ii,2006,2012
+2321,Kia,kia,Carens,carens,Carens III (RP),carens-iii-rp,2013,2018
+2322,Kia,kia,Carens,carens,Carens IV (KY),carens-iv-ky,2021,
+2323,Kia,kia,Carnival,carnival,Carnival,carnival,1999,2014
+2324,Kia,kia,Carnival,carnival,Carnival III (YP),carnival-iii-yp,2014,2021
+2325,Kia,kia,Carnival,carnival,Carnival IV (KA4),carnival-iv-ka4,2020,
+2326,Kia,kia,Ceed,ceed,Ceed,ceed,2006,2012
+2327,Kia,kia,Ceed,ceed,Ceed II (JD),ceed-ii-jd,2012,2018
+2328,Kia,kia,Ceed,ceed,Ceed III (CD),ceed-iii-cd,2018,
+2329,Kia,kia,Cerato,cerato,Cerato,cerato,2004,2008
+2330,Kia,kia,Cerato,cerato,Cerato II,cerato-ii,2008,2013
+2331,Kia,kia,Cerato,cerato,Cerato III (YD),cerato-iii-yd,2013,2018
+2332,Kia,kia,Cerato,cerato,Cerato IV (BD),cerato-iv-bd,2018,
+2333,Kia,kia,Clarus,clarus,Clarus,clarus,1998,2001
+2334,Kia,kia,EV3,ev3,EV3,ev3,2024,
+2335,Kia,kia,EV4,ev4,EV4,ev4,2025,
+2336,Kia,kia,EV6,ev6,EV6,ev6,2021,
+2337,Kia,kia,EV9,ev9,EV9,ev9,2023,
+2338,Kia,kia,Forte,forte,Forte,forte,2008,2013
+2339,Kia,kia,Forte,forte,Forte II (YD),forte-ii-yd,2013,2018
+2340,Kia,kia,Forte,forte,Forte III (BD),forte-iii-bd,2019,
+2341,Kia,kia,K5,k5,K5 (DL3),k5-dl3,2020,
+2342,Kia,kia,K8,k8,K8 (GL3),k8-gl3,2021,
+2343,Kia,kia,K9,k9,K9 II,k9-ii,2021,
+2344,Kia,kia,K900,k900,K900,k900,2014,2018
+2345,Kia,kia,K900,k900,K900 II (RJ),k900-ii-rj,2019,
+2346,Kia,kia,Magentis,magentis,Magentis,magentis,2001,2004
+2347,Kia,kia,Magentis,magentis,Magentis II,magentis-ii,2005,2010
+2348,Kia,kia,Mohave,mohave,Mohave,mohave,2008,2020
+2349,Kia,kia,Mohave,mohave,Mohave II,mohave-ii,2020,
+2350,Kia,kia,Niro,niro,Niro,niro,2016,2022
+2351,Kia,kia,Niro,niro,Niro II (SG2),niro-ii-sg2,2022,
+2352,Kia,kia,Opirus,opirus,Opirus,opirus,2003,2010
+2353,Kia,kia,Optima,optima,Optima III (TF),optima-iii-tf,2010,2015
+2354,Kia,kia,Optima,optima,Optima IV (JF),optima-iv-jf,2015,2020
+2355,Kia,kia,Picanto,picanto,Picanto,picanto,2004,2011
+2356,Kia,kia,Picanto,picanto,Picanto II (TA),picanto-ii-ta,2011,2017
+2357,Kia,kia,Picanto,picanto,Picanto III,picanto-iii,2017,
+2358,Kia,kia,ProCeed,proceed,ProCeed,proceed,2019,
+2359,Kia,kia,Quoris,quoris,Quoris,quoris,2012,2018
+2360,Kia,kia,Ray,ray,Ray,ray,2011,
+2361,Kia,kia,Rio,rio,Rio,rio,2000,2010
+2362,Kia,kia,Rio,rio,Rio III (UB),rio-iii-ub,2011,2017
+2363,Kia,kia,Rio,rio,Rio IV (YB),rio-iv-yb,2017,
+2364,Kia,kia,Rio X,rio-x,Rio X,rio-x,2020,2022
+2365,Kia,kia,Rio X-Line,rio-x-line,Rio X-Line,rio-x-line,2017,2021
+2366,Kia,kia,Seltos,seltos,Seltos,seltos,2019,
+2367,Kia,kia,Shuma,shuma,Shuma,shuma,1997,2005
+2368,Kia,kia,Sonet,sonet,Sonet,sonet,2020,
+2369,Kia,kia,Sorento,sorento,Sorento,sorento,2002,2010
+2370,Kia,kia,Sorento,sorento,Sorento II (XM),sorento-ii-xm,2009,2015
+2371,Kia,kia,Sorento,sorento,Sorento III (UM),sorento-iii-um,2015,2020
+2372,Kia,kia,Sorento,sorento,Sorento IV (MQ4),sorento-iv-mq4,2020,
+2373,Kia,kia,Sorento Prime,sorento-prime,Sorento Prime,sorento-prime,2015,2020
+2374,Kia,kia,Soul,soul,Soul,soul,2009,2013
+2375,Kia,kia,Soul,soul,Soul II (PS),soul-ii-ps,2013,2019
+2376,Kia,kia,Soul,soul,Soul III (SK3),soul-iii-sk3,2019,
+2377,Kia,kia,Spectra,spectra,Spectra,spectra,2005,2009
+2378,Kia,kia,Sportage,sportage,Sportage,sportage,1993,2010
+2379,Kia,kia,Sportage,sportage,Sportage III (SL),sportage-iii-sl,2010,2016
+2380,Kia,kia,Sportage,sportage,Sportage IV (QL),sportage-iv-ql,2015,2021
+2381,Kia,kia,Sportage,sportage,Sportage V (NQ5),sportage-v-nq5,2021,
+2382,Kia,kia,Stinger,stinger,Stinger,stinger,2017,
+2383,Kia,kia,Stonic,stonic,Stonic,stonic,2017,
+2384,Kia,kia,Telluride,telluride,Telluride,telluride,2019,
+2385,Kia,kia,Venga,venga,Venga,venga,2009,2019
+2386,Kia,kia,XCeed,xceed,XCeed,xceed,2019,
+2387,Lamborghini,lamborghini,Aventador,aventador,Aventador,aventador,2011,2022
+2388,Lamborghini,lamborghini,Centenario,centenario,Centenario,centenario,2016,2017
+2389,Lamborghini,lamborghini,Diablo,diablo,Diablo,diablo,1991,2001
+2390,Lamborghini,lamborghini,Gallardo,gallardo,Gallardo,gallardo,2003,2014
+2391,Lamborghini,lamborghini,Huracan,huracan,Huracan,huracan,2014,
+2392,Lamborghini,lamborghini,Murcielago,murcielago,Murcielago,murcielago,2003,2010
+2393,Lamborghini,lamborghini,Reventon,reventon,Reventon,reventon,2008,2008
+2394,Lamborghini,lamborghini,Sian,sian,Sian,sian,2021,
+2395,Lamborghini,lamborghini,Urus,urus,Urus,urus,2018,
+2396,Lancia,lancia,Delta,delta,Delta,delta,2008,2014
+2397,Lancia,lancia,Lybra,lybra,Lybra,lybra,1999,2007
+2398,Lancia,lancia,Musa,musa,Musa,musa,2004,2012
+2399,Lancia,lancia,Phedra,phedra,Phedra,phedra,2002,2010
+2400,Lancia,lancia,Thema,thema,Thema,thema,2011,2014
+2401,Lancia,lancia,Thesis,thesis,Thesis,thesis,2001,2009
+2402,Lancia,lancia,Ypsilon,ypsilon,Ypsilon,ypsilon,2003,2011
+2403,Lancia,lancia,Ypsilon,ypsilon,Ypsilon III (846),ypsilon-iii-846,2011,
+2404,Land Rover,land-rover,Defender,defender,Defender,defender,2007,2016
+2405,Land Rover,land-rover,Defender,defender,Defender L663,defender-l663,2019,
+2406,Land Rover,land-rover,Discovery,discovery,Discovery 2,discovery-2,1998,2003
+2407,Land Rover,land-rover,Discovery,discovery,Discovery 3,discovery-3,2004,2009
+2408,Land Rover,land-rover,Discovery,discovery,Discovery 4,discovery-4,2009,2016
+2409,Land Rover,land-rover,Discovery,discovery,Discovery 5,discovery-5,2016,
+2410,Land Rover,land-rover,Discovery Sport,discovery-sport,Discovery Sport,discovery-sport,2014,
+2411,Land Rover,land-rover,Evoque,evoque,Evoque,evoque,2011,2018
+2412,Land Rover,land-rover,Evoque,evoque,Evoque 2,evoque-2,2018,
+2413,Land Rover,land-rover,Freelander,freelander,Freelander,freelander,1998,2006
+2414,Land Rover,land-rover,Freelander,freelander,Freelander 2,freelander-2,2006,2014
+2415,Land Rover,land-rover,Range Rover,range-rover,Range Rover II,range-rover-ii,1994,2002
+2416,Land Rover,land-rover,Range Rover,range-rover,Range Rover III,range-rover-iii,2002,2012
+2417,Land Rover,land-rover,Range Rover,range-rover,Range Rover IV,range-rover-iv,2012,
+2418,Land Rover,land-rover,Range Rover Sport,range-rover-sport,Range Rover Sport,range-rover-sport,2004,2013
+2419,Land Rover,land-rover,Range Rover Sport,range-rover-sport,Range Rover Sport II,range-rover-sport-ii,2013,
+2420,Land Rover,land-rover,Range Rover Velar,range-rover-velar,Range Rover Velar,range-rover-velar,2017,
+2421,Lexus,lexus,CT,ct,CT,ct,2010,2022
+2422,Lexus,lexus,ES,es,ES IV (XV30),es-iv-xv30,2001,2006
+2423,Lexus,lexus,ES,es,ES V (XV40),es-v-xv40,2007,2012
+2424,Lexus,lexus,ES,es,ES VI (XV60),es-vi-xv60,2013,2018
+2425,Lexus,lexus,ES,es,ES VII (XV70),es-vii-xv70,2018,
+2426,Lexus,lexus,GS,gs,GS II (S160),gs-ii-s160,1997,2004
+2427,Lexus,lexus,GS,gs,GS III (S190),gs-iii-s190,2005,2011
+2428,Lexus,lexus,GS,gs,GS IV (L10),gs-iv-l10,2011,2020
+2429,Lexus,lexus,GX,gx,GX (J120),gx-j120,2002,2009
+2430,Lexus,lexus,GX,gx,GX II (J150),gx-ii-j150,2010,2023
+2431,Lexus,lexus,GX,gx,GX III (J250),gx-iii-j250,2019,
+2432,Lexus,lexus,HS,hs,HS,hs,2009,2014
+2433,Lexus,lexus,IS,is,IS (XE10),is-xe10,1998,2005
+2434,Lexus,lexus,IS,is,IS II (XE20),is-ii-xe20,2006,2013
+2435,Lexus,lexus,IS,is,IS III (XE30),is-iii-xe30,2014,
+2436,Lexus,lexus,LBX,lbx,LBX,lbx,2023,
+2437,Lexus,lexus,LC,lc,LC,lc,2017,
+2438,Lexus,lexus,LFA,lfa,LFA,lfa,2010,2012
+2439,Lexus,lexus,LM,lm,LM,lm,2019,2023
+2440,Lexus,lexus,LM,lm,LM II (AW10),lm-ii-aw10,2023,
+2441,Lexus,lexus,LS,ls,LS II (XF20),ls-ii-xf20,1995,2000
+2442,Lexus,lexus,LS,ls,LS III (XF30),ls-iii-xf30,2001,2006
+2443,Lexus,lexus,LS,ls,LS IV (XF40),ls-iv-xf40,2007,2017
+2444,Lexus,lexus,LS,ls,LS V (XF50),ls-v-xf50,2017,
+2445,Lexus,lexus,LX,lx,LX II (J100),lx-ii-j100,1998,2007
+2446,Lexus,lexus,LX,lx,LX III (J200),lx-iii-j200,2008,2023
+2447,Lexus,lexus,LX,lx,LX IV (J300),lx-iv-j300,2021,
+2448,Lexus,lexus,NX,nx,NX,nx,2014,2021
+2449,Lexus,lexus,NX,nx,NX II,nx-ii,2021,
+2450,Lexus,lexus,RC,rc,RC,rc,2014,
+2451,Lexus,lexus,RC F,rc-f,RC F,rc-f,2014,
+2452,Lexus,lexus,RX,rx,RX,rx,1997,2003
+2453,Lexus,lexus,RX,rx,RX II (XU30),rx-ii-xu30,2003,2008
+2454,Lexus,lexus,RX,rx,RX III (AL10),rx-iii-al10,2008,2015
+2455,Lexus,lexus,RX,rx,RX IV (AL20),rx-iv-al20,2015,2023
+2456,Lexus,lexus,RX,rx,RX V (AL30),rx-v-al30,2022,
+2457,Lexus,lexus,RZ,rz,RZ,rz,2023,
+2458,Lexus,lexus,SC,sc,SC II (Z40),sc-ii-z40,2002,2010
+2459,Lexus,lexus,TX,tx,TX,tx,2023,
+2460,Lexus,lexus,UX,ux,UX,ux,2018,
+2498,LiXiang,lixiang,L6,l6,L6,l6,2024,
+2499,LiXiang,lixiang,L7,l7,L7,l7,2023,
+2500,LiXiang,lixiang,L8,l8,L8,l8,2022,
+2501,LiXiang,lixiang,L9,l9,L9,l9,2022,
+2502,LiXiang,lixiang,Mega,mega,Mega,mega,2024,
+2461,Lifan,lifan,Breez,breez,Breez,breez,2007,2012
+2462,Lifan,lifan,Cebrium,cebrium,Cebrium,cebrium,2013,2017
+2463,Lifan,lifan,Celliya,celliya,Celliya,celliya,2013,2016
+2464,Lifan,lifan,Murman,murman,Murman,murman,2017,
+2465,Lifan,lifan,Myway,myway,Myway,myway,2017,
+2466,Lifan,lifan,Smily,smily,Smily,smily,2008,2018
+2468,Lifan,lifan,Solano,solano,Solano,solano,2008,2016
+2467,Lifan,lifan,Solano,solano,Solano II,solano-ii,2016,
+2469,Lifan,lifan,X50,x50,X50,x50,2014,
+2470,Lifan,lifan,X60,x60,X60,x60,2011,
+2471,Lifan,lifan,X70,x70,X70,x70,2018,
+2472,Lifan,lifan,X80,x80,X80,x80,2017,2020
+2473,Lincoln,lincoln,Aviator,aviator,Aviator,aviator,2003,2005
+2474,Lincoln,lincoln,Aviator,aviator,Aviator II,aviator-ii,2019,
+2475,Lincoln,lincoln,Continental,continental,Continental X,continental-x,2017,2020
+2476,Lincoln,lincoln,Corsair,corsair,Corsair,corsair,2019,
+2477,Lincoln,lincoln,LS,ls,LS,ls,1999,2006
+2479,Lincoln,lincoln,MKC,mkc,MKC,mkc,2014,2019
+2480,Lincoln,lincoln,MKS,mks,MKS,mks,2008,2016
+2481,Lincoln,lincoln,MKT,mkt,MKT,mkt,2009,2019
+2482,Lincoln,lincoln,MKX,mkx,MKX,mkx,2006,2015
+2483,Lincoln,lincoln,MKX,mkx,MKX II,mkx-ii,2015,2018
+2484,Lincoln,lincoln,MKZ,mkz,MKZ,mkz,2006,2012
+2485,Lincoln,lincoln,MKZ,mkz,MKZ II,mkz-ii,2013,2020
+2478,Lincoln,lincoln,Mark LT,mark-lt,Mark LT,mark-lt,2006,2007
+2486,Lincoln,lincoln,Nautilus,nautilus,Nautilus,nautilus,2019,2023
+2487,Lincoln,lincoln,Nautilus,nautilus,Nautilus II,nautilus-ii,2023,
+2488,Lincoln,lincoln,Navigator,navigator,Navigator,navigator,1997,2002
+2489,Lincoln,lincoln,Navigator,navigator,Navigator II,navigator-ii,2002,2006
+2490,Lincoln,lincoln,Navigator,navigator,Navigator III,navigator-iii,2007,2017
+2491,Lincoln,lincoln,Navigator,navigator,Navigator IV,navigator-iv,2018,2025
+2492,Lincoln,lincoln,Navigator,navigator,Navigator V,navigator-v,2025,
+2493,Lincoln,lincoln,Town Car,town-car,Town Car,town-car,1998,2011
+2494,Lincoln,lincoln,Zephyr,zephyr,Zephyr,zephyr,2006,2006
+2495,Livan,livan,S6 Pro,s6-pro,S6 Pro,s6-pro,2023,
+2496,Livan,livan,X3 Pro,x3-pro,X3 Pro,x3-pro,2022,
+2497,Livan,livan,X6 Pro,x6-pro,X6 Pro,x6-pro,2023,
+2503,Lotus,lotus,Eletre,eletre,Eletre,eletre,2022,
+2504,Lotus,lotus,Elise,elise,Elise,elise,2001,2021
+2505,Lotus,lotus,Emeya,emeya,Emeya,emeya,2024,
+2506,Lotus,lotus,Emira,emira,Emira,emira,2022,
+2507,Lotus,lotus,Europa S,europa-s,Europa S,europa-s,2005,2010
+2508,Lotus,lotus,Evija,evija,Evija,evija,2022,
+2509,Lotus,lotus,Evora,evora,Evora,evora,2009,2021
+2511,Lotus,lotus,Exige,exige,Exige,exige,2001,2011
+2510,Lotus,lotus,Exige,exige,Exige III,exige-iii,2011,2021
+2705,MG,mg,3,3,3 III,3-iii,2024,
+2706,MG,mg,4,4,4,4,2022,
+2707,MG,mg,5,5,5 III,5-iii,2019,
+2708,MG,mg,5 EV,5-ev,5 EV,5-ev,2020,
+2709,MG,mg,GS,gs,GS,gs,2015,2022
+2711,MG,mg,HS,hs,HS,hs,2018,
+2710,MG,mg,Hector,hector,Hector,hector,2019,
+2712,MG,mg,TF,tf,TF,tf,2002,2011
+2713,MG,mg,VS,vs,VS,vs,2022,
+2714,MG,mg,XPower SV,xpower-sv,XPower SV,xpower-sv,2003,2008
+2715,MG,mg,ZR,zr,ZR,zr,2001,2005
+2716,MG,mg,ZS,zs,ZS,zs,2001,2005
+2717,MG,mg,ZS EV,zs-ev,ZS EV II,zs-ev-ii,2021,
+2718,MG,mg,ZT,zt,ZT,zt,2001,2005
+2719,MG,mg,ZT-T,zt-t,ZT-T,zt-t,2001,2005
+2512,Marussia,marussia,B1,b1,B1,b1,2008,2014
+2513,Marussia,marussia,B2,b2,B2,b2,2010,2014
+2514,Maserati,maserati,3200 GT,3200-gt,3200 GT,3200-gt,1998,2002
+2515,Maserati,maserati,Coupe,coupe,Coupe,coupe,2005,2007
+2516,Maserati,maserati,Ghibli,ghibli,Ghibli,ghibli,2013,
+2517,Maserati,maserati,Gran Cabrio,gran-cabrio,Gran Cabrio,gran-cabrio,2010,2019
+2518,Maserati,maserati,Gran Turismo,gran-turismo,Gran Turismo,gran-turismo,2007,2019
+2519,Maserati,maserati,Gran Turismo S,gran-turismo-s,Gran Turismo S,gran-turismo-s,2008,2012
+2520,Maserati,maserati,GranCabrio,grancabrio,GranCabrio II,grancabrio-ii,2024,
+2521,Maserati,maserati,GranTurismo,granturismo,GranTurismo II,granturismo-ii,2023,
+2522,Maserati,maserati,Grecale,grecale,Grecale,grecale,2022,
+2523,Maserati,maserati,Levante,levante,Levante,levante,2016,
+2524,Maserati,maserati,MC20,mc20,MC20,mc20,2020,
+2525,Maserati,maserati,Quattroporte,quattroporte,Quattroporte,quattroporte,2003,2012
+2526,Maserati,maserati,Quattroporte,quattroporte,Quattroporte VI,quattroporte-vi,2013,
+2527,Maserati,maserati,Quattroporte S,quattroporte-s,Quattroporte S,quattroporte-s,2007,2012
+2528,Maybach,maybach,57,57,57,57,2002,2012
+2529,Maybach,maybach,57 S,57-s,57 S,57-s,2007,2012
+2530,Maybach,maybach,62,62,62,62,2002,2012
+2531,Maybach,maybach,62 S,62-s,62 S,62-s,2007,2012
+2532,Maybach,maybach,Landaulet,landaulet,Landaulet,landaulet,2003,2012
+2533,Mazda,mazda,2,2,"2 (DY, DE | 2-3 Gen)",2-dy-de-2-3-gen,2003,2014
+2534,Mazda,mazda,2,2,2 (DJ | 4 Gen),2-dj-4-gen,2014,
+2535,Mazda,mazda,2 Hybrid,2-hybrid,2 Hybrid,2-hybrid,2021,
+2536,Mazda,mazda,3,3,3 (BK | 1 Gen),3-bk-1-gen,2003,2008
+2537,Mazda,mazda,3,3,3 (BL | 2 Gen),3-bl-2-gen,2009,2013
+2538,Mazda,mazda,3,3,"3 (BM, BN | 3 Gen)",3-bm-bn-3-gen,2013,2019
+2539,Mazda,mazda,3,3,3 (BP | 4Gen),3-bp-4gen,2019,
+2540,Mazda,mazda,323,323,323,323,1998,2003
+2541,Mazda,mazda,5,5,5,5,2005,2015
+2542,Mazda,mazda,6,6,6 (GG | 1 Gen),6-gg-1-gen,2002,2007
+2543,Mazda,mazda,6,6,6 (GH | 2 Gen),6-gh-2-gen,2008,2012
+2544,Mazda,mazda,6,6,"6 (GJ, GL | 3 Gen)",6-gj-gl-3-gen,2012,
+2545,Mazda,mazda,626,626,626,626,1997,2001
+2546,Mazda,mazda,6e,6e,6e,6e,2024,
+2547,Mazda,mazda,B-Series,b-series,B-Series,b-series,1999,2006
+2548,Mazda,mazda,BT-50,bt-50,BT-50 II,bt-50-ii,2011,2020
+2549,Mazda,mazda,BT-50,bt-50,BT-50 III (RG04),bt-50-iii-rg04,2020,
+2550,Mazda,mazda,CX-3,cx-3,CX-3,cx-3,2015,
+2551,Mazda,mazda,CX-30,cx-30,CX-30,cx-30,2019,
+2552,Mazda,mazda,CX-30 EV,cx-30-ev,CX-30 EV,cx-30-ev,2021,
+2553,Mazda,mazda,CX-4,cx-4,CX-4,cx-4,2017,
+2554,Mazda,mazda,CX-5,cx-5,CX-5,cx-5,2012,2016
+2555,Mazda,mazda,CX-5,cx-5,CX-5 II,cx-5-ii,2017,
+2556,Mazda,mazda,CX-50,cx-50,CX-50,cx-50,2022,
+2557,Mazda,mazda,CX-60,cx-60,CX-60,cx-60,2022,
+2558,Mazda,mazda,CX-7,cx-7,CX-7,cx-7,2006,2012
+2559,Mazda,mazda,CX-70,cx-70,CX-70,cx-70,2024,
+2560,Mazda,mazda,CX-8,cx-8,CX-8,cx-8,2017,
+2561,Mazda,mazda,CX-80,cx-80,CX-80,cx-80,2024,
+2562,Mazda,mazda,CX-9,cx-9,CX-9,cx-9,2007,2016
+2563,Mazda,mazda,CX-9,cx-9,CX-9 II (TC),cx-9-ii-tc,2016,
+2564,Mazda,mazda,MPV,mpv,MPV,mpv,1999,2006
+2565,Mazda,mazda,MPV,mpv,MPV III (LY),mpv-iii-ly,2006,2016
+2566,Mazda,mazda,MX-30,mx-30,MX-30,mx-30,2020,
+2567,Mazda,mazda,MX-5,mx-5,MX-5,mx-5,1998,2004
+2568,Mazda,mazda,MX-5,mx-5,MX-5 III,mx-5-iii,2005,2015
+2569,Mazda,mazda,MX-5,mx-5,MX-5 IV (ND),mx-5-iv-nd,2015,
+2570,Mazda,mazda,Premacy,premacy,Premacy,premacy,1999,2006
+2571,Mazda,mazda,RX-7,rx-7,RX-7,rx-7,1992,2002
+2572,Mazda,mazda,RX-8,rx-8,RX-8,rx-8,2003,2012
+2573,Mazda,mazda,Tribute,tribute,Tribute,tribute,2000,2007
+2574,McLaren,mclaren,540C,540c,540C,540c,2015,2021
+2575,McLaren,mclaren,570S,570s,570S,570s,2015,2021
+2576,McLaren,mclaren,600LT,600lt,600LT,600lt,2018,2021
+2577,McLaren,mclaren,650S,650s,650S,650s,2014,2017
+2578,McLaren,mclaren,675LT,675lt,675LT,675lt,2015,2017
+2579,McLaren,mclaren,720S,720s,720S,720s,2017,2023
+2580,McLaren,mclaren,720S Spider,720s-spider,720S Spider,720s-spider,2019,2022
+2581,McLaren,mclaren,750S,750s,750S,750s,2023,
+2582,McLaren,mclaren,765LT,765lt,765LT,765lt,2020,2023
+2583,McLaren,mclaren,Artura,artura,Artura,artura,2021,
+2584,McLaren,mclaren,MP4-12C,mp4-12c,MP4-12C,mp4-12c,2011,2014
+2585,McLaren,mclaren,P1,p1,P1,p1,2013,2016
+2587,Mercedes,mercedes,A-class,a-class,A-class (W168),a-class-w168,1997,2004
+2588,Mercedes,mercedes,A-class,a-class,A-class (W169),a-class-w169,2004,2012
+2589,Mercedes,mercedes,A-class,a-class,A-class (W176),a-class-w176,2012,2018
+2586,Mercedes,mercedes,A-class,a-class,A-class AMG (W177),a-class-amg-w177,2018,
+2590,Mercedes,mercedes,A-class,a-class,A-class (W177),a-class-w177,2018,
+2591,Mercedes,mercedes,AMG GT,amg-gt,AMG GT (C190),amg-gt-c190,2014,2021
+2592,Mercedes,mercedes,AMG GT,amg-gt,AMG GT II (C192),amg-gt-ii-c192,2024,
+2593,Mercedes,mercedes,AMG GT 4-Door,amg-gt-4-door,AMG GT 4-Door,amg-gt-4-door,2018,
+2594,Mercedes,mercedes,B-class,b-class,B-class (W245),b-class-w245,2005,2011
+2595,Mercedes,mercedes,B-class,b-class,B-class (W246),b-class-w246,2011,2018
+2596,Mercedes,mercedes,B-class,b-class,B-class (W247),b-class-w247,2018,
+2597,Mercedes,mercedes,C-class,c-class,C-class (W202),c-class-w202,1997,2000
+2598,Mercedes,mercedes,C-class,c-class,C-class (W203),c-class-w203,2000,2007
+2599,Mercedes,mercedes,C-class,c-class,C-class (W204),c-class-w204,2007,2014
+2600,Mercedes,mercedes,C-class,c-class,C-class (W205),c-class-w205,2014,2021
+2601,Mercedes,mercedes,C-class,c-class,C-class (W206),c-class-w206,2021,
+2602,Mercedes,mercedes,C-class All-Terrain,c-class-all-terrain,C-class All-Terrain,c-class-all-terrain,2022,
+2603,Mercedes,mercedes,C-class Sport Coupe,c-class-sport-coupe,C-class Sport Coupe (CL203),c-class-sport-coupe-cl203,2001,2007
+2606,Mercedes,mercedes,CL-class,cl-class,CL-class (C140),cl-class-c140,1992,1998
+2607,Mercedes,mercedes,CL-class,cl-class,CL-class (C215),cl-class-c215,1999,2006
+2608,Mercedes,mercedes,CL-class,cl-class,CL-class (C216),cl-class-c216,2007,2014
+2609,Mercedes,mercedes,CLA-class,cla-class,CLA-class (C117),cla-class-c117,2013,2019
+2610,Mercedes,mercedes,CLA-class,cla-class,CLA-class AMG (C117),cla-class-amg-c117,2013,2019
+2611,Mercedes,mercedes,CLA-class,cla-class,CLA-class AMG (C118),cla-class-amg-c118,2019,
+2612,Mercedes,mercedes,CLA-class,cla-class,CLA-class (C118),cla-class-c118,2019,
+2613,Mercedes,mercedes,CLC-class,clc-class,CLC-class,clc-class,2008,2011
+2614,Mercedes,mercedes,CLE-Class,cle-class,CLE-Class,cle-class,2024,
+2615,Mercedes,mercedes,CLE-Class AMG,cle-class-amg,CLE-Class AMG,cle-class-amg,2024,
+2618,Mercedes,mercedes,CLK-class,clk-class,CLK-class (W208),clk-class-w208,1997,2001
+2616,Mercedes,mercedes,CLK-class,clk-class,CLK-class (W209),clk-class-w209,2002,2010
+2617,Mercedes,mercedes,CLK-class,clk-class,CLK-class AMG (W209),clk-class-amg-w209,2003,2010
+2619,Mercedes,mercedes,CLS-class,cls-class,CLS-class (C219),cls-class-c219,2004,2010
+2621,Mercedes,mercedes,CLS-class,cls-class,CLS-class (C218),cls-class-c218,2010,2018
+2620,Mercedes,mercedes,CLS-class,cls-class,CLS-Class AMG (C218),cls-class-amg-c218,2011,2017
+2622,Mercedes,mercedes,CLS-class,cls-class,CLS-Class AMG (C257),cls-class-amg-c257,2018,
+2623,Mercedes,mercedes,CLS-class,cls-class,CLS-class (C257),cls-class-c257,2018,
+2604,Mercedes,mercedes,Citan,citan,Citan (W415),citan-w415,2012,2021
+2605,Mercedes,mercedes,Citan,citan,Citan II,citan-ii,2021,
+2625,Mercedes,mercedes,E-class,e-class,E-class (W210),e-class-w210,1995,2001
+2626,Mercedes,mercedes,E-class,e-class,E-class (W211),e-class-w211,2002,2009
+2628,Mercedes,mercedes,E-class,e-class,E-class (W212),e-class-w212,2009,2012
+2627,Mercedes,mercedes,E-class,e-class,E-class Facelift (W212),e-class-facelift-w212,2013,2016
+2624,Mercedes,mercedes,E-class,e-class,E-class (W213),e-class-w213,2016,
+2629,Mercedes,mercedes,E-class Coupe,e-class-coupe,E-class Coupe (C238),e-class-coupe-c238,2017,
+2630,Mercedes,mercedes,EQA,eqa,EQA,eqa,2021,
+2631,Mercedes,mercedes,EQB,eqb,EQB,eqb,2021,
+2632,Mercedes,mercedes,EQC,eqc,EQC,eqc,2019,
+2633,Mercedes,mercedes,EQE,eqe,EQE AMG,eqe-amg,2022,
+2634,Mercedes,mercedes,EQE,eqe,EQE,eqe,2022,
+2635,Mercedes,mercedes,EQE SUV,eqe-suv,EQE SUV,eqe-suv,2023,
+2636,Mercedes,mercedes,EQE SUV,eqe-suv,EQE SUV AMG,eqe-suv-amg,2023,
+2638,Mercedes,mercedes,EQS,eqs,EQS,eqs,2021,
+2637,Mercedes,mercedes,EQS,eqs,EQS AMG,eqs-amg,2022,
+2639,Mercedes,mercedes,EQT,eqt,EQT,eqt,2023,
+2640,Mercedes,mercedes,EQV,eqv,EQV,eqv,2021,
+2641,Mercedes,mercedes,G-class,g-class,G-class (W463),g-class-w463,1996,2018
+2642,Mercedes,mercedes,G-class,g-class,G-class II (W463),g-class-ii-w463,2018,
+2643,Mercedes,mercedes,G-class,g-class,G-class II AMG (W463),g-class-ii-amg-w463,2018,
+2645,Mercedes,mercedes,GL-class,gl-class,GL-class (X164),gl-class-x164,2006,2012
+2644,Mercedes,mercedes,GL-class,gl-class,GL-class (X166),gl-class-x166,2012,2016
+2646,Mercedes,mercedes,GLA-class,gla-class,GLA-class (X156),gla-class-x156,2013,2021
+2647,Mercedes,mercedes,GLA-class,gla-class,GLA-class (H247),gla-class-h247,2020,
+2648,Mercedes,mercedes,GLA-class AMG,gla-class-amg,GLA-class AMG (X156),gla-class-amg-x156,2013,2020
+2649,Mercedes,mercedes,GLA-class AMG,gla-class-amg,GLA-Class AMG (H247),gla-class-amg-h247,2020,
+2650,Mercedes,mercedes,GLB-class,glb-class,GLB-class (X247),glb-class-x247,2019,
+2651,Mercedes,mercedes,GLB-class,glb-class,GLB-Class AMG,glb-class-amg,2019,
+2652,Mercedes,mercedes,GLC-class,glc-class,GLC-class (X253),glc-class-x253,2015,2023
+2653,Mercedes,mercedes,GLC-class,glc-class,GLC-class II (X254),glc-class-ii-x254,2022,
+2654,Mercedes,mercedes,GLC-class AMG,glc-class-amg,GLC-class AMG (X253),glc-class-amg-x253,2015,
+2655,Mercedes,mercedes,GLC-class Coupe,glc-class-coupe,GLC-class Coupe AMG (C253),glc-class-coupe-amg-c253,2016,
+2656,Mercedes,mercedes,GLC-class Coupe,glc-class-coupe,GLC-class Coupe (C253),glc-class-coupe-c253,2016,
+2658,Mercedes,mercedes,GLE-class,gle-class,GLE-class (W166),gle-class-w166,2015,2018
+2657,Mercedes,mercedes,GLE-class,gle-class,GLE-class (W167),gle-class-w167,2018,
+2659,Mercedes,mercedes,GLE-class AMG,gle-class-amg,GLE-class AMG (W166),gle-class-amg-w166,2015,2018
+2660,Mercedes,mercedes,GLE-class AMG,gle-class-amg,GLE-class AMG (W167),gle-class-amg-w167,2018,
+2661,Mercedes,mercedes,GLE-class Coupe,gle-class-coupe,GLE-class Coupe (C292),gle-class-coupe-c292,2015,2019
+2662,Mercedes,mercedes,GLE-class Coupe,gle-class-coupe,GLE-class Coupe AMG (C292),gle-class-coupe-amg-c292,2015,2019
+2663,Mercedes,mercedes,GLE-class Coupe,gle-class-coupe,GLE-Class Coupe AMG (С167),gle-class-coupe-amg-167,2020,
+2664,Mercedes,mercedes,GLK-class,glk-class,GLK-class (X204),glk-class-x204,2008,2015
+2665,Mercedes,mercedes,GLS-class,gls-class,GLS-class (X166),gls-class-x166,2015,2019
+2666,Mercedes,mercedes,GLS-class,gls-class,GLS-class (X167),gls-class-x167,2019,
+2667,Mercedes,mercedes,GLS-class AMG,gls-class-amg,GLS-class AMG (X166),gls-class-amg-x166,2015,2019
+2668,Mercedes,mercedes,GLS-class AMG,gls-class-amg,GLS-Class AMG (X167),gls-class-amg-x167,2020,
+2670,Mercedes,mercedes,M-class,m-class,M-class (W163),m-class-w163,1997,2005
+2669,Mercedes,mercedes,M-class,m-class,M-class (W164),m-class-w164,2005,2011
+2671,Mercedes,mercedes,M-class,m-class,M-class (W166),m-class-w166,2011,2015
+2672,Mercedes,mercedes,R-class,r-class,R-class (W251),r-class-w251,2005,2012
+2673,Mercedes,mercedes,S-class,s-class,S-class (W140),s-class-w140,1990,1998
+2674,Mercedes,mercedes,S-class,s-class,S-class (W220),s-class-w220,1999,2005
+2675,Mercedes,mercedes,S-class,s-class,S-class (W221),s-class-w221,2006,2013
+2676,Mercedes,mercedes,S-class,s-class,S-class (W222),s-class-w222,2013,2020
+2677,Mercedes,mercedes,S-class,s-class,S-class (W223),s-class-w223,2020,
+2678,Mercedes,mercedes,S-class Cabrio,s-class-cabrio,S-class Cabrio (A217),s-class-cabrio-a217,2015,2021
+2679,Mercedes,mercedes,S-class Coupe,s-class-coupe,S-class Coupe (C217),s-class-coupe-c217,2015,2021
+2682,Mercedes,mercedes,SL-Class AMG,sl-class-amg,SL-Class AMG,sl-class-amg,2022,
+2680,Mercedes,mercedes,SL-class,sl-class,SL-class (R230),sl-class-r230,2001,2012
+2681,Mercedes,mercedes,SL-class,sl-class,SL-class (R231),sl-class-r231,2012,2021
+2683,Mercedes,mercedes,SLC-class,slc-class,SLC-class (R172),slc-class-r172,2018,2020
+2684,Mercedes,mercedes,SLK-class,slk-class,SLK-class (R170),slk-class-r170,1996,2003
+2685,Mercedes,mercedes,SLK-class,slk-class,SLK-class (R171),slk-class-r171,2004,2010
+2686,Mercedes,mercedes,SLK-class,slk-class,SLK-class (R172),slk-class-r172,2011,
+2687,Mercedes,mercedes,SLR-class,slr-class,SLR-class (R199),slr-class-r199,2003,2010
+2688,Mercedes,mercedes,SLS AMG,sls-amg,"SLS AMG (A197, C197)",sls-amg-a197-c197,2010,2014
+2689,Mercedes,mercedes,Sprinter,sprinter,Sprinter,sprinter,2000,
+2690,Mercedes,mercedes,Vaneo,vaneo,Vaneo,vaneo,2001,2006
+2691,Mercedes,mercedes,Viano,viano,Viano (W639),viano-w639,2003,2014
+2692,Mercedes,mercedes,Viano,viano,Viano II (W447),viano-ii-w447,2014,
+2693,Mercedes,mercedes,Vito,vito,Vito (W638),vito-w638,1999,2003
+2694,Mercedes,mercedes,X-class,x-class,X-class,x-class,2018,2022
+2695,Mercedes-Maybach,mercedes-maybach,EQS,eqs,EQS,eqs,2023,
+2696,Mercedes-Maybach,mercedes-maybach,GLS-Class,gls-class,GLS-Class (X167),gls-class-x167,2020,
+2697,Mercedes-Maybach,mercedes-maybach,SL-Class,sl-class,SL-Class,sl-class,2024,
+2698,Mercury,mercury,Grand Marquis,grand-marquis,Grand Marquis,grand-marquis,2003,2011
+2699,Mercury,mercury,Mariner,mariner,Mariner,mariner,2005,2007
+2700,Mercury,mercury,Milan,milan,Milan,milan,2006,2011
+2701,Mercury,mercury,Montego,montego,Montego,montego,2004,2007
+2702,Mercury,mercury,Monterey,monterey,Monterey,monterey,2004,2007
+2703,Mercury,mercury,Mountaineer,mountaineer,Mountaineer,mountaineer,2003,2010
+2704,Mercury,mercury,Sable,sable,Sable,sable,1995,2005
+2720,Mini,mini,Aceman,aceman,Aceman,aceman,2024,
+2721,Mini,mini,Clubman,clubman,Clubman,clubman,2007,2014
+2722,Mini,mini,Clubman,clubman,Clubman II (F54),clubman-ii-f54,2015,
+2723,Mini,mini,Clubman S,clubman-s,Clubman S,clubman-s,2007,2014
+2724,Mini,mini,Clubvan,clubvan,Clubvan,clubvan,2012,2014
+2725,Mini,mini,Cooper,cooper,Cooper,cooper,2001,
+2726,Mini,mini,Cooper Cabrio,cooper-cabrio,Cooper Cabrio,cooper-cabrio,2001,
+2727,Mini,mini,Cooper S,cooper-s,Cooper S,cooper-s,2001,
+2728,Mini,mini,Cooper S Cabrio,cooper-s-cabrio,Cooper S Cabrio,cooper-s-cabrio,2001,
+2729,Mini,mini,Cooper S Countryman All4,cooper-s-countryman-all4,Cooper S Countryman All4,cooper-s-countryman-all4,2010,
+2730,Mini,mini,Countryman,countryman,Countryman,countryman,2010,2016
+2731,Mini,mini,Countryman,countryman,Countryman II (F60),countryman-ii-f60,2017,
+2732,Mini,mini,One,one,One,one,2001,
+2733,Mitsubishi,mitsubishi,3000 GT,3000-gt,3000 GT,3000-gt,1992,2001
+2734,Mitsubishi,mitsubishi,ASX,asx,ASX,asx,2010,
+2735,Mitsubishi,mitsubishi,ASX,asx,ASX II,asx-ii,2023,
+2736,Mitsubishi,mitsubishi,Carisma,carisma,Carisma,carisma,1995,2004
+2737,Mitsubishi,mitsubishi,Colt,colt,Colt,colt,1995,2012
+2738,Mitsubishi,mitsubishi,Colt,colt,Colt VII,colt-vii,2023,
+2739,Mitsubishi,mitsubishi,Dignity,dignity,Dignity,dignity,2012,2017
+2740,Mitsubishi,mitsubishi,Eclipse,eclipse,Eclipse,eclipse,1995,2007
+2741,Mitsubishi,mitsubishi,Eclipse Cross,eclipse-cross,Eclipse Cross,eclipse-cross,2017,
+2742,Mitsubishi,mitsubishi,Endeavor,endeavor,Endeavor,endeavor,2004,2011
+2743,Mitsubishi,mitsubishi,Express,express,Express,express,2020,
+2744,Mitsubishi,mitsubishi,Galant,galant,Galant,galant,1996,2012
+2745,Mitsubishi,mitsubishi,Grandis,grandis,Grandis,grandis,2003,2011
+2747,Mitsubishi,mitsubishi,L200,l200,L200,l200,1996,2005
+2748,Mitsubishi,mitsubishi,L200,l200,L200 IV,l200-iv,2005,2015
+2749,Mitsubishi,mitsubishi,L200,l200,L200 V,l200-v,2015,
+2750,Mitsubishi,mitsubishi,Lancer,lancer,Lancer,lancer,1996,2007
+2751,Mitsubishi,mitsubishi,Lancer,lancer,Lancer X,lancer-x,2007,2017
+2752,Mitsubishi,mitsubishi,Lancer Evo,lancer-evo,Lancer Evo VII,lancer-evo-vii,2001,2003
+2753,Mitsubishi,mitsubishi,Lancer Evo,lancer-evo,Lancer Evo VIII,lancer-evo-viii,2003,2006
+2754,Mitsubishi,mitsubishi,Lancer Evo,lancer-evo,Lancer Evo IX,lancer-evo-ix,2006,2007
+2755,Mitsubishi,mitsubishi,Lancer Evo,lancer-evo,Lancer Evo X,lancer-evo-x,2007,2016
+2756,Mitsubishi,mitsubishi,Mirage,mirage,Mirage VI,mirage-vi,2012,
+2757,Mitsubishi,mitsubishi,Outlander,outlander,Outlander,outlander,2003,2006
+2758,Mitsubishi,mitsubishi,Outlander,outlander,Outlander II,outlander-ii,2006,2012
+2759,Mitsubishi,mitsubishi,Outlander,outlander,Outlander III,outlander-iii,2012,
+2760,Mitsubishi,mitsubishi,Outlander,outlander,Outlander IV,outlander-iv,2021,
+2761,Mitsubishi,mitsubishi,Outlander Sport,outlander-sport,Outlander Sport,outlander-sport,2010,
+2762,Mitsubishi,mitsubishi,Outlander XL,outlander-xl,Outlander XL,outlander-xl,2006,2012
+2763,Mitsubishi,mitsubishi,Pajero,pajero,Pajero,pajero,1990,2000
+2764,Mitsubishi,mitsubishi,Pajero,pajero,Pajero III,pajero-iii,2001,2006
+2765,Mitsubishi,mitsubishi,Pajero,pajero,Pajero IV,pajero-iv,2006,2021
+2766,Mitsubishi,mitsubishi,Pajero Pinin,pajero-pinin,Pajero Pinin,pajero-pinin,1999,2007
+2767,Mitsubishi,mitsubishi,Pajero Sport,pajero-sport,Pajero Sport,pajero-sport,1998,2008
+2768,Mitsubishi,mitsubishi,Pajero Sport,pajero-sport,Pajero Sport II,pajero-sport-ii,2008,2016
+2769,Mitsubishi,mitsubishi,Pajero Sport,pajero-sport,Pajero Sport III,pajero-sport-iii,2016,2020
+2770,Mitsubishi,mitsubishi,Pajero Sport,pajero-sport,Pajero Sport IV,pajero-sport-iv,2020,
+2771,Mitsubishi,mitsubishi,Raider,raider,Raider,raider,2006,2007
+2772,Mitsubishi,mitsubishi,Space Gear,space-gear,Space Gear,space-gear,1995,2007
+2773,Mitsubishi,mitsubishi,Space Runner,space-runner,Space Runner,space-runner,1999,2004
+2774,Mitsubishi,mitsubishi,Space Star,space-star,Space Star,space-star,1998,2004
+2775,Mitsubishi,mitsubishi,Xpander,xpander,Xpander,xpander,2017,
+2746,Mitsubishi,mitsubishi,i-MiEV,i-miev,i-MiEV,i-miev,2009,2020
+2776,Moskvich,moskvich,3,3,3,3,2022,
+2777,Moskvich,moskvich,3e,3e,3e,3e,2022,
+2778,Moskvich,moskvich,6,6,6,6,2023,
+2779,Moskvich,moskvich,8,8,8,8,2024,
+2780,Nissan,nissan,350Z,350z,350Z,350z,2002,2009
+2781,Nissan,nissan,370Z,370z,370Z,370z,2009,2023
+2782,Nissan,nissan,Almera,almera,Almera,almera,2000,2007
+2783,Nissan,nissan,Almera,almera,Almera (G11),almera-g11,2012,2018
+2784,Nissan,nissan,Almera,almera,Almera IV (N18),almera-iv-n18,2019,
+2785,Nissan,nissan,Almera Classic,almera-classic,Almera Classic,almera-classic,2005,2012
+2786,Nissan,nissan,Almera Tino,almera-tino,Almera Tino,almera-tino,2000,2005
+2787,Nissan,nissan,Altima,altima,Altima,altima,2002,2007
+2788,Nissan,nissan,Altima,altima,Altima IV,altima-iv,2007,2013
+2789,Nissan,nissan,Altima,altima,Altima V,altima-v,2013,2018
+2790,Nissan,nissan,Altima,altima,Altima VI,altima-vi,2019,
+2791,Nissan,nissan,Ariya,ariya,Ariya,ariya,2020,
+2792,Nissan,nissan,Armada,armada,Armada,armada,2003,2015
+2793,Nissan,nissan,Armada,armada,Armada II (Y62),armada-ii-y62,2016,2024
+2794,Nissan,nissan,Armada,armada,Armada III,armada-iii,2024,
+2795,Nissan,nissan,Bluebird Sylphy,bluebird-sylphy,Bluebird Sylphy (G10),bluebird-sylphy-g10,2000,2005
+2796,Nissan,nissan,Bluebird Sylphy,bluebird-sylphy,Bluebird Sylphy II (G11),bluebird-sylphy-ii-g11,2005,2012
+2798,Nissan,nissan,Frontier,frontier,Frontier,frontier,1998,2004
+2799,Nissan,nissan,Frontier,frontier,Frontier II,frontier-ii,2005,
+2800,Nissan,nissan,GT-R,gt-r,GT-R,gt-r,2007,
+2801,Nissan,nissan,Juke,juke,Juke,juke,2011,2020
+2802,Nissan,nissan,Juke,juke,Juke II (F16),juke-ii-f16,2019,
+2803,Nissan,nissan,Leaf,leaf,Leaf,leaf,2010,2017
+2804,Nissan,nissan,Leaf,leaf,Leaf II,leaf-ii,2017,
+2805,Nissan,nissan,March,march,March IV,march-iv,2010,
+2806,Nissan,nissan,Maxima,maxima,Maxima,maxima,2000,2008
+2807,Nissan,nissan,Maxima,maxima,Maxima VII (A35),maxima-vii-a35,2008,2014
+2808,Nissan,nissan,Maxima,maxima,Maxima VIII (A36),maxima-viii-a36,2015,
+2809,Nissan,nissan,Micra,micra,Micra,micra,2003,2010
+2810,Nissan,nissan,Micra,micra,Micra IV (K13),micra-iv-k13,2010,2017
+2811,Nissan,nissan,Micra,micra,Micra V (K14),micra-v-k14,2017,
+2812,Nissan,nissan,Murano,murano,Murano,murano,2002,2008
+2813,Nissan,nissan,Murano,murano,Murano II (Z51),murano-ii-z51,2008,2014
+2814,Nissan,nissan,Murano,murano,Murano III (Z52),murano-iii-z52,2015,
+2820,Nissan,nissan,NP300,np300,NP300,np300,2008,2013
+2815,Nissan,nissan,Navara,navara,Navara,navara,2005,2016
+2816,Nissan,nissan,Navara,navara,Navara III (D23),navara-iii-d23,2017,
+2817,Nissan,nissan,Note,note,Note,note,2005,2013
+2818,Nissan,nissan,Note,note,Note II (E12),note-ii-e12,2012,2022
+2819,Nissan,nissan,Note,note,Note III,note-iii,2020,
+2821,Nissan,nissan,Pathfinder,pathfinder,Pathfinder,pathfinder,1997,2004
+2822,Nissan,nissan,Pathfinder,pathfinder,Pathfinder III (R51),pathfinder-iii-r51,2005,2014
+2823,Nissan,nissan,Pathfinder,pathfinder,Pathfinder IV (R52),pathfinder-iv-r52,2012,2022
+2824,Nissan,nissan,Pathfinder,pathfinder,Pathfinder V (R53),pathfinder-v-r53,2021,
+2825,Nissan,nissan,Patrol,patrol,Patrol,patrol,1997,2010
+2826,Nissan,nissan,Patrol,patrol,Patrol VI (Y62),patrol-vi-y62,2010,
+2827,Nissan,nissan,Primera,primera,Primera,primera,1996,2002
+2828,Nissan,nissan,Primera,primera,Primera III,primera-iii,2002,2008
+2829,Nissan,nissan,Qashqai,qashqai,Qashqai,qashqai,2007,2013
+2830,Nissan,nissan,Qashqai,qashqai,Qashqai II (J11),qashqai-ii-j11,2013,2023
+2831,Nissan,nissan,Qashqai,qashqai,Qashqai III (J12),qashqai-iii-j12,2021,
+2832,Nissan,nissan,Qashqai+2,qashqai-2,Qashqai+2,qashqai-2,2008,2013
+2833,Nissan,nissan,Quest,quest,Quest,quest,2003,2009
+2834,Nissan,nissan,Quest,quest,Quest IV,quest-iv,2010,2017
+2835,Nissan,nissan,Rogue,rogue,Rogue,rogue,2008,2013
+2836,Nissan,nissan,Rogue,rogue,Rogue II,rogue-ii,2014,2021
+2837,Nissan,nissan,Rogue,rogue,Rogue III,rogue-iii,2020,
+2838,Nissan,nissan,Sentra,sentra,Sentra,sentra,1999,2006
+2839,Nissan,nissan,Sentra,sentra,Sentra VI (B16),sentra-vi-b16,2006,2012
+2840,Nissan,nissan,Sentra,sentra,Sentra VII (B17),sentra-vii-b17,2012,2022
+2841,Nissan,nissan,Sentra,sentra,Sentra VIII (B18),sentra-viii-b18,2019,
+2842,Nissan,nissan,Skyline,skyline,Skyline,skyline,2001,2005
+2843,Nissan,nissan,Skyline,skyline,Skyline XII (V36),skyline-xii-v36,2006,2014
+2844,Nissan,nissan,Skyline,skyline,Skyline XIII (V37),skyline-xiii-v37,2013,
+2845,Nissan,nissan,Sylphy,sylphy,Sylphy (B17),sylphy-b17,2012,2020
+2846,Nissan,nissan,Teana,teana,Teana,teana,2005,2008
+2847,Nissan,nissan,Teana,teana,Teana II,teana-ii,2008,2014
+2848,Nissan,nissan,Teana,teana,Teana III,teana-iii,2014,
+2849,Nissan,nissan,Terrano,terrano,Terrano,terrano,1993,2001
+2850,Nissan,nissan,Terrano,terrano,Terrano III,terrano-iii,2014,2023
+2851,Nissan,nissan,Tiida,tiida,Tiida,tiida,2007,2014
+2852,Nissan,nissan,Tiida,tiida,Tiida II (C12),tiida-ii-c12,2011,
+2853,Nissan,nissan,Titan,titan,Titan (A60),titan-a60,2003,2015
+2854,Nissan,nissan,Titan,titan,Titan II (H61),titan-ii-h61,2015,
+2855,Nissan,nissan,Titan XD,titan-xd,Titan XD,titan-xd,2016,
+2856,Nissan,nissan,Townstar,townstar,Townstar,townstar,2022,
+2857,Nissan,nissan,V-Drive,v-drive,V-Drive,v-drive,2019,
+2858,Nissan,nissan,Versa,versa,Versa,versa,2006,2012
+2859,Nissan,nissan,Versa,versa,Versa II,versa-ii,2012,2022
+2860,Nissan,nissan,Versa,versa,Versa III N18,versa-iii-n18,2019,
+2861,Nissan,nissan,X-Trail,x-trail,X-Trail,x-trail,2001,2007
+2862,Nissan,nissan,X-Trail,x-trail,X-Trail II,x-trail-ii,2008,2013
+2863,Nissan,nissan,X-Trail,x-trail,X-Trail III,x-trail-iii,2013,
+2864,Nissan,nissan,X-Trail,x-trail,X-Trail IV,x-trail-iv,2021,
+2865,Nissan,nissan,XTerra,xterra,XTerra,xterra,2001,2005
+2866,Nissan,nissan,XTerra,xterra,XTerra II (N50),xterra-ii-n50,2005,2015
+2867,Nissan,nissan,Z,z,Z,z,2003,2023
+2797,Nissan,nissan,e-NV200,e-nv200,e-NV200,e-nv200,2014,
+2868,Omoda,omoda,5,5,5,5,2022,
+2869,Omoda,omoda,9,9,9,9,2025,
+2870,Omoda,omoda,C5,c5,C5,c5,2022,
+2871,Omoda,omoda,C7,c7,C7,c7,2025,
+2872,Omoda,omoda,E5,e5,E5,e5,2024,
+2873,Omoda,omoda,S5,s5,S5,s5,2023,
+2874,Omoda,omoda,S5 GT,s5-gt,S5 GT,s5-gt,2023,
+2875,Opel,opel,Adam,adam,Adam,adam,2013,2020
+2876,Opel,opel,Agila,agila,Agila,agila,2000,2007
+2877,Opel,opel,Agila,agila,Agila B,agila-b,2008,2014
+2878,Opel,opel,Ampera-e,ampera-e,Ampera-e,ampera-e,2017,2021
+2879,Opel,opel,Antara,antara,Antara,antara,2006,2015
+2880,Opel,opel,Astra,astra,Astra G,astra-g,1998,2005
+2881,Opel,opel,Astra,astra,Astra H,astra-h,2004,2009
+2882,Opel,opel,Astra,astra,Astra J,astra-j,2009,2015
+2883,Opel,opel,Astra,astra,Astra K,astra-k,2015,2021
+2884,Opel,opel,Astra,astra,Astra L,astra-l,2021,
+2885,Opel,opel,Astra GTC,astra-gtc,Astra GTC J,astra-gtc-j,2011,2018
+2886,Opel,opel,Astra OPC,astra-opc,Astra OPC J,astra-opc-j,2011,2018
+2887,Opel,opel,Cascada,cascada,Cascada,cascada,2013,2019
+2888,Opel,opel,Combo,combo,Combo C,combo-c,2001,2011
+2889,Opel,opel,Combo,combo,Combo D,combo-d,2012,2018
+2890,Opel,opel,Combo,combo,Combo E,combo-e,2018,
+2891,Opel,opel,Combo Life,combo-life,Combo Life B9,combo-life-b9,2021,
+2892,Opel,opel,Corsa,corsa,Corsa,corsa,2000,2006
+2893,Opel,opel,Corsa,corsa,Corsa D,corsa-d,2006,2014
+2894,Opel,opel,Corsa,corsa,Corsa E,corsa-e,2014,2019
+2895,Opel,opel,Corsa,corsa,Corsa F,corsa-f,2019,
+2896,Opel,opel,Corsa OPC,corsa-opc,Corsa OPC (D),corsa-opc-d,2007,2015
+2897,Opel,opel,Corsa OPC,corsa-opc,Corsa OPC II (E),corsa-opc-ii-e,2015,2018
+2898,Opel,opel,Crossland,crossland,Crossland,crossland,2020,
+2899,Opel,opel,Crossland X,crossland-x,Crossland X,crossland-x,2017,2020
+2900,Opel,opel,Frontera,frontera,Frontera,frontera,1998,2004
+2903,Opel,opel,GT,gt,GT,gt,2007,2009
+2901,Opel,opel,Grandland,grandland,Grandland,grandland,2021,
+2902,Opel,opel,Grandland X,grandland-x,Grandland X,grandland-x,2017,
+2904,Opel,opel,Insignia,insignia,Insignia A,insignia-a,2008,2017
+2905,Opel,opel,Insignia,insignia,Insignia B,insignia-b,2017,
+2906,Opel,opel,Insignia OPC,insignia-opc,Insignia OPC,insignia-opc,2009,2017
+2907,Opel,opel,Karl,karl,Karl,karl,2014,2019
+2908,Opel,opel,Meriva,meriva,Meriva,meriva,2003,2010
+2909,Opel,opel,Meriva,meriva,Meriva B,meriva-b,2010,2017
+2910,Opel,opel,Mokka,mokka,Mokka,mokka,2012,2019
+2911,Opel,opel,Mokka,mokka,Mokka II,mokka-ii,2020,
+2912,Opel,opel,Monterey,monterey,Monterey,monterey,1991,1999
+2913,Opel,opel,Omega,omega,Omega,omega,1994,2004
+2914,Opel,opel,Signum,signum,Signum,signum,2003,2008
+2915,Opel,opel,Speedster,speedster,Speedster,speedster,2000,2007
+2916,Opel,opel,Tigra,tigra,Tigra,tigra,1994,2009
+2918,Opel,opel,Vectra,vectra,Vectra B,vectra-b,1995,2002
+2917,Opel,opel,Vectra,vectra,Vectra C,vectra-c,2002,2008
+2919,Opel,opel,Vivaro,vivaro,Vivaro B,vivaro-b,2014,2019
+2920,Opel,opel,Vivaro,vivaro,Vivaro C,vivaro-c,2019,
+2921,Opel,opel,Zafira,zafira,Zafira,zafira,1999,2014
+2922,Opel,opel,Zafira Life,zafira-life,Zafira Life,zafira-life,2019,
+2923,Opel,opel,Zafira Tourer,zafira-tourer,Zafira Tourer,zafira-tourer,2012,2020
+2924,Peugeot,peugeot,1007,1007,1007,1007,2004,2009
+2925,Peugeot,peugeot,107,107,107,107,2005,2014
+2926,Peugeot,peugeot,108,108,108,108,2014,
+2927,Peugeot,peugeot,2008,2008,2008,2008,2013,2019
+2928,Peugeot,peugeot,2008,2008,2008 II,2008-ii,2019,
+2929,Peugeot,peugeot,206,206,206,206,1998,2012
+2930,Peugeot,peugeot,207,207,207,207,2006,2014
+2931,Peugeot,peugeot,208,208,208,208,2012,2019
+2932,Peugeot,peugeot,208,208,208 II (Ux),208-ii-ux,2019,
+2933,Peugeot,peugeot,3008,3008,3008,3008,2009,2017
+2934,Peugeot,peugeot,3008,3008,3008 II (P84),3008-ii-p84,2016,
+2935,Peugeot,peugeot,301,301,301,301,2012,
+2936,Peugeot,peugeot,307,307,307,307,2000,2011
+2937,Peugeot,peugeot,308,308,308,308,2007,2013
+2938,Peugeot,peugeot,308,308,308 II (T9),308-ii-t9,2013,
+2939,Peugeot,peugeot,4007,4007,4007,4007,2007,2012
+2940,Peugeot,peugeot,4008,4008,4008,4008,2012,
+2941,Peugeot,peugeot,406,406,406,406,1995,2004
+2942,Peugeot,peugeot,407,407,407,407,2004,2010
+2943,Peugeot,peugeot,408,408,408,408,2010,2017
+2944,Peugeot,peugeot,408,408,408 II,408-ii,2015,
+2945,Peugeot,peugeot,5008,5008,5008,5008,2009,2016
+2946,Peugeot,peugeot,5008,5008,5008 II,5008-ii,2017,
+2947,Peugeot,peugeot,508,508,508,508,2011,2018
+2948,Peugeot,peugeot,508,508,508 II,508-ii,2018,
+2949,Peugeot,peugeot,607,607,607,607,2000,2010
+2950,Peugeot,peugeot,807,807,807,807,2002,2014
+2951,Peugeot,peugeot,Boxer,boxer,Boxer,boxer,2008,2014
+2952,Peugeot,peugeot,Expert,expert,Expert III,expert-iii,2016,
+2953,Peugeot,peugeot,Landtrek,landtrek,Landtrek,landtrek,2020,
+2954,Peugeot,peugeot,Manager,manager,Manager,manager,2017,
+2955,Peugeot,peugeot,Partner,partner,Partner,partner,1996,
+2956,Peugeot,peugeot,Partner Crossway,partner-crossway,Partner Crossway,partner-crossway,2021,
+2957,Peugeot,peugeot,Partner Rapid,partner-rapid,Partner Rapid,partner-rapid,2021,
+2958,Peugeot,peugeot,RCZ Sport,rcz-sport,RCZ Sport,rcz-sport,2010,2015
+2959,Peugeot,peugeot,Rifter,rifter,Rifter,rifter,2018,
+2960,Peugeot,peugeot,Traveller,traveller,Traveller,traveller,2016,
+2961,Plymouth,plymouth,Road Runner,road-runner,Road Runner,road-runner,1968,1970
+2962,Pontiac,pontiac,Aztec,aztec,Aztec,aztec,2001,2005
+2963,Pontiac,pontiac,Bonneville,bonneville,Bonneville,bonneville,1999,2005
+2964,Pontiac,pontiac,Firebird,firebird,Firebird,firebird,1993,2002
+2965,Pontiac,pontiac,G5 Pursuit,g5-pursuit,G5 Pursuit,g5-pursuit,2004,2010
+2966,Pontiac,pontiac,G6,g6,G6,g6,2004,2010
+2967,Pontiac,pontiac,G8,g8,G8,g8,2008,2009
+2970,Pontiac,pontiac,GTO,gto,GTO,gto,2004,2006
+2968,Pontiac,pontiac,Grand AM,grand-am,Grand AM,grand-am,1998,2005
+2969,Pontiac,pontiac,Grand Prix,grand-prix,Grand Prix,grand-prix,1996,2008
+2971,Pontiac,pontiac,Montana,montana,Montana,montana,1997,2005
+2972,Pontiac,pontiac,Montana,montana,Montana II,montana-ii,2006,2009
+2973,Pontiac,pontiac,Solstice,solstice,Solstice,solstice,2005,2010
+2974,Pontiac,pontiac,Sunfire,sunfire,Sunfire,sunfire,1995,2005
+2975,Pontiac,pontiac,Torrent,torrent,Torrent,torrent,2005,2009
+2976,Pontiac,pontiac,Vibe,vibe,Vibe,vibe,2002,2009
+2977,Porsche,porsche,718 Boxster,718-boxster,718 Boxster IV (982),718-boxster-iv-982,2016,
+2978,Porsche,porsche,718 Cayman,718-cayman,718 Cayman III (982),718-cayman-iii-982,2016,
+2979,Porsche,porsche,911,911,911,911,1997,2012
+2980,Porsche,porsche,911,911,911 (991),911-991,2011,2018
+2981,Porsche,porsche,911,911,911 (992),911-992,2018,
+2982,Porsche,porsche,Boxster,boxster,Boxster,boxster,1996,2012
+2983,Porsche,porsche,Boxster,boxster,Boxster III (981),boxster-iii-981,2012,2016
+2984,Porsche,porsche,Cayenne,cayenne,Cayenne,cayenne,2002,2010
+2985,Porsche,porsche,Cayenne,cayenne,Cayenne II (958),cayenne-ii-958,2010,2017
+2986,Porsche,porsche,Cayenne,cayenne,Cayenne III,cayenne-iii,2017,
+2987,Porsche,porsche,Cayman,cayman,Cayman,cayman,2005,2013
+2988,Porsche,porsche,Cayman,cayman,Cayman II (981),cayman-ii-981,2013,2016
+2989,Porsche,porsche,Macan,macan,Macan,macan,2014,
+2990,Porsche,porsche,Macan,macan,Macan II,macan-ii,2024,
+2991,Porsche,porsche,Panamera,panamera,Panamera,panamera,2009,2016
+2992,Porsche,porsche,Panamera,panamera,Panamera II (971),panamera-ii-971,2016,2024
+2993,Porsche,porsche,Panamera,panamera,Panamera III (972),panamera-iii-972,2024,
+2994,Porsche,porsche,Taycan,taycan,Taycan,taycan,2020,
+2995,RAM,ram,1500,1500,"1500 IV (DS, DJ)",1500-iv-ds-dj,2011,2018
+2996,RAM,ram,1500,1500,1500 V (DT),1500-v-dt,2019,
+2997,RAM,ram,1500 Classic,1500-classic,"1500 Classic (DS, DJ)",1500-classic-ds-dj,2019,
+2999,RAM,ram,1500 REV,1500-rev,1500 REV,1500-rev,2025,
+3000,RAM,ram,1500 RHO,1500-rho,1500 RHO,1500-rho,2024,
+2998,RAM,ram,1500 Ramcharger,1500-ramcharger,1500 Ramcharger,1500-ramcharger,2025,
+3001,RAM,ram,1500 TRX,1500-trx,1500 TRX,1500-trx,2021,
+3002,RAM,ram,2500,2500,"2500 IV (DS, DJ)",2500-iv-ds-dj,2009,
+3003,RAM,ram,3500,3500,"3500 IV (DS, DJ)",3500-iv-ds-dj,2009,
+3004,RAM,ram,Promaster 1500,promaster-1500,Promaster 1500,promaster-1500,2013,
+3005,Ravon,ravon,Gentra,gentra,Gentra,gentra,2015,2019
+3006,Renault,renault,4 E-Tech,4-e-tech,4 E-Tech,4-e-tech,2025,
+3007,Renault,renault,5 E-Tech,5-e-tech,5 E-Tech,5-e-tech,2024,
+3008,Renault,renault,Alaskan,alaskan,Alaskan,alaskan,2016,2020
+3009,Renault,renault,Arkana,arkana,Arkana,arkana,2019,
+3010,Renault,renault,Austral,austral,Austral,austral,2022,
+3011,Renault,renault,Avantime,avantime,Avantime,avantime,2001,2004
+3012,Renault,renault,Captur,captur,Captur,captur,2013,2020
+3013,Renault,renault,Captur,captur,Captur II (JB/JE),captur-ii-jb-je,2019,
+3014,Renault,renault,Clio,clio,Clio II,clio-ii,1998,2005
+3015,Renault,renault,Clio,clio,Clio III,clio-iii,2005,2014
+3016,Renault,renault,Clio,clio,Clio IV,clio-iv,2012,2019
+3017,Renault,renault,Clio,clio,Clio V (BF),clio-v-bf,2019,
+3018,Renault,renault,Duster,duster,Duster,duster,2010,2021
+3019,Renault,renault,Duster,duster,Duster II,duster-ii,2018,
+3020,Renault,renault,Duster Oroch,duster-oroch,Duster Oroch,duster-oroch,2015,2022
+3021,Renault,renault,Espace,espace,Espace,espace,1996,2014
+3022,Renault,renault,Espace,espace,Espace V,espace-v,2015,2023
+3023,Renault,renault,Espace,espace,Espace VI,espace-vi,2023,
+3024,Renault,renault,Express,express,Express,express,2020,
+3025,Renault,renault,Fluence,fluence,Fluence,fluence,2010,2019
+3026,Renault,renault,Grand Kangoo,grand-kangoo,Grand Kangoo,grand-kangoo,2024,
+3027,Renault,renault,Grand Scenic,grand-scenic,Grand Scenic III (JZ),grand-scenic-iii-jz,2009,2016
+3028,Renault,renault,Grand Scenic,grand-scenic,Grand Scenic IV (R9),grand-scenic-iv-r9,2016,2023
+3029,Renault,renault,Kadjar,kadjar,Kadjar,kadjar,2015,
+3030,Renault,renault,Kangoo,kangoo,Kangoo,kangoo,1998,2008
+3031,Renault,renault,Kangoo,kangoo,Kangoo II,kangoo-ii,2008,2022
+3032,Renault,renault,Kangoo,kangoo,Kangoo III (RFK),kangoo-iii-rfk,2021,
+3033,Renault,renault,Kangoo Van,kangoo-van,Kangoo Van,kangoo-van,2021,
+3034,Renault,renault,Kaptur,kaptur,Kaptur,kaptur,2016,2022
+3035,Renault,renault,Kardian,kardian,Kardian,kardian,2023,
+3036,Renault,renault,Kiger,kiger,Kiger,kiger,2021,
+3037,Renault,renault,Koleos,koleos,Koleos,koleos,2008,2016
+3038,Renault,renault,Koleos,koleos,Koleos II,koleos-ii,2017,
+3039,Renault,renault,Kwid,kwid,Kwid,kwid,2015,
+3040,Renault,renault,Laguna,laguna,Laguna,laguna,1993,2015
+3041,Renault,renault,Latitude,latitude,Latitude,latitude,2010,2018
+3042,Renault,renault,Logan,logan,Logan,logan,2004,2012
+3043,Renault,renault,Logan,logan,Logan II,logan-ii,2012,
+3044,Renault,renault,Logan Stepway,logan-stepway,Logan Stepway,logan-stepway,2018,2022
+3045,Renault,renault,Master,master,Master,master,2011,
+3046,Renault,renault,Megane,megane,Megane,megane,1996,2008
+3047,Renault,renault,Megane,megane,Megane III,megane-iii,2008,2016
+3048,Renault,renault,Megane,megane,Megane IV (9A),megane-iv-9a,2016,
+3049,Renault,renault,Megane E-Tech,megane-e-tech,Megane E-Tech,megane-e-tech,2022,
+3050,Renault,renault,Modus,modus,Modus,modus,2004,2012
+3051,Renault,renault,Rafale,rafale,Rafale,rafale,2024,
+3052,Renault,renault,Sandero,sandero,Sandero,sandero,2007,2013
+3053,Renault,renault,Sandero,sandero,Sandero II,sandero-ii,2013,
+3054,Renault,renault,Sandero Stepway,sandero-stepway,Sandero Stepway,sandero-stepway,2008,2013
+3055,Renault,renault,Sandero Stepway,sandero-stepway,Sandero Stepway II,sandero-stepway-ii,2013,2022
+3056,Renault,renault,Scenic,scenic,Scenic,scenic,1996,2009
+3057,Renault,renault,Scenic,scenic,Scenic III,scenic-iii,2009,2016
+3058,Renault,renault,Scenic,scenic,Scenic IV (J9),scenic-iv-j9,2016,2023
+3059,Renault,renault,Scenic E-Tech,scenic-e-tech,Scenic E-Tech,scenic-e-tech,2023,
+3060,Renault,renault,Symbioz,symbioz,Symbioz,symbioz,2024,
+3061,Renault,renault,Symbol,symbol,Symbol,symbol,2002,2022
+3062,Renault,renault,Symbol,symbol,Symbol II,symbol-ii,2008,2012
+3063,Renault,renault,Symbol,symbol,Symbol III,symbol-iii,2012,2022
+3064,Renault,renault,Taliant,taliant,Taliant,taliant,2021,
+3065,Renault,renault,Talisman,talisman,Talisman,talisman,2015,2022
+3066,Renault,renault,Trafic,trafic,Trafic,trafic,2001,2014
+3067,Renault,renault,Trafic,trafic,Trafic III,trafic-iii,2014,
+3068,Renault,renault,Triber,triber,Triber,triber,2019,
+3069,Renault,renault,Twingo,twingo,Twingo,twingo,1993,2007
+3070,Renault,renault,Twingo,twingo,Twingo II,twingo-ii,2007,2014
+3071,Renault,renault,Twingo,twingo,Twingo III,twingo-iii,2014,
+3072,Renault,renault,Twizy,twizy,Twizy,twizy,2012,
+3073,Renault,renault,Vel Satis,vel-satis,Vel Satis,vel-satis,2002,2009
+3074,Renault,renault,Wind,wind,Wind,wind,2010,2013
+3075,Renault,renault,Zoe,zoe,Zoe,zoe,2012,
+3076,Rolls-Royce,rolls-royce,Cullinan,cullinan,Cullinan,cullinan,2018,
+3077,Rolls-Royce,rolls-royce,Dawn,dawn,Dawn,dawn,2015,2022
+3078,Rolls-Royce,rolls-royce,Ghost,ghost,Ghost,ghost,2009,2014
+3079,Rolls-Royce,rolls-royce,Ghost,ghost,Ghost II,ghost-ii,2014,
+3080,Rolls-Royce,rolls-royce,Phantom,phantom,Phantom,phantom,2003,2016
+3081,Rolls-Royce,rolls-royce,Phantom,phantom,Phantom VIII,phantom-viii,2017,
+3082,Rolls-Royce,rolls-royce,Spectre,spectre,Spectre,spectre,2023,
+3083,Rolls-Royce,rolls-royce,Wraith,wraith,Wraith,wraith,2013,2022
+3084,Rover,rover,25,25,25,25,1999,2008
+3085,Rover,rover,400,400,400,400,1996,2000
+3086,Rover,rover,45,45,45,45,2000,2008
+3087,Rover,rover,600,600,600,600,1999,2004
+3088,Rover,rover,75,75,75,75,1999,2005
+3089,Rover,rover,Streetwise,streetwise,Streetwise,streetwise,2003,2005
+3090,Saab,saab,9-2x,9-2x,9-2x,9-2x,2004,2007
+3091,Saab,saab,9-3,9-3,9-3,9-3,2003,2014
+3092,Saab,saab,9-4x,9-4x,9-4x,9-4x,2011,2012
+3093,Saab,saab,9-5,9-5,9-5,9-5,1997,2010
+3094,Saab,saab,9-5,9-5,9-5 II,9-5-ii,2010,2012
+3095,Saab,saab,9-7x,9-7x,9-7x,9-7x,2005,2009
+3096,Saturn,saturn,Aura,aura,Aura,aura,2007,2010
+3097,Saturn,saturn,Ion,ion,Ion,ion,2003,2007
+3098,Saturn,saturn,LW,lw,LW,lw,1998,2004
+3099,Saturn,saturn,Outlook,outlook,Outlook,outlook,2006,2010
+3100,Saturn,saturn,SC,sc,SC,sc,1999,2002
+3101,Saturn,saturn,Sky,sky,Sky,sky,2007,2010
+3102,Saturn,saturn,Vue,vue,Vue,vue,2002,2007
+3103,Scion,scion,FR-S,fr-s,FR-S,fr-s,2012,2016
+3104,Scion,scion,tC,tc,tC,tc,2004,2010
+3105,Scion,scion,tC,tc,tC II,tc-ii,2011,2016
+3106,Scion,scion,xA,xa,xA,xa,2003,2007
+3107,Scion,scion,xB,xb,xB,xb,2003,2007
+3108,Scion,scion,xB,xb,xB II,xb-ii,2008,2015
+3109,Scion,scion,xD,xd,xD,xd,2007,2014
+3110,Seat,seat,Alhambra,alhambra,Alhambra,alhambra,1998,2010
+3111,Seat,seat,Alhambra,alhambra,Alhambra II (7N),alhambra-ii-7n,2010,2022
+3112,Seat,seat,Altea,altea,Altea,altea,2004,2015
+3113,Seat,seat,Altea Freetrack,altea-freetrack,Altea Freetrack,altea-freetrack,2007,2015
+3114,Seat,seat,Altea XL,altea-xl,Altea XL,altea-xl,2007,2015
+3115,Seat,seat,Arona,arona,Arona,arona,2017,
+3116,Seat,seat,Arosa,arosa,Arosa,arosa,1997,2006
+3117,Seat,seat,Ateca,ateca,Ateca,ateca,2016,
+3118,Seat,seat,Cordoba,cordoba,Cordoba,cordoba,1999,2009
+3119,Seat,seat,Exeo,exeo,Exeo,exeo,2008,2013
+3120,Seat,seat,Ibiza,ibiza,Ibiza,ibiza,2002,2008
+3121,Seat,seat,Ibiza,ibiza,Ibiza IV (6J),ibiza-iv-6j,2008,2017
+3122,Seat,seat,Ibiza,ibiza,Ibiza V,ibiza-v,2017,
+3123,Seat,seat,Leon,leon,Leon,leon,1999,2007
+3124,Seat,seat,Leon,leon,Leon III (5F),leon-iii-5f,2011,2020
+3125,Seat,seat,Leon,leon,Leon IV (KL),leon-iv-kl,2020,
+3126,Seat,seat,Mii,mii,Mii,mii,2012,2021
+3127,Seat,seat,Tarraco,tarraco,Tarraco,tarraco,2018,
+3128,Seat,seat,Toledo,toledo,Toledo,toledo,2004,2008
+3129,Seat,seat,Toledo,toledo,Toledo IV (NH),toledo-iv-nh,2011,2018
+3130,Seres,seres,M5,m5,M5,m5,2024,
+3131,Seres,seres,M7,m7,M7,m7,2024,
+3132,Seres,seres,Seres 3,seres-3,Seres 3,seres-3,2022,
+3133,Seres,seres,Seres 5,seres-5,Seres 5,seres-5,2022,
+3134,Seres,seres,Seres 7,seres-7,Seres 7,seres-7,2024,
+3135,Skoda,skoda,Citigo,citigo,Citigo,citigo,2011,2020
+3136,Skoda,skoda,Elroq,elroq,Elroq,elroq,2024,
+3137,Skoda,skoda,Enyaq iV,enyaq-iv,Enyaq iV,enyaq-iv,2020,
+3138,Skoda,skoda,Fabia,fabia,Fabia,fabia,1999,2007
+3139,Skoda,skoda,Fabia,fabia,Fabia II,fabia-ii,2007,2014
+3140,Skoda,skoda,Fabia,fabia,Fabia III (NJ),fabia-iii-nj,2014,2022
+3141,Skoda,skoda,Fabia,fabia,Fabia IV (PJ),fabia-iv-pj,2021,
+3142,Skoda,skoda,Felicia,felicia,Felicia,felicia,1995,2000
+3143,Skoda,skoda,Kamiq,kamiq,Kamiq,kamiq,2019,
+3144,Skoda,skoda,Karoq,karoq,Karoq,karoq,2017,
+3145,Skoda,skoda,Kodiaq,kodiaq,Kodiaq,kodiaq,2016,2024
+3146,Skoda,skoda,Kodiaq,kodiaq,Kodiaq II,kodiaq-ii,2024,
+3147,Skoda,skoda,Octavia,octavia,Octavia,octavia,1995,2004
+3148,Skoda,skoda,Octavia,octavia,Octavia II,octavia-ii,2004,2013
+3149,Skoda,skoda,Octavia,octavia,"Octavia III (5E, A7)",octavia-iii-5e-a7,2013,2020
+3150,Skoda,skoda,Octavia,octavia,Octavia IV,octavia-iv,2019,
+3151,Skoda,skoda,Octavia Scout,octavia-scout,Octavia Scout,octavia-scout,2007,2013
+3152,Skoda,skoda,Octavia Scout,octavia-scout,Octavia Scout IV,octavia-scout-iv,2020,
+3153,Skoda,skoda,Octavia Tour,octavia-tour,Octavia Tour,octavia-tour,2006,2013
+3154,Skoda,skoda,Praktik,praktik,Praktik,praktik,2007,2015
+3155,Skoda,skoda,Rapid,rapid,Rapid,rapid,2012,2020
+3156,Skoda,skoda,Rapid,rapid,Rapid II,rapid-ii,2019,
+3157,Skoda,skoda,Rapid Spaceback (NH1),rapid-spaceback-nh1,Rapid Spaceback (NH1),rapid-spaceback-nh1,2013,2020
+3158,Skoda,skoda,Roomster,roomster,Roomster,roomster,2006,2015
+3159,Skoda,skoda,Scala,scala,Scala,scala,2019,
+3160,Skoda,skoda,Superb,superb,Superb,superb,2002,2015
+3161,Skoda,skoda,Superb,superb,Superb III,superb-iii,2015,2024
+3162,Skoda,skoda,Superb,superb,Superb IV,superb-iv,2023,
+3163,Skoda,skoda,Yeti,yeti,Yeti,yeti,2009,2023
+3164,Smart,smart,#1,1,#1,1,2022,
+3165,Smart,smart,#3,3,#3,3,2023,
+3166,Smart,smart,#5,5,#5,5,2024,
+3167,Smart,smart,Forfour,forfour,Forfour,forfour,2004,2006
+3168,Smart,smart,Forfour,forfour,Forfour II,forfour-ii,2014,2022
+3169,Smart,smart,Fortwo,fortwo,Fortwo,fortwo,1997,2007
+3170,Smart,smart,Fortwo,fortwo,Fortwo II,fortwo-ii,2007,2014
+3171,Smart,smart,Fortwo,fortwo,Fortwo III,fortwo-iii,2014,
+3172,Smart,smart,Roadster,roadster,Roadster,roadster,2003,2007
+3173,Soueast,soueast,S07,s07,S07,s07,2024,
+3174,Soueast,soueast,S09,s09,S09,s09,2024,
+3175,Ssang Yong,ssang-yong,Actyon,actyon,Actyon,actyon,2005,2010
+3176,Ssang Yong,ssang-yong,Actyon,actyon,Actyon II,actyon-ii,2010,2021
+3177,Ssang Yong,ssang-yong,Actyon Sports,actyon-sports,Actyon Sports,actyon-sports,2006,2012
+3178,Ssang Yong,ssang-yong,Actyon Sports,actyon-sports,Actyon Sports II,actyon-sports-ii,2012,
+3179,Ssang Yong,ssang-yong,Chairman,chairman,Chairman (H),chairman-h,1997,2014
+3180,Ssang Yong,ssang-yong,Chairman,chairman,Chairman II (W),chairman-ii-w,2008,
+3181,Ssang Yong,ssang-yong,Korando,korando,Korando,korando,2002,2007
+3182,Ssang Yong,ssang-yong,Korando,korando,Korando III,korando-iii,2010,2020
+3183,Ssang Yong,ssang-yong,Korando,korando,Korando IV (C300),korando-iv-c300,2019,
+3184,Ssang Yong,ssang-yong,Kyron,kyron,Kyron,kyron,2005,2016
+3185,Ssang Yong,ssang-yong,LUVi,luvi,LUVi,luvi,2015,2021
+3186,Ssang Yong,ssang-yong,Musso,musso,Musso,musso,1993,2007
+3187,Ssang Yong,ssang-yong,Musso,musso,Musso II (Q200),musso-ii-q200,2018,
+3188,Ssang Yong,ssang-yong,Musso Grand,musso-grand,Musso Grand,musso-grand,2020,
+3189,Ssang Yong,ssang-yong,Musso Sport,musso-sport,Musso Sport,musso-sport,2004,2007
+3190,Ssang Yong,ssang-yong,Rexton,rexton,Rexton,rexton,2001,2006
+3191,Ssang Yong,ssang-yong,Rexton,rexton,Rexton II,rexton-ii,2006,2012
+3192,Ssang Yong,ssang-yong,Rexton,rexton,Rexton III,rexton-iii,2012,2017
+3193,Ssang Yong,ssang-yong,Rexton,rexton,Rexton IV,rexton-iv,2017,
+3194,Ssang Yong,ssang-yong,Rexton Sports,rexton-sports,Rexton Sports,rexton-sports,2018,
+3195,Ssang Yong,ssang-yong,Rodius,rodius,Rodius,rodius,2004,2013
+3196,Ssang Yong,ssang-yong,Rodius,rodius,Rodius II,rodius-ii,2013,2019
+3197,Ssang Yong,ssang-yong,Stavic,stavic,Stavic,stavic,2013,
+3198,Ssang Yong,ssang-yong,Tivoli,tivoli,Tivoli,tivoli,2015,
+3199,Ssang Yong,ssang-yong,Tivoli Grand,tivoli-grand,Tivoli Grand,tivoli-grand,2021,
+3200,Ssang Yong,ssang-yong,Torres,torres,Torres,torres,2022,
+3201,Ssang Yong,ssang-yong,Torres EVX,torres-evx,Torres EVX,torres-evx,2023,
+3202,Ssang Yong,ssang-yong,XLV,xlv,XLV,xlv,2016,
+3203,Subaru,subaru,Ascent,ascent,Ascent,ascent,2018,
+3205,Subaru,subaru,BRZ,brz,BRZ,brz,2012,2023
+3206,Subaru,subaru,BRZ,brz,BRZ II,brz-ii,2021,
+3204,Subaru,subaru,Baja,baja,Baja,baja,2002,2007
+3207,Subaru,subaru,Crosstrek,crosstrek,Crosstrek II (GT),crosstrek-ii-gt,2018,2023
+3208,Subaru,subaru,Crosstrek,crosstrek,Crosstrek III,crosstrek-iii,2022,
+3209,Subaru,subaru,Exiga,exiga,Exiga,exiga,2008,2015
+3210,Subaru,subaru,Forester,forester,Forester,forester,1997,2008
+3211,Subaru,subaru,Forester,forester,Forester III (SH),forester-iii-sh,2008,2013
+3212,Subaru,subaru,Forester,forester,Forester IV (SJ),forester-iv-sj,2013,2019
+3213,Subaru,subaru,Forester,forester,Forester V (SK),forester-v-sk,2018,2025
+3214,Subaru,subaru,Forester,forester,Forester VI (SL),forester-vi-sl,2024,
+3215,Subaru,subaru,Impreza,impreza,Impreza,impreza,1992,2012
+3216,Subaru,subaru,Impreza,impreza,"Impreza IV (GJ, GP)",impreza-iv-gj-gp,2013,2016
+3217,Subaru,subaru,Impreza,impreza,Impreza V,impreza-v,2017,2023
+3218,Subaru,subaru,Impreza,impreza,Impreza VI,impreza-vi,2023,
+3219,Subaru,subaru,Impreza WRX,impreza-wrx,Impreza WRX,impreza-wrx,2001,2007
+3220,Subaru,subaru,Impreza WRX,impreza-wrx,Impreza WRX III,impreza-wrx-iii,2007,2013
+3221,Subaru,subaru,Impreza WRX STI,impreza-wrx-sti,Impreza WRX STI,impreza-wrx-sti,2000,2007
+3222,Subaru,subaru,Impreza WRX STI,impreza-wrx-sti,Impreza WRX STI III,impreza-wrx-sti-iii,2007,2013
+3223,Subaru,subaru,Justy,justy,Justy,justy,1995,2003
+3224,Subaru,subaru,Justy,justy,Justy III,justy-iii,2003,2006
+3225,Subaru,subaru,Legacy,legacy,Legacy,legacy,1994,2014
+3226,Subaru,subaru,Legacy,legacy,"Legacy VI (BN, BS)",legacy-vi-bn-bs,2015,2020
+3227,Subaru,subaru,Legacy,legacy,Legacy VII (BW),legacy-vii-bw,2020,
+3228,Subaru,subaru,Levorg,levorg,Levorg,levorg,2014,2020
+3229,Subaru,subaru,Levorg,levorg,Levorg II (VN),levorg-ii-vn,2020,
+3230,Subaru,subaru,Outback,outback,Outback,outback,1997,2014
+3231,Subaru,subaru,Outback,outback,Outback V (BS),outback-v-bs,2015,2021
+3232,Subaru,subaru,Outback,outback,Outback VI,outback-vi,2020,
+3233,Subaru,subaru,Solterra,solterra,Solterra,solterra,2022,
+3234,Subaru,subaru,Traviq,traviq,Traviq,traviq,2001,2006
+3235,Subaru,subaru,Tribeca,tribeca,Tribeca,tribeca,2005,2014
+3236,Subaru,subaru,WRX,wrx,WRX (VA),wrx-va,2014,2023
+3237,Subaru,subaru,WRX,wrx,WRX II (VB),wrx-ii-vb,2022,
+3238,Subaru,subaru,XV,xv,XV,xv,2012,2017
+3239,Subaru,subaru,XV,xv,XV II (GT),xv-ii-gt,2017,
+3240,Suzuki,suzuki,Alto,alto,Alto,alto,2002,2006
+3241,Suzuki,suzuki,Alto,alto,Alto VII (HA25),alto-vii-ha25,2009,2014
+3242,Suzuki,suzuki,Alto,alto,Alto VIII (HA36),alto-viii-ha36,2014,
+3243,Suzuki,suzuki,Baleno,baleno,Baleno,baleno,1995,2003
+3244,Suzuki,suzuki,Baleno,baleno,Baleno III,baleno-iii,2016,2023
+3245,Suzuki,suzuki,Baleno,baleno,Baleno IV,baleno-iv,2022,
+3246,Suzuki,suzuki,Celerio,celerio,Celerio,celerio,2014,2021
+3247,Suzuki,suzuki,Ciaz,ciaz,Ciaz,ciaz,2014,
+3248,Suzuki,suzuki,Ertiga,ertiga,Ertiga,ertiga,2012,2018
+3249,Suzuki,suzuki,Ertiga,ertiga,Ertiga II,ertiga-ii,2018,
+3250,Suzuki,suzuki,Grand Vitara,grand-vitara,Grand Vitara,grand-vitara,1998,2006
+3251,Suzuki,suzuki,Grand Vitara,grand-vitara,Grand Vitara II (JT),grand-vitara-ii-jt,2005,2014
+3252,Suzuki,suzuki,Grand Vitara XL7,grand-vitara-xl7,Grand Vitara XL7,grand-vitara-xl7,1998,2014
+3253,Suzuki,suzuki,Ignis,ignis,Ignis,ignis,2000,2008
+3254,Suzuki,suzuki,Ignis,ignis,Ignis II (MF),ignis-ii-mf,2016,
+3255,Suzuki,suzuki,Jimny,jimny,Jimny,jimny,1998,2018
+3256,Suzuki,suzuki,Jimny,jimny,Jimny IV (JB64),jimny-iv-jb64,2018,
+3257,Suzuki,suzuki,Kizashi,kizashi,Kizashi,kizashi,2009,2015
+3258,Suzuki,suzuki,Liana,liana,Liana,liana,2002,2007
+3259,Suzuki,suzuki,S-Presso,s-presso,S-Presso,s-presso,2019,
+3265,Suzuki,suzuki,SX4,sx4,SX4,sx4,2006,2015
+3266,Suzuki,suzuki,SX4,sx4,SX4 II (S-Cross),sx4-ii-s-cross,2013,2021
+3260,Suzuki,suzuki,Splash,splash,Splash,splash,2008,2016
+3261,Suzuki,suzuki,Swift,swift,Swift,swift,2005,2010
+3262,Suzuki,suzuki,Swift,swift,Swift II (AZG),swift-ii-azg,2010,2017
+3263,Suzuki,suzuki,Swift,swift,Swift III (A2L),swift-iii-a2l,2017,2025
+3264,Suzuki,suzuki,Swift,swift,Swift IV,swift-iv,2023,
+3267,Suzuki,suzuki,Vitara,vitara,Vitara (LY),vitara-ly,2015,
+3269,Suzuki,suzuki,Wagon R,wagon-r,Wagon R+,wagon-r,2000,2006
+3268,Suzuki,suzuki,Wagon R,wagon-r,Wagon R V,wagon-r-v,2012,2017
+3270,Suzuki,suzuki,XL6,xl6,XL6,xl6,2019,
+3271,Suzuki,suzuki,XL7,xl7,XL7,xl7,2020,
+3272,Tank,tank,300,300,300,300,2020,
+3273,Tank,tank,400,400,400,400,2023,
+3274,Tank,tank,500,500,500,500,2022,
+3275,Tank,tank,700,700,700,700,2024,
+3276,Tesla,tesla,Cybertruck,cybertruck,Cybertruck,cybertruck,2023,
+3277,Tesla,tesla,Model 3,model-3,Model 3,model-3,2017,
+3279,Tesla,tesla,Model S,model-s,Model S,model-s,2012,2021
+3278,Tesla,tesla,Model S,model-s,Model S Refresh,model-s-refresh,2021,
+3280,Tesla,tesla,Model X,model-x,Model X,model-x,2015,
+3281,Tesla,tesla,Model Y,model-y,Model Y,model-y,2019,
+3282,Tesla,tesla,Roadster,roadster,Roadster,roadster,2008,2012
+3283,Tesla,tesla,Roadster,roadster,Roadster II,roadster-ii,2023,
+3284,Toyota,toyota,4Runner,4runner,4Runner,4runner,1995,2009
+3285,Toyota,toyota,4Runner,4runner,4Runner V (N280),4runner-v-n280,2009,
+3286,Toyota,toyota,Alphard,alphard,Alphard,alphard,2002,2008
+3287,Toyota,toyota,Alphard,alphard,Alphard II,alphard-ii,2008,2015
+3288,Toyota,toyota,Alphard,alphard,Alphard III,alphard-iii,2015,
+3289,Toyota,toyota,Auris,auris,Auris,auris,2007,2012
+3290,Toyota,toyota,Auris,auris,Auris II (E180),auris-ii-e180,2012,2018
+3291,Toyota,toyota,Avalon,avalon,Avalon,avalon,2000,2012
+3292,Toyota,toyota,Avalon,avalon,Avalon IV,avalon-iv,2012,2018
+3293,Toyota,toyota,Avalon,avalon,Avalon V,avalon-v,2019,2023
+3294,Toyota,toyota,Avensis,avensis,Avensis,avensis,1997,2010
+3295,Toyota,toyota,Avensis,avensis,Avensis III (T270),avensis-iii-t270,2009,2018
+3296,Toyota,toyota,Avensis Verso,avensis-verso,Avensis Verso,avensis-verso,2001,2010
+3297,Toyota,toyota,Aygo,aygo,Aygo,aygo,2005,2014
+3298,Toyota,toyota,Aygo,aygo,Aygo II,aygo-ii,2014,2022
+3299,Toyota,toyota,Aygo X,aygo-x,Aygo X,aygo-x,2021,
+3300,Toyota,toyota,BZ4X,bz4x,BZ4X,bz4x,2022,
+3301,Toyota,toyota,C+pod,c-pod,C+pod,c-pod,2020,
+3302,Toyota,toyota,C-HR,c-hr,C-HR,c-hr,2016,
+3303,Toyota,toyota,C-HR,c-hr,C-HR II,c-hr-ii,2023,
+3304,Toyota,toyota,Caldina,caldina,Caldina III,caldina-iii,2002,2007
+3305,Toyota,toyota,Camry,camry,Camry,camry,1996,2006
+3306,Toyota,toyota,Camry,camry,Camry VII (XV40),camry-vii-xv40,2006,2011
+3307,Toyota,toyota,Camry,camry,Camry VIII (XV50),camry-viii-xv50,2011,2017
+3308,Toyota,toyota,Camry,camry,Camry IX (XV70),camry-ix-xv70,2017,
+3309,Toyota,toyota,Celica,celica,Celica,celica,1999,2006
+3310,Toyota,toyota,Corolla,corolla,Corolla,corolla,1995,2006
+3311,Toyota,toyota,Corolla,corolla,Corolla X (E140),corolla-x-e140,2006,2013
+3312,Toyota,toyota,Corolla,corolla,Corolla X (E150),corolla-x-e150,2006,2013
+3313,Toyota,toyota,Corolla,corolla,Corolla XI (E170) (US),corolla-xi-e170-us,2012,
+3314,Toyota,toyota,Corolla,corolla,Corolla XI (E170),corolla-xi-e170,2012,
+3315,Toyota,toyota,Corolla,corolla,Corolla XII (E210),corolla-xii-e210,2018,
+3316,Toyota,toyota,Corolla Cross,corolla-cross,Corolla Cross,corolla-cross,2020,
+3317,Toyota,toyota,Corolla Verso,corolla-verso,Corolla Verso,corolla-verso,2002,2007
+3318,Toyota,toyota,Corolla Verso,corolla-verso,Corolla Verso II,corolla-verso-ii,2004,2009
+3319,Toyota,toyota,Crown,crown,Crown XV (S220),crown-xv-s220,2018,2022
+3320,Toyota,toyota,Crown,crown,Crown XVI,crown-xvi,2022,
+3321,Toyota,toyota,FJ Cruiser,fj-cruiser,FJ Cruiser,fj-cruiser,2007,2016
+3322,Toyota,toyota,Fortuner,fortuner,Fortuner,fortuner,2004,2015
+3323,Toyota,toyota,Fortuner,fortuner,Fortuner II (AN160),fortuner-ii-an160,2015,
+3324,Toyota,toyota,GT 86,gt-86,GT 86,gt-86,2012,2021
+3325,Toyota,toyota,GT 86,gt-86,GT 86 II,gt-86-ii,2021,
+3326,Toyota,toyota,Harrier,harrier,Harrier III,harrier-iii,2013,2020
+3327,Toyota,toyota,Harrier,harrier,Harrier IV,harrier-iv,2020,
+3328,Toyota,toyota,Hiace,hiace,Hiace,hiace,2006,2019
+3329,Toyota,toyota,Hiace,hiace,Hiace VI (H300),hiace-vi-h300,2019,
+3330,Toyota,toyota,Highlander,highlander,Highlander,highlander,2000,2007
+3331,Toyota,toyota,Highlander,highlander,Highlander II (XU40),highlander-ii-xu40,2007,2013
+3332,Toyota,toyota,Highlander,highlander,Highlander III (U50),highlander-iii-u50,2013,2020
+3333,Toyota,toyota,Highlander,highlander,Highlander IV,highlander-iv,2020,
+3334,Toyota,toyota,Hilux,hilux,Hilux,hilux,2005,2015
+3335,Toyota,toyota,Hilux,hilux,Hilux VIII,hilux-viii,2015,
+3343,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 80,land-cruiser-80,1990,1997
+3344,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 90,land-cruiser-90,1996,2002
+3339,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 100 GX,land-cruiser-100-gx,1998,2006
+3340,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 100 VX,land-cruiser-100-vx,1998,2007
+3342,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 200,land-cruiser-200,2007,2021
+3341,Toyota,toyota,Land Cruiser,land-cruiser,Land Cruiser 300,land-cruiser-300,2021,
+3345,Toyota,toyota,Land Cruiser Prado,land-cruiser-prado,Land Cruiser Prado,land-cruiser-prado,2002,2009
+3346,Toyota,toyota,Land Cruiser Prado,land-cruiser-prado,Land Cruiser Prado (J150),land-cruiser-prado-j150,2009,
+3352,Toyota,toyota,MR2,mr2,MR2,mr2,1999,2007
+3347,Toyota,toyota,Mark II,mark-ii,Mark II (X110),mark-ii-x110,2000,2004
+3348,Toyota,toyota,Matrix,matrix,Matrix,matrix,2002,2007
+3349,Toyota,toyota,Matrix,matrix,Matrix II (E140),matrix-ii-e140,2008,2014
+3350,Toyota,toyota,Mirai,mirai,Mirai,mirai,2014,2020
+3351,Toyota,toyota,Mirai,mirai,Mirai II,mirai-ii,2020,
+3353,Toyota,toyota,Picnic,picnic,Picnic,picnic,1995,2001
+3354,Toyota,toyota,Previa,previa,Previa,previa,2000,2006
+3355,Toyota,toyota,Previa,previa,Previa III (XR50),previa-iii-xr50,2006,
+3356,Toyota,toyota,Prius,prius,Prius,prius,2003,2009
+3357,Toyota,toyota,Prius,prius,Prius III (XW30),prius-iii-xw30,2009,2015
+3358,Toyota,toyota,Prius,prius,Prius IV (XW50),prius-iv-xw50,2015,
+3359,Toyota,toyota,Prius Prime,prius-prime,Prius Prime,prius-prime,2017,2023
+3360,Toyota,toyota,Prius Prime,prius-prime,Prius Prime II,prius-prime-ii,2023,
+3361,Toyota,toyota,RAV4,rav4,RAV4,rav4,1994,2012
+3362,Toyota,toyota,RAV4,rav4,RAV4 IV (HA40),rav4-iv-ha40,2013,2018
+3363,Toyota,toyota,RAV4,rav4,RAV4 V (XA50),rav4-v-xa50,2019,
+3364,Toyota,toyota,Sequoia,sequoia,Sequoia,sequoia,2001,2007
+3365,Toyota,toyota,Sequoia,sequoia,Sequoia II,sequoia-ii,2008,
+3366,Toyota,toyota,Sienna,sienna,Sienna,sienna,2002,2010
+3367,Toyota,toyota,Sienna,sienna,Sienna III (XL30),sienna-iii-xl30,2010,
+3368,Toyota,toyota,Sienna,sienna,Sienna IV (XL40),sienna-iv-xl40,2021,
+3369,Toyota,toyota,Supra,supra,Supra V (J29/DB),supra-v-j29-db,2019,
+3370,Toyota,toyota,Tacoma,tacoma,Tacoma,tacoma,2005,2015
+3371,Toyota,toyota,Tacoma,tacoma,Tacoma III,tacoma-iii,2015,
+3372,Toyota,toyota,Tundra,tundra,Tundra,tundra,1999,2006
+3373,Toyota,toyota,Tundra,tundra,Tundra II (XK50),tundra-ii-xk50,2007,2022
+3374,Toyota,toyota,Tundra,tundra,Tundra III (XK70),tundra-iii-xk70,2022,
+3375,Toyota,toyota,Venza,venza,Venza,venza,2008,2016
+3376,Toyota,toyota,Verso,verso,Verso,verso,2009,
+3377,Toyota,toyota,Vitz,vitz,Vitz II,vitz-ii,2005,2010
+3378,Toyota,toyota,Vitz,vitz,Vitz III,vitz-iii,2010,
+3379,Toyota,toyota,Wish,wish,Wish,wish,2003,2009
+3380,Toyota,toyota,Wish,wish,Wish II,wish-ii,2009,2017
+3381,Toyota,toyota,Yaris,yaris,Yaris,yaris,1999,2013
+3382,Toyota,toyota,Yaris,yaris,Yaris III,yaris-iii,2011,
+3383,Toyota,toyota,Yaris,yaris,Yaris IV (XP210),yaris-iv-xp210,2019,
+3384,Toyota,toyota,Yaris Cross,yaris-cross,Yaris Cross (XP210),yaris-cross-xp210,2020,
+3385,Toyota,toyota,Yaris Verso,yaris-verso,Yaris Verso,yaris-verso,1999,2005
+3336,Toyota,toyota,iQ,iq,iQ,iq,2008,2016
+3337,Toyota,toyota,ist,ist,ist,ist,2002,2007
+3338,Toyota,toyota,ist,ist,ist II,ist-ii,2007,2016
+3386,UAZ,uaz,3153 Gusar,3153-gusar,3153 Gusar,3153-gusar,1996,2013
+3387,UAZ,uaz,3159 Bars,3159-bars,3159 Bars,3159-bars,1999,2005
+3388,UAZ,uaz,3160,3160,3160,3160,1997,2005
+3389,UAZ,uaz,3162 Simbir,3162-simbir,3162 Simbir,3162-simbir,1999,2005
+3390,UAZ,uaz,Buhanka,buhanka,Buhanka 3741,buhanka-3741,1985,
+3391,UAZ,uaz,Buhanka,buhanka,Buhanka 3303,buhanka-3303,1985,
+3392,UAZ,uaz,Buhanka,buhanka,Buhanka 3909 Farmer,buhanka-3909-farmer,1985,
+3393,UAZ,uaz,Patriot Sport,patriot-sport,Patriot Sport,patriot-sport,2010,2013
+3394,UAZ,uaz,Pickup,pickup,Pickup,pickup,2008,
+3395,UAZ,uaz,Profi,profi,Profi,profi,2017,
+3397,UAZ,uaz,Патриот,,Hunter,hunter,2003,
+3396,UAZ,uaz,Патриот,,Patriot,patriot,2005,
+3398,VAZ,vaz,2101-2107,2101-2107,2101-2107,2101-2107,1976,2012
+3399,VAZ,vaz,"2108, 2109, 21099",2108-2109-21099,"2108, 2109, 21099",2108-2109-21099,1984,2004
+3400,VAZ,vaz,"2110, 2111, 2112",2110-2111-2112,"2110, 2111, 2112",2110-2111-2112,1996,2014
+3401,VAZ,vaz,"2113, 2114, 2115",2113-2114-2115,"2113, 2114, 2115",2113-2114-2115,1997,2015
+3402,VAZ,vaz,4x4 Urban,4x4-urban,4x4 Urban,4x4-urban,2014,2021
+3403,VAZ,vaz,Aura,aura,Aura,aura,2024,
+3404,VAZ,vaz,Granta,granta,Granta,granta,2011,2018
+3405,VAZ,vaz,Granta,granta,Granta II,granta-ii,2018,
+3406,VAZ,vaz,Granta Cross,granta-cross,Granta Cross,granta-cross,2019,
+3407,VAZ,vaz,Iskra,iskra,Iskra,iskra,2025,
+3408,VAZ,vaz,Largus,largus,Largus,largus,2012,
+3409,VAZ,vaz,Largus Cross,largus-cross,Largus Cross,largus-cross,2015,
+3410,VAZ,vaz,Niva Bronto,niva-bronto,Niva Bronto,niva-bronto,2021,
+3411,VAZ,vaz,Niva Legend,niva-legend,Niva Legend,niva-legend,2021,
+3412,VAZ,vaz,Niva Sport,niva-sport,Niva Sport,niva-sport,2025,
+3413,VAZ,vaz,Niva Travel,niva-travel,Niva Travel,niva-travel,2021,
+3414,VAZ,vaz,Vesta Cross,vesta-cross,Vesta Cross,vesta-cross,2018,
+3416,VAZ,vaz,Vesta SW,vesta-sw,Vesta SW,vesta-sw,2017,
+3415,VAZ,vaz,Vesta Sport,vesta-sport,Vesta Sport,vesta-sport,2018,2022
+3417,VAZ,vaz,XRay,xray,XRay,xray,2016,2022
+3418,VAZ,vaz,XRay Cross,xray-cross,XRay Cross,xray-cross,2018,2022
+3422,VAZ,vaz,Веста,,Oka,oka,1988,2008
+3420,VAZ,vaz,Веста,,Kalina,kalina,2004,2013
+3423,VAZ,vaz,Веста,,Priora,priora,2007,2018
+3419,VAZ,vaz,Веста,,Vesta,vesta,2015,
+3421,VAZ,vaz,Нива 4X4,4x4,Niva 4X4,niva-4x4,1977,2021
+3424,Volkswagen,volkswagen,Amarok,amarok,Amarok,amarok,2010,
+3425,Volkswagen,volkswagen,Amarok,amarok,Amarok II,amarok-ii,2022,
+3426,Volkswagen,volkswagen,Arteon,arteon,Arteon,arteon,2017,
+3427,Volkswagen,volkswagen,Atlas,atlas,Atlas,atlas,2017,
+3428,Volkswagen,volkswagen,Beetle,beetle,Beetle (A5),beetle-a5,2011,
+3429,Volkswagen,volkswagen,Bora,bora,Bora,bora,1998,2005
+3432,Volkswagen,volkswagen,CC,cc,CC,cc,2012,2017
+3433,Volkswagen,volkswagen,CC,cc,CC II,cc-ii,2021,
+3430,Volkswagen,volkswagen,Caddy,caddy,Caddy,caddy,2004,2020
+3431,Volkswagen,volkswagen,Caddy,caddy,Caddy V,caddy-v,2020,
+3434,Volkswagen,volkswagen,Crafter,crafter,Crafter,crafter,2008,2017
+3435,Volkswagen,volkswagen,Crafter,crafter,Crafter II,crafter-ii,2017,
+3436,Volkswagen,volkswagen,CrossGolf,crossgolf,CrossGolf,crossgolf,2007,2009
+3437,Volkswagen,volkswagen,CrossPolo,crosspolo,CrossPolo,crosspolo,2006,2009
+3438,Volkswagen,volkswagen,CrossTouran,crosstouran,CrossTouran,crosstouran,2007,2015
+3439,Volkswagen,volkswagen,Eos,eos,Eos,eos,2006,2015
+3440,Volkswagen,volkswagen,Fox,fox,Fox,fox,2005,2011
+3441,Volkswagen,volkswagen,Golf,golf,Golf III,golf-iii,1991,1998
+3442,Volkswagen,volkswagen,Golf,golf,Golf IV,golf-iv,1997,2002
+3443,Volkswagen,volkswagen,Golf,golf,Golf V,golf-v,2003,2008
+3444,Volkswagen,volkswagen,Golf,golf,Golf V Plus,golf-v-plus,2005,2009
+3445,Volkswagen,volkswagen,Golf,golf,Golf VI,golf-vi,2009,2013
+3446,Volkswagen,volkswagen,Golf,golf,Golf VII,golf-vii,2013,2020
+3447,Volkswagen,volkswagen,Golf,golf,Golf VIII,golf-viii,2019,
+3448,Volkswagen,volkswagen,ID.3,id-3,ID.3,id-3,2020,
+3449,Volkswagen,volkswagen,ID.4,id-4,ID.4,id-4,2020,
+3450,Volkswagen,volkswagen,ID.4 X,id-4-x,ID.4 X,id-4-x,2021,
+3451,Volkswagen,volkswagen,ID.5,id-5,ID.5,id-5,2022,
+3452,Volkswagen,volkswagen,ID.6 Crozz,id-6-crozz,ID.6 Crozz,id-6-crozz,2021,
+3453,Volkswagen,volkswagen,ID.6 X,id-6-x,ID.6 X,id-6-x,2021,
+3454,Volkswagen,volkswagen,ID.7,id-7,ID.7,id-7,2023,
+3455,Volkswagen,volkswagen,ID.Buzz,id-buzz,ID.Buzz,id-buzz,2022,
+3456,Volkswagen,volkswagen,Jetta,jetta,Jetta,jetta,2005,2011
+3457,Volkswagen,volkswagen,Jetta,jetta,Jetta VI (A6),jetta-vi-a6,2010,2019
+3458,Volkswagen,volkswagen,Jetta,jetta,Jetta VII (A7),jetta-vii-a7,2018,
+3459,Volkswagen,volkswagen,Lupo,lupo,Lupo,lupo,1998,2005
+3460,Volkswagen,volkswagen,Multivan,multivan,Multivan,multivan,2003,2015
+3461,Volkswagen,volkswagen,Multivan,multivan,Multivan VI (T6),multivan-vi-t6,2015,
+3462,Volkswagen,volkswagen,New Beetle,new-beetle,New Beetle,new-beetle,1998,2007
+3463,Volkswagen,volkswagen,Passat,passat,Passat,passat,2000,2014
+3464,Volkswagen,volkswagen,Passat,passat,Passat VIII (B8),passat-viii-b8,2014,
+3465,Volkswagen,volkswagen,Passat CC,passat-cc,Passat CC,passat-cc,2008,2012
+3466,Volkswagen,volkswagen,Phaeton,phaeton,Phaeton,phaeton,2002,2016
+3467,Volkswagen,volkswagen,Pointer,pointer,Pointer,pointer,1993,1997
+3468,Volkswagen,volkswagen,Polo,polo,Polo,polo,2001,2009
+3470,Volkswagen,volkswagen,Polo,polo,Polo V,polo-v,2009,2018
+3469,Volkswagen,volkswagen,Polo,polo,Polo V Sedan,polo-v-sedan,2010,2022
+3471,Volkswagen,volkswagen,Polo,polo,Polo VI,polo-vi,2017,
+3472,Volkswagen,volkswagen,Routan,routan,Routan,routan,2008,2014
+3473,Volkswagen,volkswagen,Scirocco,scirocco,Scirocco,scirocco,2008,2017
+3474,Volkswagen,volkswagen,Sharan,sharan,Sharan,sharan,1995,2009
+3475,Volkswagen,volkswagen,Sharan,sharan,Sharan II,sharan-ii,2010,2022
+3476,Volkswagen,volkswagen,T-Cross,t-cross,T-Cross,t-cross,2018,
+3477,Volkswagen,volkswagen,T-Roc,t-roc,T-Roc,t-roc,2017,
+3478,Volkswagen,volkswagen,T-Roc R,t-roc-r,T-Roc R,t-roc-r,2019,
+3479,Volkswagen,volkswagen,Taigo,taigo,Taigo,taigo,2021,
+3480,Volkswagen,volkswagen,Taos,taos,Taos,taos,2020,
+3481,Volkswagen,volkswagen,Tayron,tayron,Tayron,tayron,2019,
+3482,Volkswagen,volkswagen,Teramont,teramont,Teramont,teramont,2017,
+3483,Volkswagen,volkswagen,Teramont X,teramont-x,Teramont X,teramont-x,2019,
+3484,Volkswagen,volkswagen,Tiguan,tiguan,Tiguan,tiguan,2007,2016
+3485,Volkswagen,volkswagen,Tiguan,tiguan,Tiguan II,tiguan-ii,2016,
+3486,Volkswagen,volkswagen,Tiguan X,tiguan-x,Tiguan X,tiguan-x,2020,
+3487,Volkswagen,volkswagen,Touareg,touareg,Touareg,touareg,2002,2010
+3488,Volkswagen,volkswagen,Touareg,touareg,Touareg II (7P5),touareg-ii-7p5,2010,2018
+3489,Volkswagen,volkswagen,Touareg,touareg,Touareg III,touareg-iii,2018,
+3490,Volkswagen,volkswagen,Touran,touran,Touran,touran,2003,2015
+3491,Volkswagen,volkswagen,Touran,touran,Touran II,touran-ii,2015,
+3493,Volkswagen,volkswagen,Transporter,transporter,Transporter,transporter,1990,1995
+3492,Volkswagen,volkswagen,Transporter,transporter,Transporter IV Facelift,transporter-iv-facelift,1996,2003
+3494,Volkswagen,volkswagen,Transporter,transporter,Transporter V,transporter-v,2004,2015
+3495,Volkswagen,volkswagen,Transporter,transporter,Transporter VI,transporter-vi,2015,
+3496,Volkswagen,volkswagen,Up,up,Up,up,2011,
+3497,Volvo,volvo,C30,c30,C30,c30,2007,2013
+3498,Volvo,volvo,C40,c40,C40,c40,2021,
+3499,Volvo,volvo,C70,c70,C70 II,c70-ii,2006,2013
+3500,Volvo,volvo,C70 Convertible,c70-convertible,C70 Convertible,c70-convertible,1997,2006
+3501,Volvo,volvo,C70 Coupe,c70-coupe,C70 Coupe,c70-coupe,1996,2007
+3502,Volvo,volvo,EC40,ec40,EC40,ec40,2024,
+3503,Volvo,volvo,ES90,es90,ES90,es90,2025,
+3504,Volvo,volvo,EX30,ex30,EX30,ex30,2023,
+3505,Volvo,volvo,EX30 Cross Country,ex30-cross-country,EX30 Cross Country,ex30-cross-country,2025,
+3506,Volvo,volvo,EX40,ex40,EX40,ex40,2024,
+3507,Volvo,volvo,EX90,ex90,EX90,ex90,2023,
+3508,Volvo,volvo,S40,s40,S40,s40,1995,2004
+3509,Volvo,volvo,S40,s40,S40 II,s40-ii,2004,2012
+3510,Volvo,volvo,S60,s60,S60,s60,2000,2009
+3511,Volvo,volvo,S60,s60,S60 II,s60-ii,2010,2018
+3512,Volvo,volvo,S60,s60,S60 III,s60-iii,2019,
+3513,Volvo,volvo,S70,s70,S70,s70,1996,2000
+3514,Volvo,volvo,S80,s80,S80,s80,1998,2006
+3515,Volvo,volvo,S80,s80,S80 II,s80-ii,2007,2016
+3516,Volvo,volvo,S90,s90,S90,s90,1997,1998
+3517,Volvo,volvo,S90,s90,S90 II,s90-ii,2016,
+3518,Volvo,volvo,V40,v40,V40,v40,1995,2002
+3520,Volvo,volvo,V40,v40,V40 II,v40-ii,2012,2021
+3519,Volvo,volvo,V40,v40,V40 II Cross Country,v40-ii-cross-country,2013,2020
+3521,Volvo,volvo,V50,v50,V50,v50,2004,2012
+3522,Volvo,volvo,V60,v60,V60,v60,2011,2018
+3523,Volvo,volvo,V60,v60,V60 II,v60-ii,2018,
+3524,Volvo,volvo,V60 Cross Country,v60-cross-country,V60 Cross Country II,v60-cross-country-ii,2019,
+3525,Volvo,volvo,V70,v70,V70,v70,1996,2008
+3526,Volvo,volvo,V70,v70,V70 III,v70-iii,2008,2016
+3528,Volvo,volvo,V90,v90,V90,v90,1996,1998
+3527,Volvo,volvo,V90,v90,V90 Cross Country,v90-cross-country,2016,
+3529,Volvo,volvo,V90,v90,V90 II,v90-ii,2016,
+3530,Volvo,volvo,XC40,xc40,XC40,xc40,2017,
+3531,Volvo,volvo,XC60,xc60,XC60,xc60,2008,2017
+3532,Volvo,volvo,XC60,xc60,XC60 II,xc60-ii,2017,
+3533,Volvo,volvo,XC70,xc70,XC70,xc70,2001,2007
+3534,Volvo,volvo,XC70,xc70,XC70 III,xc70-iii,2007,2016
+3535,Volvo,volvo,XC90,xc90,XC90,xc90,2002,2014
+3536,Volvo,volvo,XC90,xc90,XC90 II,xc90-ii,2014,
+3537,Voyah,voyah,Dream,dream,Dream,dream,2021,
+3538,Voyah,voyah,Free,free,Free,free,2021,
+3539,Voyah,voyah,Passion,passion,Passion,passion,2023,
+3540,Wiesmann,wiesmann,Thunderball,thunderball,Thunderball,thunderball,2022,
+3541,Zeekr,zeekr,001,001,001,001,2021,
+3542,Zeekr,zeekr,007,007,007,007,2023,
+3543,Zeekr,zeekr,009,009,009,009,2022,
+3544,Zeekr,zeekr,7X,7x,7X,7x,2024,
+3545,Zeekr,zeekr,9X,9x,9X,9x,2025,
+3546,Zeekr,zeekr,X,x,X,x,2023,
