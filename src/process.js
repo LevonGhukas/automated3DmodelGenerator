@@ -99,6 +99,15 @@ export async function processImage(inputPath, outputPath, options) {
     : alpha;
   for (let pixel = 0; pixel < alpha.length; pixel++) data[pixel * 4 + 3] = softAlpha[pixel];
 
+  // size 0 = keep the original canvas (like the reference image): only the
+  // background becomes transparent, no trimming or resizing.
+  if (!size) {
+    await sharp(data, { raw: { width, height, channels: 4 } })
+      .webp({ quality: webpQuality, alphaQuality: 100 })
+      .toFile(outputPath);
+    return outputPath;
+  }
+
   const inner = Math.round(size * (1 - 2 * marginPercent / 100));
   const car = await sharp(data, { raw: { width, height, channels: 4 } })
     .extract({ left, top, width: right - left + 1, height: bottom - top + 1 })

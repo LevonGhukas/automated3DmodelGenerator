@@ -1,10 +1,10 @@
 {
   "provider": "chatgpt",
-  "promptTemplate": "3D render of a [CAR NAME], matte dark grey clay model,\nfront three-quarter view from slightly above, car facing left,\nwhole car visible with space around it, soft shadow under the car,\nplain solid white background, no text, no logo, studio lighting",
+  "promptTemplate": "3D render of a [CAR NAME], matte dark grey clay model,\nfront three-quarter view from slightly above, car facing left,\nwhole car visible with space around it, windows closed (glass in the same matte clay, interior not visible),\nno shadow under the car, plain solid white background, no text, no logo, studio lighting",
   "referenceImage": {
     "enabled": true,
-    "path": "assets/style-reference.jpg",
-    "instruction": "Generate a new image. Match the style of the attached reference image exactly (same clay material, colour, camera angle, framing, lighting, shadow and white background), but show the car described below instead of the car in the reference."
+    "path": "assets/style-reference-v2-white.jpg",
+    "instruction": "Generate a new image. Match the style of the attached reference image exactly (same clay material, colour, camera angle, framing, lighting, closed windows, no shadow and white background), but show the car described below instead of the car in the reference."
   },
   "server": {
     "sshTarget": "root@62.171.145.28",
@@ -88,8 +88,8 @@
     }
   },
   "output": {
-    "enabled": false,
-    "size": 450,
+    "enabled": true,
+    "size": 0,
     "marginPercent": 4,
     "webpQuality": 90,
     "edgeFeatherPx": 0.6,

@@ -105,7 +105,12 @@ async function login(config) {
       );
     }
   }
-  const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', chat.url], { stdio: 'ignore' });
+  // Chrome encrypts saved logins (cookies) with a key from the system keychain.
+  // Playwright always starts Chrome with a substitute key (these two flags), so
+  // the login Chrome must use the same ones, or the automated Chrome cannot
+  // decrypt the login and the site looks logged out.
+  const keyFlags = ['--use-mock-keychain', '--password-store=basic'];
+  const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', ...keyFlags, chat.url], { stdio: 'ignore' });
 
   console.log(`\nGoogle Chrome opened with the project profile (${profileDir}).`);
   console.log(`Sign in to ${chat.name} there, check that it works, then CLOSE THE CHROME WINDOW to finish.\n`);
