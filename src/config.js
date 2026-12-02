@@ -32,6 +32,14 @@ export function loadConfig() {
   return config;
 }
 
+/** Settings of the chat website selected by "provider" in config.json. */
+export function providerConfig(config) {
+  const name = config.provider ?? 'gemini';
+  const chat = config[name];
+  if (!chat?.selectors) throw new Error(`config.json: "provider" is "${name}", but there is no "${name}" section with selectors.`);
+  return chat;
+}
+
 export function resolveFromRoot(relativeOrAbsolute) {
   return path.resolve(ROOT_DIR, relativeOrAbsolute);
 }

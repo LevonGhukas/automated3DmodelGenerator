@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
-import { loadConfig, resolveFromRoot } from './config.js';
+import { loadConfig, resolveFromRoot, providerConfig } from './config.js';
 import { loadCars, loadNames, filterCars } from './cars.js';
 import { nameFor, generateNames, buildPrompt } from './names.js';
 import { exportCars } from './export.js';
@@ -89,8 +89,9 @@ const DEFAULT_CHROME_PATHS = {
  */
 async function login(config) {
   const { spawn, spawnSync } = await import('node:child_process');
-  const chromePath = config.gemini.chromePath || DEFAULT_CHROME_PATHS[process.platform];
-  const profileDir = resolveFromRoot(config.gemini.profileDir);
+  const chat = providerConfig(config);
+  const chromePath = chat.chromePath || DEFAULT_CHROME_PATHS[process.platform];
+  const profileDir = resolveFromRoot(chat.profileDir);
 
   // If a Chrome with this profile is already running (e.g. the automated one from
   // `npm start`), a new Chrome would just open a window INSIDE that automated
@@ -104,10 +105,10 @@ async function login(config) {
       );
     }
   }
-  const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', config.gemini.url], { stdio: 'ignore' });
+  const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', chat.url], { stdio: 'ignore' });
 
   console.log(`\nGoogle Chrome opened with the project profile (${profileDir}).`);
-  console.log('Sign in to Google there, check that Gemini works, then CLOSE THE CHROME WINDOW to finish.\n');
+  console.log(`Sign in to ${chat.name} there, check that it works, then CLOSE THE CHROME WINDOW to finish.\n`);
   await new Promise((resolve, reject) => {
     chrome.on('error', (error) => reject(new Error(
       `Cannot start Google Chrome at "${chromePath}": ${error.message}. Set "chromePath" in config.json.`)));
@@ -123,7 +124,7 @@ async function status(config, filters, show) {
   const counts = { pending: 0, failed: 0, gaveUp: 0, generated: 0, uploaded: 0 };
   for (const car of cars) {
     const s = state.get(car.id);
-    if (s.status === 'failed' && s.attempts >= config.gemini.maxAttemptsPerCar) counts.gaveUp++;
+    if (s.status === 'failed' && s.attempts >= providerConfig(config).maxAttemptsPerCar) counts.gaveUp++;
     else counts[s.status]++;
   }
   console.log(`Cars: ${cars.length}  |  with DeepSeek name: ${cars.filter((c) => names[c.id]).length}`);

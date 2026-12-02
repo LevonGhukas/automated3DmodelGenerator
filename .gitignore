@@ -3,6 +3,7 @@ node_modules/
 
 # Logged-in Google session of the automation browser: never commit it.
 browser-profile/
+browser-profile-*/
 
 # Generated output and run state (machine-specific).
 images/

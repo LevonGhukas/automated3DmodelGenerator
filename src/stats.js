@@ -56,7 +56,7 @@ function parseAttempts(text) {
     if (/\[INFO\]\s+saved images\//.test(line)) {
       current.outcome = 'success';
       failuresSoFar.delete(current.carId);
-    } else if (line.includes('Gemini usage limit reached')) {
+    } else if (/usage limit reached/.test(line)) {
       current.outcome = 'limit';
       current.error = 'daily limit message';
     } else if (line.includes('the browser closed while working')) {
@@ -66,7 +66,7 @@ function parseAttempts(text) {
       const failed = line.match(/failed \(attempt \d+\/\d+\): (.*?)(?: \(screenshot: .*\))?$/);
       if (failed) {
         current.outcome = 'failed';
-        current.error = failed[1].replace(/^Gemini answered without an image: /, '').slice(0, 90);
+        current.error = failed[1].replace(/^(Gemini|ChatGPT) answered without an image: /, '').slice(0, 90);
         failuresSoFar.set(current.carId, (failuresSoFar.get(current.carId) ?? 0) + 1);
       }
     }

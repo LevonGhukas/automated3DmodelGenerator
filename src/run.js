@@ -1,10 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { PATHS, resolveFromRoot } from './config.js';
+import { PATHS, resolveFromRoot, providerConfig } from './config.js';
 import { loadCars, loadNames, filterCars } from './cars.js';
 import { nameFor, buildPrompt } from './names.js';
 import { State } from './state.js';
-import { GeminiSession, DailyLimitError, NotLoggedInError } from './gemini.js';
+import { ChatSession, DailyLimitError, NotLoggedInError } from './chat-session.js';
 import { createMinioClient, ensureBucket, objectKeyFor, uploadImage } from './upload.js';
 import { processImage } from './process.js';
 import { log } from './log.js';
@@ -22,7 +22,8 @@ process.on('SIGINT', () => {
  * then upload it to MinIO. Safe to stop and restart at any time.
  */
 export async function run(config, { limit, make, ids, upload = true, retryFailed = false } = {}) {
-  const { gemini, minio } = config;
+  const { minio } = config;
+  const chat = providerConfig(config);
   const cars = filterCars(loadCars(), { make, ids });
   const names = loadNames();
   const state = new State();
@@ -47,14 +48,14 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
 
   const needsImage = (car) => {
     const s = state.get(car.id);
-    return (s.status === 'pending' || s.status === 'failed') && s.attempts < gemini.maxAttemptsPerCar;
+    return (s.status === 'pending' || s.status === 'failed') && s.attempts < chat.maxAttemptsPerCar;
   };
   let queue = cars.filter(needsImage);
   if (limit) queue = queue.slice(0, limit);
-  log.info(`${queue.length} cars to generate (${cars.length} selected in total).`);
+  log.info(`${queue.length} cars to generate with ${chat.name} (${cars.length} selected in total).`);
   if (queue.length === 0) return;
 
-  let session = await GeminiSession.open(gemini);
+  let session = await ChatSession.open(chat);
   let consecutiveFailures = 0;
   let generatedThisRun = 0;
   let browserRestarts = 0;
@@ -63,8 +64,8 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
     for (let i = 0; i < queue.length && !stopRequested; i++) {
       const car = queue[i];
 
-      if (gemini.maxImagesPerDay > 0 && state.imagesToday() >= gemini.maxImagesPerDay) {
-        log.info(`Reached your own maxImagesPerDay (${gemini.maxImagesPerDay}). Waiting until tomorrow.`);
+      if (chat.maxImagesPerDay > 0 && state.imagesToday() >= chat.maxImagesPerDay) {
+        log.info(`Reached your own maxImagesPerDay (${chat.maxImagesPerDay}). Waiting until tomorrow.`);
         await sleep(msUntilTomorrow());
         i--; continue;
       }
@@ -75,7 +76,7 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
         browserRestarts++;
         if (browserRestarts > 10) throw new Error('The browser closed more than 10 times; stopping. Check that nobody closes the Chrome window and that the computer has enough memory.');
         log.warn(`The browser was closed. Opening a new one (restart ${browserRestarts}/10).`);
-        session = await GeminiSession.open(gemini);
+        session = await ChatSession.open(chat);
       }
 
       const carName = nameFor(car, names);
@@ -103,8 +104,8 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
 
         if (error instanceof DailyLimitError) {
           // Not the car's fault: retry the same car after waiting.
-          log.warn(`Gemini usage limit reached: "${error.message}". Waiting ${gemini.dailyLimitWaitHours}h before trying again.`);
-          await sleep(gemini.dailyLimitWaitHours * 3600_000);
+          log.warn(`${chat.name} usage limit reached: "${error.message}". Waiting ${chat.limitWaitMinutes} minutes before trying again.`);
+          await sleep(chat.limitWaitMinutes * 60_000);
           i--; continue;
         }
 
@@ -112,12 +113,12 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
         state.update(car.id, { status: 'failed', attempts, error: error.message.split('\n')[0] });
         const shot = path.join(PATHS.logs, `fail-${car.id}-${attempts}.png`);
         await session.screenshot(shot);
-        log.error(`  failed (attempt ${attempts}/${gemini.maxAttemptsPerCar}): ${error.message.split('\n')[0]} (screenshot: logs/${path.basename(shot)})`);
+        log.error(`  failed (attempt ${attempts}/${chat.maxAttemptsPerCar}): ${error.message.split('\n')[0]} (screenshot: logs/${path.basename(shot)})`);
 
         // Gemini's "something went wrong" errors are usually one-off, so retry the
         // same car soon, waiting a bit longer each time (backoff: 45s, 90s, ...).
-        if (attempts < gemini.maxAttemptsPerCar) {
-          const retryDelaySec = gemini.retryDelaySec * attempts;
+        if (attempts < chat.maxAttemptsPerCar) {
+          const retryDelaySec = chat.retryDelaySec * attempts;
           log.info(`  retrying #${car.id} in ${retryDelaySec}s`);
           await sleep(retryDelaySec * 1000);
           i--; continue;
@@ -128,17 +129,17 @@ export async function run(config, { limit, make, ids, upload = true, retryFailed
         // stop (that usually means Gemini changed its page).
         consecutiveFailures++;
         log.error(`  gave up on #${car.id} for now (retry later with --retry-failed)`);
-        if (consecutiveFailures >= gemini.maxConsecutiveFailures * 3) {
+        if (consecutiveFailures >= chat.maxConsecutiveFailures * 3) {
           throw new Error(`${consecutiveFailures} cars in a row failed all attempts; stopping. Check logs/ and the selectors in config.json.`);
         }
-        if (consecutiveFailures % gemini.maxConsecutiveFailures === 0) {
-          log.warn(`${consecutiveFailures} cars in a row failed. Pausing ${gemini.failurePauseMinutes} minutes before continuing.`);
-          await sleep(gemini.failurePauseMinutes * 60_000);
+        if (consecutiveFailures % chat.maxConsecutiveFailures === 0) {
+          log.warn(`${consecutiveFailures} cars in a row failed. Pausing ${chat.failurePauseMinutes} minutes before continuing.`);
+          await sleep(chat.failurePauseMinutes * 60_000);
         }
       }
 
       if (i < queue.length - 1 && !stopRequested) {
-        const delaySec = randomBetween(gemini.minDelaySec, gemini.maxDelaySec);
+        const delaySec = randomBetween(chat.minDelaySec, chat.maxDelaySec);
         log.info(`  waiting ${delaySec}s`);
         await sleep(delaySec * 1000);
       }
