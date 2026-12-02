@@ -1,101 +1,170 @@
 # Automated car render generator
 
-Generates a clay-style render (see `assets/style-reference.jpg`) for every car
-generation in the autoparts database, using the **Gemini web app on a free Google
-account**, and uploads the images to MinIO.
+Generates a clay-style car render for every car generation in the autoparts
+database and uploads it to MinIO (S3-compatible storage) as a **transparent WebP**,
+in the style of `assets/style-reference-v2.webp`: matte dark grey clay, front
+three-quarter view facing left, closed windows, no shadow.
 
-**No Claude / Anthropic tokens are used.** The code calls no Anthropic API (you can
-check with `grep -ri "anthropic\|claude" src`). It only talks to:
+**No Claude / Anthropic tokens are used.** The code calls no Anthropic API (check
+with `grep -ri "anthropic" src`). The images come from the ChatGPT and Gemini
+desktop apps (or the Gemini website), using your own accounts.
 
-| Step | Service | Account |
-|---|---|---|
-| `export` | Postgres in `autoparts-services-db-1`, over SSH | your SSH key |
-| `names` | DeepSeek, via the DeepSeek Harness CLI (`dsh`) | your DeepSeek account |
-| `start` | gemini.google.com in a real Chrome window | your Google account |
-| `start` / `upload` | MinIO `autoparts-services-minio-1` | keys in `.env` |
+## Two ways to generate
+
+| Command | Uses | Runs on | Status |
+|---|---|---|---|
+| `npm run apps` | **ChatGPT + Gemini desktop apps**, both at the same time | macOS only | **main way** |
+| `npm start` | gemini.google.com in an automated Chrome (Playwright) | macOS, Linux, Windows | older, still works |
+
+`npm run apps` is faster: ChatGPT works through the car list **from the top**,
+Gemini **from the bottom**, until they meet in the middle. If one app hits its
+usage limit, it pauses and the other keeps going.
 
 ## How it works
 
 ```
-1. npm run export   DB (read-only)        -> data/cars.csv     one row per generation
-2. npm run names    DeepSeek              -> data/names.json   clean names, e.g. "Mercedes-Benz C-Class W205 (2014-2021)"
-3. npm start        Gemini web + MinIO    -> images/<id>.png   then car-renders/generations/<make>/<model>/<generation>.png
+1. npm run export   DB (read-only, over SSH)  -> data/cars.csv          one row per car generation
+2. npm run apps     ChatGPT + Gemini apps     -> images/originals/<id>.png   the untouched download
+                                              -> images/<id>.webp            transparent background
+                    MinIO                     -> car-renders/generations/<make>/<model>/<generation>.webp
 ```
 
-Every step is **resumable**. Progress is saved in `data/state.json` after each car,
-so you can stop (Ctrl+C) or restart the computer and run the same command again.
+For each car, the app worker:
 
-For each car, `npm start` opens a new Gemini chat, attaches the style reference
-image, pastes the prompt from `config.json` (with `[CAR NAME]` filled in), waits for
-the image, downloads it in full size and uploads it. When Gemini reports the
-free-plan limit, the script **waits** (`dailyLimitWaitHours`) and continues, so it
-can be left running for days.
+1. opens a new chat (ChatGPT: Chat mode, outside any project),
+2. pastes the reference image and the prompt from `config.json` (`[CAR NAME]` filled in),
+3. checks that exactly one image and the right prompt are in the message box, then sends,
+4. waits for the image and copies it out (ChatGPT: "Copy image"; Gemini: right-click > Copy Image),
+5. saves the original, converts it to a transparent WebP right away, and uploads the WebP.
 
-## Recommended split between computers
+Everything is **resumable**: progress is saved in `data/state.json` after each car,
+so you can stop (Ctrl+C) and run the same command again later. Cars already
+uploaded are skipped; images generated but not uploaded yet are uploaded first.
 
-- **This Mac** (it has SSH access and DeepSeek Harness): run `npm run export` and
-  `npm run names`, check `data/names.json`, and commit `data/cars.csv` +
-  `data/names.json`. These two steps need no `npm install`.
-- **The long-running computer**: clone the repo and run only `npm start`. It then
-  needs neither SSH nor DeepSeek, only Chrome, a Google login and the MinIO keys.
+### Why the apps are driven through the macOS Accessibility API
 
-## Setup on the long-running computer
+The desktop apps have no programming interface. The script reads and clicks their
+buttons the way a screen reader does (`src/mac/ax.jxa`, run with the built-in
+`osascript`), types with System Events, and moves images through the clipboard.
+Nothing extra is installed. Because there is only one mouse, keyboard and
+clipboard, a lock lets only one app use them at a time; the waiting for the
+image (most of the time) happens in parallel.
 
-Requirements: Node.js 20.12 or newer, Git, Google Chrome. It works on macOS,
-Windows and Linux, but it needs a desktop session (the browser window is visible).
+## Setup (macOS, for `npm run apps`)
+
+Requirements: Node.js 20.12 or newer, Git, and the **ChatGPT** and **Gemini**
+desktop apps, both installed, signed in and open.
 
 ```sh
 git clone <repo-url> automated3DmodelGenerator
 cd automated3DmodelGenerator
-npm install                       # installs playwright + minio
-cp .env.example .env              # then fill in MINIO_ACCESS_KEY / MINIO_SECRET_KEY
-npm run login                     # sign in to Google in the window, then close it
-npm start -- --limit 3            # test: 3 cars, check images/ and MinIO
-npm start                         # the real run
+npm install                       # playwright, minio, sharp
+cp .env.example .env              # then fill in the MINIO_* values
 ```
 
-If Chrome is not installed, set `"browserChannel": ""` in `config.json` and run
-`npx playwright install chromium` to use Playwright's own Chromium.
+Give your terminal app (Terminal, iTerm, ...) these permissions in **System
+Settings > Privacy & Security**, then quit and reopen the terminal:
 
-### Keep the computer awake
+- **Accessibility**: to read and click the apps' buttons and type.
+- **Screen & System Audio Recording**: only for the failure screenshots in `logs/`.
 
-- **macOS:** `caffeinate -dis npm start`
-- **Windows:** Settings → System → Power → set "Sleep" to *Never* (while plugged in).
-- **Linux:** disable suspend in your desktop's power settings.
+Test with two cars (one per app), without uploading:
+
+```sh
+npm run apps -- --limit 2 --no-upload
+```
+
+Check `images/<id>.webp`, then start the real run:
+
+```sh
+caffeinate -di npm run apps -- --retry-failed
+```
+
+`caffeinate -di` (built into macOS) keeps the Mac and the display awake: if the
+screen locks, the apps cannot be controlled.
+
+**While it runs, do not use the Mac.** The script takes over the mouse, keyboard
+and clipboard. It checks that the right app is in front before every keystroke,
+so it never types into other windows, but your clicks would disturb it.
+Every car leaves one chat in each app's history.
+
+## Setup for `npm start` (Gemini website, any OS)
+
+Needs Google Chrome and a desktop session (the browser window is visible).
+
+```sh
+npm run login                     # sign in to Google in the window, then close it
+npm start -- --limit 3            # test: 3 cars
+caffeinate -dis npm start         # the real run (macOS; see below for other systems)
+```
+
+`npm run login` opens a normal Chrome with the project's own profile
+(`browser-profile/`), so Google accepts the sign-in; the automated runs reuse it.
+Google may still refuse sign-in on some systems ("browser not secure").
+
+Keep the computer awake: on Windows set Sleep to *Never* (Settings > System >
+Power); on Linux disable suspend in the desktop's power settings.
 
 ## Commands
 
 ```sh
-npm run status                    # progress counts
-npm run status -- --show 5        # also print the next 5 prompts exactly as sent
-npm start -- --make Mercedes      # only one make
-npm start -- --ids 1031,1032      # only these generation ids
-npm start -- --no-upload          # generate only, upload later with: npm run upload
-npm start -- --retry-failed       # after the big run: retry cars that used up their attempts
-npm run names -- --redo           # regenerate all names
+npm run apps                          # generate with both desktop apps (macOS)
+npm run apps -- --only chatgpt        # only one app: chatgpt or gemini
+npm start                             # generate with the Gemini website
+# options for both:
+  --limit 10                          # only the first 10 cars (a test)
+  --make Mercedes                     # only one make
+  --ids 1031,1032                     # only these generation ids
+  --no-upload                         # generate only; upload later with: npm run upload
+  --retry-failed                      # give cars that used up their attempts a fresh start
+
+npm run upload                        # upload everything generated but not uploaded yet
+npm run status                        # progress counts
+npm run status -- --show 5            # also print the next 5 prompts exactly as sent
+npm run stats                         # success rates from logs/run.log
+npm run export                        # refresh data/cars.csv from the database (SSH)
 ```
 
-Logs are in `logs/run.log`. For each failed car there is a screenshot in `logs/`.
+Logs are in `logs/run.log`, with `[ChatGPT]` / `[Gemini]` in front of each app's
+lines. For every failed attempt there is a screenshot `logs/fail-<id>-<attempt>.png`.
 
 ## Configuration (`config.json`)
 
-- `promptTemplate`: your prompt. Must contain `[CAR NAME]`.
-- `referenceImage`: attaches `assets/style-reference.jpg` to every chat so all
-  images match one style. Set `enabled: false` to send the text prompt only.
-- `gemini.minDelaySec` / `maxDelaySec`: random pause between cars (be gentle).
-- `gemini.maxImagesPerDay`: your own daily cap (`0` = no cap, rely on Gemini's).
-- `gemini.dailyLimitWaitHours`: how long to wait after Gemini's limit message.
-- `gemini.maxAttemptsPerCar`, `maxConsecutiveFailures`: when to give up on a car,
-  and when to stop the run entirely (usually means Gemini changed its page).
-- `gemini.selectors`: CSS selectors for the Gemini page. **If Gemini changes its
-  layout, this is the place to fix it.** The failure screenshots in `logs/` help.
-- `minio.bucket` / `prefix`: where images go. The bucket is created if missing.
+- `promptTemplate`: the prompt. Must contain `[CAR NAME]`.
+- `referenceImage`: the style reference sent with every prompt
+  (`assets/style-reference-v2-white.jpg`: the reference on white, because the
+  generators are asked for a white background that is then removed), and the
+  instruction text placed before the prompt.
+- `apps`: the desktop-app workers.
+  - `maxAttemptsPerCar`: attempts before a car is skipped (until `--retry-failed`).
+  - `chatgpt` / `gemini`: `enabled`, `from` (`start` or `end` of the list),
+    `responseTimeoutSec`, the pause between cars (`minDelaySec` / `maxDelaySec`),
+    `retryDelaySec`, `limitPattern` (text that means "usage limit reached") and
+    `limitWaitMinutes` (how long to pause then, if the app gives no reset time).
+  - `bundleId`, `processName`, `composerLabel`: how the app and its message box
+    are found. **If an app update renames a button, the failure screenshots in
+    `logs/` show it; the labels are in `src/apps/*.js`.**
+- `gemini`: settings of `npm start` (the website): pacing, limits and the CSS
+  `selectors` of the Gemini page. `chatgpt` holds the same for chatgpt.com
+  (experimental, blocked by its human check when automated).
+- `output`: the WebP conversion. `size: 0` keeps the original canvas (like the
+  reference); a number makes a square of that size. `whiteMinBrightness` decides
+  what counts as white background; `shadowStepTolerance: 0` keeps shadow removal
+  off (the renders have no shadow, and it could cut into smooth car panels).
+- `minio`: `bucket` and `prefix` of the uploads. The bucket is created if missing.
+- `deepseek`: optional clean car names via DeepSeek (`npm run names`). Disabled;
+  names are built from the database (e.g. "Acura MDX III (YD3) (2013-2021)").
+
+The MinIO address and keys are in `.env` (git-ignored), never in `config.json`.
 
 ## Things to know
 
-- **Google's terms do not allow automated use of Gemini.** The account could be
-  limited or suspended. Use a separate Google account for this, not your main one.
-- The free plan has a daily image limit, so ~2,500 images will take days.
-- Free-plan Gemini images may carry a visible Gemini watermark; check the first test images.
-- `browser-profile/` contains the logged-in Google session. It is git-ignored; never share it.
-- The MinIO port (19000) on the server is plain HTTP, so keys and images travel unencrypted.
+- **Automating ChatGPT and Gemini is against their terms of use.** The accounts
+  could be limited or suspended.
+- Free Gemini has a daily image limit; the Gemini worker then pauses and checks
+  again every 30 minutes, while ChatGPT continues.
+- Images made by older versions are JPEG/PNG; they are converted to WebP when
+  uploaded (into `images/webp/`).
+- `browser-profile*/` folders contain logged-in sessions. They are git-ignored;
+  never share them.
+- The MinIO port on the server is plain HTTP, so keys and images travel unencrypted.
