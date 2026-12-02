@@ -17,7 +17,9 @@ const LIMIT_PATTERN = /(reached|hit|used up) (your|the) .{0,30}limit|limit (rese
  * You sign in once with `npm run login`; the session is reused afterwards.
  */
 export async function openBrowser(gemini) {
-  const options = { headless: false, acceptDownloads: true, viewport: { width: 1400, height: 1000 } };
+  // chromiumSandbox: Playwright turns Chrome's security sandbox off by default
+  // (--no-sandbox), which makes Chrome show a warning. Keep it on.
+  const options = { headless: false, chromiumSandbox: gemini.chromiumSandbox ?? true, acceptDownloads: true, viewport: { width: 1400, height: 1000 } };
   if (gemini.browserChannel) options.channel = gemini.browserChannel;
   try {
     return await chromium.launchPersistentContext(resolveFromRoot(gemini.profileDir), options);

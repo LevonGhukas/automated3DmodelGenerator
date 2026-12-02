@@ -69,14 +69,32 @@ async function main() {
   }
 }
 
+// Default location of Google Chrome per operating system (override with
+// "chromePath" in config.json).
+const DEFAULT_CHROME_PATHS = {
+  darwin: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  linux: 'google-chrome',
+  win32: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+};
+
+/**
+ * Opens a NORMAL Google Chrome (not controlled by Playwright, no automation
+ * flags) with the project's browser profile, so you can sign in to Google the
+ * usual way. The automated runs then reuse the saved session from that profile.
+ */
 async function login(config) {
-  const { openBrowser } = await import('./gemini.js');
-  const context = await openBrowser(config.gemini);
-  const page = context.pages()[0] ?? await context.newPage();
-  await page.goto(config.gemini.url);
-  console.log(`\nA browser window opened (profile: ${resolveFromRoot(config.gemini.profileDir)}).`);
-  console.log('Sign in to Google there, check that Gemini works, then CLOSE THE BROWSER WINDOW to finish.\n');
-  await new Promise((resolve) => context.on('close', resolve));
+  const { spawn } = await import('node:child_process');
+  const chromePath = config.gemini.chromePath || DEFAULT_CHROME_PATHS[process.platform];
+  const profileDir = resolveFromRoot(config.gemini.profileDir);
+  const chrome = spawn(chromePath, [`--user-data-dir=${profileDir}`, '--no-first-run', config.gemini.url], { stdio: 'ignore' });
+
+  console.log(`\nGoogle Chrome opened with the project profile (${profileDir}).`);
+  console.log('Sign in to Google there, check that Gemini works, then CLOSE THE CHROME WINDOW to finish.\n');
+  await new Promise((resolve, reject) => {
+    chrome.on('error', (error) => reject(new Error(
+      `Cannot start Google Chrome at "${chromePath}": ${error.message}. Set "chromePath" in config.json.`)));
+    chrome.on('exit', resolve);
+  });
   console.log('Saved. You can now run `npm start`.');
 }
 
