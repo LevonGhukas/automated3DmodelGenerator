@@ -1,10 +1,10 @@
 {
   "provider": "gemini",
-  "promptTemplate": "3D render of a [CAR NAME], matte dark grey clay model,\nfront three-quarter view from slightly above, car facing left,\nwhole car visible with space around it, windows closed (glass in the same matte clay, interior not visible),\nno shadow under the car, plain solid white background, no text, no logo, studio lighting",
+  "promptTemplate": "3D render of a [CAR NAME], matte dark grey clay model,\nfront three-quarter view from slightly above, car facing left,\nwhole car visible with space around it, windows closed (glass in the same matte clay, interior not visible),\nno shadow under the car, no ground plane, no floor, plain solid white background, no text, no logo, studio lighting",
   "referenceImage": {
     "enabled": true,
     "path": "assets/style-reference-v2-white.jpg",
-    "instruction": "Generate a new image. Match the style of the attached reference image exactly (same clay material, colour, camera angle, framing, lighting, closed windows, no shadow and white background), but show the car described below instead of the car in the reference."
+    "instruction": "Generate a new image. Match the style of the attached reference image exactly (same clay material, colour, camera angle, framing, lighting, closed windows, no shadow, no floor and white background), but show the car described below instead of the car in the reference."
   },
   "apps": {
     "maxAttemptsPerCar": 3,
@@ -12,37 +12,47 @@
       "enabled": true,
       "name": "ChatGPT",
       "from": "start",
-      "bundleId": "com.openai.codex",
-      "processName": "ChatGPT",
-      "web": true,
-      "composerLabel": "Ask ChatGPT",
       "responseTimeoutSec": 300,
       "textOnlyAnswerSec": 15,
-      "minDelaySec": 5,
-      "maxDelaySec": 15,
+      "minDelaySec": 2,
+      "maxDelaySec": 5,
       "retryDelaySec": 30,
       "maxConsecutiveFailures": 5,
       "failurePauseMinutes": 30,
       "limitPattern": "(hit|reached) (the|your) .{0,40}limit|(rate|usage) limit|please wait .{0,40}(minute|hour)|try again (later|in|after)|can't (create|generate) (more|any more) images",
-      "limitWaitMinutes": 60
+      "limitWaitMinutes": 60,
+      "mac": {
+        "bundleId": "com.openai.codex"
+      },
+      "windows": {
+        "processName": "ChatGPT",
+        "windowTitle": "",
+        "labels": {}
+      }
     },
     "gemini": {
       "enabled": true,
       "name": "Gemini",
       "from": "end",
-      "bundleId": "com.google.GeminiMacOS",
-      "processName": "Gemini",
-      "web": false,
-      "composerLabel": "Ask Gemini",
       "responseTimeoutSec": 240,
-      "minDelaySec": 5,
-      "maxDelaySec": 15,
+      "minDelaySec": 2,
+      "maxDelaySec": 5,
       "retryDelaySec": 30,
       "maxConsecutiveFailures": 5,
       "failurePauseMinutes": 30,
       "limitPattern": "(reached|hit|used up) (your|the) .{0,30}limit|limit (resets|will reset)|try again (later|tomorrow)|can't (create|generate) (more|any more) images",
       "outOfImagesPattern": "out of images for now|images will be available again",
-      "limitWaitMinutes": 30
+      "limitWaitMinutes": 30,
+      "mac": {
+        "bundleId": "com.google.GeminiMacOS"
+      },
+      "windows": {
+        "processName": "Gemini",
+        "windowTitle": "",
+        "labels": {
+          "newChatButton": "New chat"
+        }
+      }
     }
   },
   "server": {

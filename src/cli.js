@@ -14,8 +14,10 @@ Commands:
   export    Export cars from the server database to data/cars.csv (read-only, via SSH)
   names     Create clean car names with DeepSeek into data/names.json
   start     Generate images in Gemini (web, Playwright) and upload them to MinIO (resumable)
-  apps      Generate images with the ChatGPT + Gemini desktop apps on this Mac at the same
-            time (ChatGPT from the top of the list, Gemini from the bottom), then upload
+  apps      Generate images with the ChatGPT + Gemini desktop apps (macOS, Windows) at the
+            same time (ChatGPT from the top of the list, Gemini from the bottom), then upload
+  inspect   List the buttons and texts the script sees in a desktop app: inspect -- chatgpt
+            (with no app name: list all open windows and their process names; Windows)
   upload    Upload images that are generated but not uploaded yet
   status    Show progress, and with --show N the next N prompts
   stats     Measure Gemini success rates from logs/run.log (retries, gaps, per hour/day)
@@ -35,6 +37,7 @@ async function main() {
   const [command, ...rest] = process.argv.slice(2);
   const { values } = parseArgs({
     args: rest,
+    allowPositionals: true, // e.g. `inspect chatgpt`
     options: {
       limit: { type: 'string' },
       make: { type: 'string' },
@@ -61,9 +64,12 @@ async function main() {
       return run(config, { ...filters, limit: values.limit ? Number(values.limit) : undefined, upload: !values['no-upload'], retryFailed: values['retry-failed'] });
     }
     case 'apps': {
-      if (process.platform !== 'darwin') throw new Error('The apps command drives the ChatGPT and Gemini desktop apps and only works on macOS.');
       const { runApps } = await import('./run-apps.js');
       return runApps(config, { ...filters, limit: values.limit ? Number(values.limit) : undefined, upload: !values['no-upload'], retryFailed: values['retry-failed'], only: values.only });
+    }
+    case 'inspect': {
+      const { inspect } = await import('./inspect.js');
+      return inspect(config, rest.find((arg) => !arg.startsWith('--')));
     }
     case 'upload': {
       const { uploadPending } = await import('./run.js');

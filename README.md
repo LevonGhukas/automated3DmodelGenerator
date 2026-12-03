@@ -3,7 +3,7 @@
 Generates a clay-style car render for every car generation in the autoparts
 database and uploads it to MinIO (S3-compatible storage) as a **transparent WebP**,
 in the style of `assets/style-reference-v2.webp`: matte dark grey clay, front
-three-quarter view facing left, closed windows, no shadow.
+three-quarter view facing left, closed windows, no shadow, no floor.
 
 **No Claude / Anthropic tokens are used.** The code calls no Anthropic API (check
 with `grep -ri "anthropic" src`). The images come from the ChatGPT and Gemini
@@ -13,7 +13,7 @@ desktop apps (or the Gemini website), using your own accounts.
 
 | Command | Uses | Runs on | Status |
 |---|---|---|---|
-| `npm run apps` | **ChatGPT + Gemini desktop apps**, both at the same time | macOS only | **main way** |
+| `npm run apps` | **ChatGPT + Gemini desktop apps**, both at the same time | macOS, Windows | **main way** |
 | `npm start` | gemini.google.com in an automated Chrome (Playwright) | macOS, Linux, Windows | older, still works |
 
 `npm run apps` is faster: ChatGPT works through the car list **from the top**,
@@ -41,16 +41,28 @@ Everything is **resumable**: progress is saved in `data/state.json` after each c
 so you can stop (Ctrl+C) and run the same command again later. Cars already
 uploaded are skipped; images generated but not uploaded yet are uploaded first.
 
-### Why the apps are driven through the macOS Accessibility API
+### How the apps are driven
 
 The desktop apps have no programming interface. The script reads and clicks their
-buttons the way a screen reader does (`src/mac/ax.jxa`, run with the built-in
-`osascript`), types with System Events, and moves images through the clipboard.
-Nothing extra is installed. Because there is only one mouse, keyboard and
-clipboard, a lock lets only one app use them at a time; the waiting for the
-image (most of the time) happens in parallel.
+buttons the way a screen reader does, through the system's accessibility API,
+and moves images and text through the clipboard. One "desktop layer"
+(`src/desktop/index.js`) gives the app workers the same commands on both systems:
 
-## Setup (macOS, for `npm run apps`)
+| System | Helper | Uses |
+|---|---|---|
+| macOS | `src/mac/axhelper.swift`, compiled automatically on first use into `build/axhelper` (needs Apple's command line tools: `xcode-select --install`) | Accessibility API |
+| Windows | `src/windows/uia-server.ps1`, one PowerShell process kept open | UI Automation |
+
+Nothing is installed with npm for this. Because there is only one mouse,
+keyboard and clipboard, a lock lets only one app use them at a time; the
+waiting for the image (most of the time) happens in parallel.
+
+The apps' button names ("New chat", "Copy image", ...) are built into
+`src/apps/chatgpt-app.js` and `gemini-app.js` (as seen on macOS). Where an app
+looks different on a system, `config.json` overrides them (see Configuration),
+and `npm run inspect` shows what the script sees.
+
+## Setup on macOS (for `npm run apps`)
 
 Requirements: Node.js 20.12 or newer, Git, and the **ChatGPT** and **Gemini**
 desktop apps, both installed, signed in and open.
@@ -88,6 +100,44 @@ and clipboard. It checks that the right app is in front before every keystroke,
 so it never types into other windows, but your clicks would disturb it.
 Every car leaves one chat in each app's history.
 
+## Setup on Windows (for `npm run apps`)
+
+Requirements: Windows 10 or 11, Node.js 20.12 or newer, Git, and the **ChatGPT**
+and **Gemini** apps, both installed, signed in and open (not minimized).
+PowerShell 5.1 comes with Windows. The script starts it with
+`-ExecutionPolicy Bypass`, which applies to that one process only.
+
+```powershell
+git clone <repo-url> automated3DmodelGenerator
+cd automated3DmodelGenerator
+npm install
+copy .env.example .env            # then fill in the MINIO_* values
+```
+
+Check that the script finds both apps and their buttons:
+
+```powershell
+npm run inspect                   # all open windows with their process names
+npm run inspect -- chatgpt        # the buttons and texts the script sees in ChatGPT
+npm run inspect -- gemini
+```
+
+If an app is not found, put its process name (from the first list) into
+`apps.<app>.windows.processName` in `config.json`. If a button has another name
+than on the Mac, put it into `apps.<app>.windows.labels` (the names to override
+are listed at the top of `src/apps/chatgpt-app.js` and `gemini-app.js`).
+
+Then test with two cars, and start the real run:
+
+```powershell
+npm run apps -- --limit 2 --no-upload
+npm run apps -- --retry-failed
+```
+
+Keep Windows awake and unlocked while it runs (Settings > System > Power: Screen
+and Sleep to *Never*): on a locked screen the apps cannot be controlled. As on
+the Mac, do not use the computer meanwhile.
+
 ## Setup for `npm start` (Gemini website, any OS)
 
 Needs Google Chrome and a desktop session (the browser window is visible).
@@ -108,7 +158,7 @@ Power); on Linux disable suspend in the desktop's power settings.
 ## Commands
 
 ```sh
-npm run apps                          # generate with both desktop apps (macOS)
+npm run apps                          # generate with both desktop apps (macOS, Windows)
 npm run apps -- --only chatgpt        # only one app: chatgpt or gemini
 npm start                             # generate with the Gemini website
 # options for both:
@@ -118,6 +168,7 @@ npm start                             # generate with the Gemini website
   --no-upload                         # generate only; upload later with: npm run upload
   --retry-failed                      # give cars that used up their attempts a fresh start
 
+npm run inspect -- chatgpt            # what the script sees in an app (to fix button names)
 npm run upload                        # upload everything generated but not uploaded yet
 npm run status                        # progress counts
 npm run status -- --show 5            # also print the next 5 prompts exactly as sent
@@ -130,7 +181,10 @@ lines. For every failed attempt there is a screenshot `logs/fail-<id>-<attempt>.
 
 ## Configuration (`config.json`)
 
-- `promptTemplate`: the prompt. Must contain `[CAR NAME]`.
+- `promptTemplate`: the prompt. Must contain `[CAR NAME]`. It asks for "no shadow
+  under the car, no ground plane, no floor": the background removal only removes
+  near-white, so a light grey floor or shadow drawn by the generator would stay
+  in the WebP as a faint haze under the car.
 - `referenceImage`: the style reference sent with every prompt
   (`assets/style-reference-v2-white.jpg`: the reference on white, because the
   generators are asked for a white background that is then removed), and the
@@ -141,9 +195,11 @@ lines. For every failed attempt there is a screenshot `logs/fail-<id>-<attempt>.
     `responseTimeoutSec`, the pause between cars (`minDelaySec` / `maxDelaySec`),
     `retryDelaySec`, `limitPattern` (text that means "usage limit reached") and
     `limitWaitMinutes` (how long to pause then, if the app gives no reset time).
-  - `bundleId`, `processName`, `composerLabel`: how the app and its message box
-    are found. **If an app update renames a button, the failure screenshots in
-    `logs/` show it; the labels are in `src/apps/*.js`.**
+  - `mac.bundleId`: how the app is found on macOS. `windows.processName` (and
+    optionally `windows.windowTitle`, a pattern): how it is found on Windows.
+  - `mac.labels` / `windows.labels`: button and text names that differ from the
+    defaults in `src/apps/*.js`. **If an app update renames a button, the failure
+    screenshots in `logs/` and `npm run inspect -- <app>` show the new name.**
 - `gemini`: settings of `npm start` (the website): pacing, limits and the CSS
   `selectors` of the Gemini page. `chatgpt` holds the same for chatgpt.com
   (experimental, blocked by its human check when automated).

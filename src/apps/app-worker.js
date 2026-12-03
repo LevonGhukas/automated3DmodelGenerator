@@ -1,4 +1,4 @@
-import { MacApp, uiLock } from '../mac/macos.js';
+import { createDesktopApp, uiLock } from '../desktop/index.js';
 import { DailyLimitError, parseResetTime } from '../chat-session.js';
 
 export const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -9,16 +9,22 @@ export const labelStartsWith = (state, prefix) => state.filter((item) => item.la
 /**
  * Base class of a desktop-app worker. One image = three phases:
  *   1. prepare and send (uses the screen, keyboard and clipboard → under uiLock)
- *   2. wait for the answer (only READS the accessibility tree → no lock, so the
+ *   2. wait for the answer (only READS the app's window → no lock, so the
  *      other app can be driven meanwhile)
  *   3. copy the image out (screen + clipboard → under uiLock)
- * Subclasses implement send(), waitForAnswer() and copyImage().
+ * Subclasses implement send(), waitForAnswer() and copyImage(), and define
+ * DEFAULT_LABELS: the names of the buttons and texts they look for. Those are
+ * the macOS names; config.json can override any of them per system
+ * ("labels" inside "mac" / "windows"), because the apps differ between systems.
  */
 export class AppWorker {
+  static DEFAULT_LABELS = {};
+
   constructor(settings) {
     this.settings = settings;
     this.name = settings.name;
-    this.app = new MacApp({ bundleId: settings.bundleId, processName: settings.processName, web: settings.web });
+    this.labels = { ...this.constructor.DEFAULT_LABELS, ...settings.labels };
+    this.app = createDesktopApp(settings);
   }
 
   /** Generates one image; returns the path of the saved PNG. */
@@ -29,7 +35,7 @@ export class AppWorker {
   }
 
   /** Polls `check` until it returns a truthy value; throws after `timeoutMs`. */
-  async waitUntil(what, timeoutMs, check, intervalMs = 1000) {
+  async waitUntil(what, timeoutMs, check, intervalMs = 250) {
     const end = Date.now() + timeoutMs;
     for (;;) {
       const result = await check();
@@ -37,6 +43,11 @@ export class AppWorker {
       if (Date.now() > end) throw new Error(`${this.name}: timed out waiting for ${what}`);
       await pause(intervalMs);
     }
+  }
+
+  /** The message box (role AXTextArea with the composer label), if on screen. */
+  composer(state) {
+    return state.find((item) => item.role === 'AXTextArea' && item.label === this.labels.composer);
   }
 
   /** The answer's own text: all visible texts that are not part of our prompt. */

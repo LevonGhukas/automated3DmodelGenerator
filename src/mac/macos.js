@@ -1,133 +1,104 @@
-import { execFile } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { promisify } from 'node:util';
+import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT_DIR } from '../config.js';
+import { log } from '../log.js';
 
-// Thin Node wrapper around macOS UI scripting (AppleScript and JXA via
-// `osascript`, both built into macOS, so there is nothing to install).
-// Needs, for the app running Node (Terminal, iTerm, ...): System Settings >
-// Privacy & Security > Accessibility (to read and click controls, type) and
-// Screen Recording (only for the failure screenshots).
+// macOS backend of the desktop layer (src/desktop/index.js): a wrapper around
+// src/mac/axhelper.swift, a small Swift program that reads
+// and drives desktop apps through the macOS Accessibility API (plus keyboard,
+// mouse and clipboard). Nothing to install: `swiftc` comes with Apple's command
+// line tools. Needs, for the app running Node (Terminal, iTerm, ...): System
+// Settings > Privacy & Security > Accessibility, and Screen Recording (only for
+// the failure screenshots).
 
 const execFileAsync = promisify(execFile);
-const AX_HELPER = path.join(ROOT_DIR, 'src', 'mac', 'ax.jxa');
-
-async function osascript(args, timeoutMs = 60_000) {
-  try {
-    const { stdout } = await execFileAsync('osascript', args, { timeout: timeoutMs, maxBuffer: 20 * 1024 * 1024 });
-    return stdout.trim();
-  } catch (error) {
-    // osascript prints "execution error: <message> (-2700)" on stderr.
-    const detail = (error.stderr || error.message || '').trim().replace(/^.*execution error: /s, '');
-    throw new Error(detail || 'osascript failed');
-  }
-}
-
-/** Runs the AppleScript lines; `argv` items are available as `item N of argv`. */
-export function appleScript(lines, argv = []) {
-  const script = ['on run argv', ...lines, 'end run'];
-  return osascript([...script.flatMap((line) => ['-e', line]), ...argv]);
-}
+const HELPER_SOURCE = path.join(ROOT_DIR, 'src', 'mac', 'axhelper.swift');
+const HELPER_BINARY = path.join(ROOT_DIR, 'build', 'axhelper');
 
 /**
- * One desktop app (ChatGPT, Gemini) seen through the accessibility API.
- * `web: true` = web-based app: labels live in the accessibility description only.
+ * Compiles the helper if it is missing or older than its source (e.g. after a
+ * `git pull`). Takes a few seconds, once.
  */
+function ensureHelper() {
+  const needsBuild = !fs.existsSync(HELPER_BINARY)
+    || fs.statSync(HELPER_BINARY).mtimeMs < fs.statSync(HELPER_SOURCE).mtimeMs;
+  if (!needsBuild) return;
+  log.info('Compiling the macOS helper (build/axhelper), once ...');
+  fs.mkdirSync(path.dirname(HELPER_BINARY), { recursive: true });
+  try {
+    execFileSync('swiftc', ['-O', HELPER_SOURCE, '-o', HELPER_BINARY], { stdio: ['ignore', 'ignore', 'pipe'] });
+  } catch (error) {
+    throw new Error(`Cannot compile src/mac/axhelper.swift (needs Apple's command line tools: xcode-select --install): ${error.stderr?.toString().trim() || error.message}`);
+  }
+}
+
+async function helper(args, timeoutMs = 30_000) {
+  ensureHelper();
+  try {
+    const { stdout } = await execFileAsync(HELPER_BINARY, args, { timeout: timeoutMs, maxBuffer: 20 * 1024 * 1024 });
+    return stdout.trim();
+  } catch (error) {
+    throw new Error((error.stderr || error.message || 'axhelper failed').trim());
+  }
+}
+
+// Virtual key codes of a US/ANSI keyboard layout (position-based, so they work
+// with any layout for these keys).
+const KEY = { a: 0, v: 9, return: 36, backspace: 51, escape: 53 };
+
+/** One desktop app (ChatGPT, Gemini), identified by its bundle id. */
 export class MacApp {
-  constructor({ bundleId, processName, web = false }) {
+  constructor({ bundleId }) {
     this.bundleId = bundleId;
-    this.processName = processName;
-    this.web = web;
   }
 
-  ax(command, ...args) {
-    return osascript(['-l', 'JavaScript', AX_HELPER, this.processName, command, ...args, ...(this.web ? ['--web'] : [])], 90_000);
-  }
+  run(...args) { return helper([this.bundleId, ...args]); }
 
   /** Labelled controls and texts of the front window: [{role, label, value?} | {role: 'AXStaticText', text}] */
-  async state() {
-    return JSON.parse(await this.ax('state'));
-  }
+  async state() { return JSON.parse(await this.run('state')); }
 
-  async pos(label) { return JSON.parse(await this.ax('pos', label)); }
-  click(label, { right = false } = {}) { return this.ax('click', label, ...(right ? ['right'] : [])); }
-  clickAt(x, y, { right = false } = {}) { return this.ax('clickat', String(Math.round(x)), String(Math.round(y)), ...(right ? ['right'] : [])); }
-  press(label) { return this.ax('press', label); }
-  menuItem(title) { return this.ax('menuitem', title); }
+  async pos(label) { return JSON.parse(await this.run('pos', label)); }
+  click(label, { right = false } = {}) { return this.run('click', label, ...(right ? ['right'] : [])); }
+  clickAt(x, y, { right = false } = {}) { return this.run('clickat', String(Math.round(x)), String(Math.round(y)), ...(right ? ['right'] : [])); }
+  hover(x, y) { return this.run('hover', String(Math.round(x)), String(Math.round(y))); }
+  press(label) { return this.run('press', label); }
+  menuItem(title) { return this.run('menuitem', title); }
+  /** Clicks a menu bar item, e.g. menu('File', 'New Chat'). */
+  menu(menuName, itemName) { return this.run('menu', menuName, itemName); }
 
-  /** Brings the app to the front and makes sure it really is in front. */
-  async activate() {
-    const front = await appleScript([
-      `tell application id "${this.bundleId}" to activate`,
-      'delay 0.4',
-      `tell application "System Events" to return frontmost of (first process whose bundle identifier is "${this.bundleId}")`,
-    ]);
-    if (front !== 'true') throw new Error(`${this.processName} did not come to the front`);
-  }
+  /** Brings the app to the front and checks that it really is in front. */
+  activate() { return this.run('activate'); }
 
   /**
-   * Presses a key in this app. The frontmost check happens in the same script,
-   * right before the key, so keystrokes never go to another app (e.g. if the
-   * user clicked somewhere else in the meantime).
+   * Presses a key. The helper checks right before the key that this app is in
+   * front, so keystrokes never go to another app.
    */
-  key({ keyCode, char, command = false }) {
-    const using = command ? ' using command down' : '';
-    const press = keyCode !== undefined ? `key code ${keyCode}${using}` : `keystroke (item 1 of argv)${using}`;
-    return appleScript([
-      'tell application "System Events"',
-      `  if not (frontmost of (first process whose bundle identifier is "${this.bundleId}")) then error "${this.processName} is not in front; not typing"`,
-      `  ${press}`,
-      'end tell',
-    ], char !== undefined ? [char] : []);
-  }
+  key(code, { command = false } = {}) { return this.run('key', String(code), ...(command ? ['cmd'] : [])); }
 
-  paste() { return this.key({ char: 'v', command: true }); }
-  selectAll() { return this.key({ char: 'a', command: true }); }
-  backspace() { return this.key({ keyCode: 51 }); }
-  pressReturn() { return this.key({ keyCode: 36 }); }
-  pressEscape() { return this.key({ keyCode: 53 }); }
-
-  /** Clicks a menu bar item, e.g. menu('File', 'New Chat'). */
-  menu(menuName, itemName) {
-    return appleScript([
-      `tell application "System Events" to tell (first process whose bundle identifier is "${this.bundleId}")`,
-      `  click menu item (item 2 of argv) of menu 1 of menu bar item (item 1 of argv) of menu bar 1`,
-      'end tell',
-    ], [menuName, itemName]);
-  }
+  paste() { return this.key(KEY.v, { command: true }); }
+  selectAll() { return this.key(KEY.a, { command: true }); }
+  backspace() { return this.key(KEY.backspace); }
+  pressReturn() { return this.key(KEY.return); }
+  pressEscape() { return this.key(KEY.escape); }
 
   /** Screenshot of this app's front window (for failure reports). */
   async screenshot(filePath) {
-    const bounds = await appleScript([
-      `tell application "System Events" to tell (first process whose bundle identifier is "${this.bundleId}")`,
-      '  set {x, y} to position of front window',
-      '  set {w, h} to size of front window',
-      'end tell',
-      'return (x as text) & "," & (y as text) & "," & (w as text) & "," & (h as text)',
-    ]);
+    const bounds = await this.run('bounds');
     await execFileAsync('screencapture', ['-x', `-R${bounds}`, filePath]);
   }
 }
 
 // The clipboard is shared by the whole Mac, not per app.
-const clipboard = new MacApp({ bundleId: '', processName: 'System Events' });
-export const setClipboardImage = (pngPath) => clipboard.ax('setclipboardimage', pngPath);
-export const setClipboardText = (text) => clipboard.ax('setclipboardtext', text);
-export const clearClipboard = () => clipboard.ax('clearclipboard');
+const clipboard = (...args) => helper(['-', ...args]);
+export const setClipboardImage = (pngPath) => clipboard('setclipboardimage', pngPath);
+export const setClipboardText = (text) => clipboard('setclipboardtext', text);
+export const clearClipboard = () => clipboard('clearclipboard');
 /** Saves the clipboard image as PNG; returns false if the clipboard holds no image. */
-export const saveClipboardImage = async (pngPath) => (await clipboard.ax('saveclipboardimage', pngPath)) === 'saved';
+export const saveClipboardImage = async (pngPath) => (await clipboard('saveclipboardimage', pngPath)) === 'saved';
 
-/**
- * Only one worker may use the screen, keyboard and clipboard at a time (there is
- * only one of each), but both can WAIT for their image at the same time.
- * `uiLock.run(fn)` runs fn once every earlier fn has finished.
- */
-class Lock {
-  #tail = Promise.resolve();
-  run(fn) {
-    const result = this.#tail.then(fn);
-    this.#tail = result.catch(() => {}); // a failure must not block the next user
-    return result;
-  }
-}
-export const uiLock = new Lock();
+export const createApp = (settings) => {
+  if (!settings.bundleId) throw new Error('Set "bundleId" in the app\'s "mac" settings in config.json.');
+  return new MacApp({ bundleId: settings.bundleId });
+};

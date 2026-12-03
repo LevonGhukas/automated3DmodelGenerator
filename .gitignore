@@ -8,6 +8,9 @@ browser-profile*/
 # Generated output and run state (machine-specific).
 images/
 logs/
+
+# Compiled macOS helper (built from src/mac/axhelper.swift on first use).
+build/
 data/state.json
 data/*.tmp
 

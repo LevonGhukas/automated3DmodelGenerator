@@ -9,6 +9,7 @@ import { DailyLimitError } from './chat-session.js';
 import { createMinioClient, ensureBucket } from './upload.js';
 import { finalizeImage } from './finalize.js';
 import { uploadOne, uploadPending, sleep, isStopRequested } from './run.js';
+import { platformKey, shutdownDesktop } from './desktop/index.js';
 import { ChatGPTAppWorker } from './apps/chatgpt-app.js';
 import { GeminiAppWorker } from './apps/gemini-app.js';
 import { log } from './log.js';
@@ -16,7 +17,7 @@ import { log } from './log.js';
 const WORKER_CLASSES = { chatgpt: ChatGPTAppWorker, gemini: GeminiAppWorker };
 
 /**
- * Generates images with the ChatGPT and Gemini DESKTOP apps on this Mac, both at
+ * Generates images with the ChatGPT and Gemini DESKTOP apps (macOS or Windows), both at
  * the same time: ChatGPT works through the car list from the top, Gemini from
  * the bottom, until they meet in the middle. Safe to stop and restart.
  */
@@ -59,9 +60,23 @@ export async function runApps(config, { limit, make, ids, upload = true, retryFa
   if (!queue.length) return;
 
   const shared = { config, state, client, names, queue, referencePng, doUpload, generated: 0 };
-  const workers = enabled.map((key) => new WORKER_CLASSES[key]({ ...apps[key], maxAttemptsPerCar: apps.maxAttemptsPerCar }));
-  await Promise.all(workers.map((worker) => workerLoop(worker, shared)));
+  const workers = enabled.map((key) => new WORKER_CLASSES[key]({ ...appSettings(apps[key]), maxAttemptsPerCar: apps.maxAttemptsPerCar }));
+  try {
+    await Promise.all(workers.map((worker) => workerLoop(worker, shared)));
+  } finally {
+    shutdownDesktop();
+  }
   log.info(`Run finished: ${shared.generated} images generated this run. ${queue.length} cars left in the list.`);
+}
+
+/**
+ * An app's settings for THIS computer: the shared ones, with the "mac" or
+ * "windows" section on top (app identity, and labels where the apps differ).
+ */
+export function appSettings(appConfig) {
+  const { mac, windows, ...shared } = appConfig;
+  const own = appConfig[platformKey] ?? {};
+  return { ...shared, ...own, labels: { ...shared.labels, ...own.labels } };
 }
 
 /** The apps get the reference via the clipboard, which needs a PNG file. */
