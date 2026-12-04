@@ -11,7 +11,7 @@ logs/
 
 # Compiled macOS helper (built from src/mac/axhelper.swift on first use).
 build/
-data/state.json
+
 data/*.tmp
 
 .DS_Store

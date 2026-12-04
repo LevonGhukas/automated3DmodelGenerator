@@ -1,0 +1,2127 @@
+{
+  "cars": {
+    "1031": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1031.jpeg",
+      "name": "Acura ADX (2025-present)",
+      "error": null,
+      "updatedAt": "2026-12-02T09:25:32.022Z",
+      "objectKey": "generations/acura/adx/adx.jpeg"
+    },
+    "1032": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1032.jpeg",
+      "name": "Acura CDX (2016-2022)",
+      "error": null,
+      "updatedAt": "2026-12-02T09:27:11.220Z",
+      "objectKey": "generations/acura/cdx/cdx.jpeg"
+    },
+    "1033": {
+      "status": "failed",
+      "attempts": 3,
+      "error": "ChatGPT: timed out waiting for the message to be sent",
+      "updatedAt": "2026-12-02T17:45:35.148Z"
+    },
+    "1034": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-02T17:57:09.742Z",
+      "file": "1034.webp",
+      "name": "Acura CL II (2001-2003)",
+      "by": "Gemini",
+      "objectKey": "generations/acura/cl/cl-ii.webp"
+    },
+    "1035": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1035.webp",
+      "name": "Acura EL (1997-2005)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-02T17:57:09.853Z",
+      "objectKey": "generations/acura/el/el.webp"
+    },
+    "1036": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1036.webp",
+      "name": "Acura ILX (2012-2022)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-02T17:57:09.968Z",
+      "objectKey": "generations/acura/ilx/ilx.webp"
+    },
+    "1037": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-02T18:06:05.983Z",
+      "file": "1037.webp",
+      "name": "Acura Integra Type-R (1998-2001)",
+      "by": "ChatGPT",
+      "objectKey": "generations/acura/integra/integra-type-r.webp"
+    },
+    "1038": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1038.webp",
+      "name": "Acura Integra Type-S (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-02T18:07:37.061Z",
+      "objectKey": "generations/acura/integra/integra-type-s.webp"
+    },
+    "1039": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1039.webp",
+      "name": "Acura Integra (1995-2001)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-02T17:58:28.532Z",
+      "objectKey": "generations/acura/integra/integra.webp"
+    },
+    "1040": {
+      "status": "failed",
+      "attempts": 3,
+      "error": "No image after 240s",
+      "updatedAt": "2026-12-02T15:59:54.134Z"
+    },
+    "1041": {
+      "status": "failed",
+      "attempts": 3,
+      "error": "step \"select \"Create image\"\" failed: locator.click: Timeout 10000ms exceeded.",
+      "updatedAt": "2026-12-02T16:02:21.078Z"
+    },
+    "1042": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1042.webp",
+      "name": "Acura MDX II (YD2) (2007-2013)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-02T18:09:05.599Z",
+      "objectKey": "generations/acura/mdx/mdx-ii-yd2.webp"
+    },
+    "1043": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1043.webp",
+      "name": "Acura MDX III (YD3) (2013-2021)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T07:03:58.329Z",
+      "objectKey": "generations/acura/mdx/mdx-iii-yd3.webp"
+    },
+    "1044": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1044.webp",
+      "name": "Acura MDX IV (2021-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T07:05:26.549Z",
+      "objectKey": "generations/acura/mdx/mdx-iv.webp"
+    },
+    "1045": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1045.webp",
+      "name": "Acura NSX (2001-2005)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T07:06:56.081Z",
+      "objectKey": "generations/acura/nsx/nsx.webp"
+    },
+    "1046": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1046.webp",
+      "name": "Acura NSX II (2016-2023)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T07:08:27.977Z",
+      "objectKey": "generations/acura/nsx/nsx-ii.webp"
+    },
+    "1047": {
+      "status": "uploaded",
+      "attempts": 0,
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:13.856Z",
+      "file": "1047.webp",
+      "name": "Acura RDX (2006-2012)",
+      "by": "ChatGPT",
+      "objectKey": "generations/acura/rdx/rdx.webp"
+    },
+    "1048": {
+      "status": "uploaded",
+      "attempts": 0,
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:14.044Z",
+      "file": "1048.webp",
+      "name": "Acura RDX II (2012-2018)",
+      "by": "ChatGPT",
+      "objectKey": "generations/acura/rdx/rdx-ii.webp"
+    },
+    "1049": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:14.221Z",
+      "file": "1049.webp",
+      "name": "Acura RDX III (2018-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/acura/rdx/rdx-iii.webp"
+    },
+    "1050": {
+      "status": "uploaded",
+      "attempts": 0,
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:14.394Z",
+      "file": "1050.webp",
+      "name": "Acura RL (1995-2004)",
+      "by": "ChatGPT",
+      "objectKey": "generations/acura/rl/rl.webp"
+    },
+    "1051": {
+      "status": "uploaded",
+      "attempts": 0,
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:14.536Z",
+      "file": "1051.webp",
+      "name": "Acura RL II (2005-2012)",
+      "by": "Gemini",
+      "objectKey": "generations/acura/rl/rl-ii.webp"
+    },
+    "1052": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1052.webp",
+      "name": "Acura RLX (2013-2021)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:14.746Z",
+      "objectKey": "generations/acura/rlx/rlx.webp"
+    },
+    "1053": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1053.webp",
+      "name": "Acura RSX (2002-2006)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:47.668Z",
+      "objectKey": "generations/acura/rsx/rsx.webp"
+    },
+    "1054": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1054.webp",
+      "name": "Acura TL (1999-2003)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T19:59:29.491Z",
+      "objectKey": "generations/acura/tl/tl.webp"
+    },
+    "1055": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1055.webp",
+      "name": "Acura TL III (2004-2008)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:00:00.973Z",
+      "objectKey": "generations/acura/tl/tl-iii.webp"
+    },
+    "1056": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1056.webp",
+      "name": "Acura TL IV (2007-2014)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:00:36.843Z",
+      "objectKey": "generations/acura/tl/tl-iv.webp"
+    },
+    "1057": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1057.webp",
+      "name": "Acura TLX (2014-2020)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:01:17.841Z",
+      "objectKey": "generations/acura/tlx/tlx.webp"
+    },
+    "1058": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1058.webp",
+      "name": "Acura TLX II (2021-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:01:53.082Z",
+      "objectKey": "generations/acura/tlx/tlx-ii.webp"
+    },
+    "1059": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1059.webp",
+      "name": "Acura TLX-L (2018-2021)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:02:25.894Z",
+      "objectKey": "generations/acura/tlx-l/tlx-l.webp"
+    },
+    "1060": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1060.webp",
+      "name": "Acura TSX (2003-2008)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:02:57.181Z",
+      "objectKey": "generations/acura/tsx/tsx.webp"
+    },
+    "1061": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1061.webp",
+      "name": "Acura TSX II (CU2) (2008-2014)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:03:29.336Z",
+      "objectKey": "generations/acura/tsx/tsx-ii-cu2.webp"
+    },
+    "1062": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1062.webp",
+      "name": "Acura ZDX (2010-2013)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:04:01.468Z",
+      "objectKey": "generations/acura/zdx/zdx.webp"
+    },
+    "1063": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1063.webp",
+      "name": "Acura ZDX II (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:04:39.436Z",
+      "objectKey": "generations/acura/zdx/zdx-ii.webp"
+    },
+    "1064": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1064.webp",
+      "name": "Alfa Romeo 146 (1994-2001)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:05:11.745Z",
+      "objectKey": "generations/alfa-romeo/146/146.webp"
+    },
+    "1065": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1065.webp",
+      "name": "Alfa Romeo 147 (1998-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:05:48.038Z",
+      "objectKey": "generations/alfa-romeo/147/147.webp"
+    },
+    "1066": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:07:36.170Z",
+      "file": "1066.webp",
+      "name": "Alfa Romeo 147 GTA (2002-2010)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/147-gta/147-gta.webp"
+    },
+    "1067": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1067.webp",
+      "name": "Alfa Romeo 156 (1997-2007)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:08:07.628Z",
+      "objectKey": "generations/alfa-romeo/156/156.webp"
+    },
+    "1068": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1068.webp",
+      "name": "Alfa Romeo 156 GTA (2002-2007)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:08:40.774Z",
+      "objectKey": "generations/alfa-romeo/156-gta/156-gta.webp"
+    },
+    "1069": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1069.webp",
+      "name": "Alfa Romeo 159 (2005-2011)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:09:12.502Z",
+      "objectKey": "generations/alfa-romeo/159/159.webp"
+    },
+    "1070": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1070.webp",
+      "name": "Alfa Romeo 166 (1998-2007)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:09:46.578Z",
+      "objectKey": "generations/alfa-romeo/166/166.webp"
+    },
+    "1071": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:11:27.254Z",
+      "file": "1071.webp",
+      "name": "Alfa Romeo 4C (2013-2020)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/4c/4c.webp"
+    },
+    "1072": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1072.webp",
+      "name": "Alfa Romeo 8C Competizione (2008-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:11:58.515Z",
+      "objectKey": "generations/alfa-romeo/8c-competizione/8c-competizione.webp"
+    },
+    "1073": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1073.webp",
+      "name": "Alfa Romeo Brera (2005-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:12:32.902Z",
+      "objectKey": "generations/alfa-romeo/brera/brera.webp"
+    },
+    "1074": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:18:05.700Z",
+      "file": "1074.webp",
+      "name": "Alfa Romeo Giulia (2016-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/giulia/giulia.webp"
+    },
+    "1075": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1075.webp",
+      "name": "Alfa Romeo Giulietta (2010-2021)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:18:47.037Z",
+      "objectKey": "generations/alfa-romeo/giulietta/giulietta.webp"
+    },
+    "1076": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-03T20:15:36.504Z",
+      "file": "1076.webp",
+      "name": "Alfa Romeo GT (2003-2010)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/gt/gt.webp"
+    },
+    "1077": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1077.webp",
+      "name": "Alfa Romeo GTV (1995-2006)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:16:14.925Z",
+      "objectKey": "generations/alfa-romeo/gtv/gtv.webp"
+    },
+    "1078": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1078.webp",
+      "name": "Alfa Romeo Junior (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:19:20.902Z",
+      "objectKey": "generations/alfa-romeo/junior/junior.webp"
+    },
+    "1079": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:20:59.995Z",
+      "file": "1079.webp",
+      "name": "Alfa Romeo MiTo (2008-2018)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/mito/mito.webp"
+    },
+    "1080": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:21:40.895Z",
+      "file": "1080.webp",
+      "name": "Alfa Romeo Spider (1998-2005)",
+      "by": "ChatGPT",
+      "objectKey": "generations/alfa-romeo/spider/spider.webp"
+    },
+    "1081": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1081.webp",
+      "name": "Alfa Romeo Spider (Type 939) (2006-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:22:10.775Z",
+      "objectKey": "generations/alfa-romeo/spider/spider-type-939.webp"
+    },
+    "1082": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1082.webp",
+      "name": "Alfa Romeo Stelvio (2017-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:22:44.671Z",
+      "objectKey": "generations/alfa-romeo/stelvio/stelvio.webp"
+    },
+    "1083": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1083.webp",
+      "name": "Alfa Romeo Tonale (2022-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:23:18.071Z",
+      "objectKey": "generations/alfa-romeo/tonale/tonale.webp"
+    },
+    "1084": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1084.webp",
+      "name": "Aston Martin Cygnet (2011-2013)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:23:50.691Z",
+      "objectKey": "generations/aston-martin/cygnet/cygnet.webp"
+    },
+    "1085": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1085.webp",
+      "name": "Aston Martin DB11 (2016-2023)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:24:22.553Z",
+      "objectKey": "generations/aston-martin/db11/db11.webp"
+    },
+    "1086": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1086.webp",
+      "name": "Aston Martin DB12 (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:24:54.601Z",
+      "objectKey": "generations/aston-martin/db12/db12.webp"
+    },
+    "1087": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1087.webp",
+      "name": "Aston Martin DB9 (2004-2016)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:25:27.387Z",
+      "objectKey": "generations/aston-martin/db9/db9.webp"
+    },
+    "1088": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1088.webp",
+      "name": "Aston Martin DBS (2003-2012)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:25:59.258Z",
+      "objectKey": "generations/aston-martin/dbs/dbs.webp"
+    },
+    "1089": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-03T20:29:15.787Z",
+      "file": "1089.webp",
+      "name": "Aston Martin DBS 770 Ultimate (2023-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/dbs-770-ultimate/dbs-770-ultimate.webp"
+    },
+    "1090": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1090.webp",
+      "name": "Aston Martin DBS Superleggera (2018-2023)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:29:51.979Z",
+      "objectKey": "generations/aston-martin/dbs-superleggera/dbs-superleggera.webp"
+    },
+    "1091": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1091.webp",
+      "name": "Aston Martin DBS Violante (2007-2012)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:30:36.252Z",
+      "objectKey": "generations/aston-martin/dbs-violante/dbs-violante.webp"
+    },
+    "1092": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1092.webp",
+      "name": "Aston Martin DBX (2020-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:31:11.857Z",
+      "objectKey": "generations/aston-martin/dbx/dbx.webp"
+    },
+    "1093": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1093.webp",
+      "name": "Aston Martin DBX707 (2022-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:31:44.895Z",
+      "objectKey": "generations/aston-martin/dbx707/dbx707.webp"
+    },
+    "1094": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1094.webp",
+      "name": "Aston Martin Rapide S (2013-2019)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:33:02.219Z",
+      "objectKey": "generations/aston-martin/rapide/rapide-s.webp"
+    },
+    "1095": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1095.webp",
+      "name": "Aston Martin Rapide (2010-2013)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:32:15.880Z",
+      "objectKey": "generations/aston-martin/rapide/rapide.webp"
+    },
+    "1096": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1096.webp",
+      "name": "Aston Martin V12 Vanquish I (2001-2008)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:33:34.280Z",
+      "objectKey": "generations/aston-martin/v12-vanquish/v12-vanquish-i.webp"
+    },
+    "1097": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:35:12.691Z",
+      "file": "1097.webp",
+      "name": "Aston Martin V12 Vantage (2010-2018)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/v12-vantage/v12-vantage.webp"
+    },
+    "1098": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:41:22.633Z",
+      "file": "1098.webp",
+      "name": "Aston Martin V12 Vantage (2) (2022-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/v12-vantage/v12-vantage-2.webp"
+    },
+    "1099": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1099.webp",
+      "name": "Aston Martin V8 Vantage (2005-2007)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:41:51.367Z",
+      "objectKey": "generations/aston-martin/v8-vantage/v8-vantage.webp"
+    },
+    "1100": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:43:37.798Z",
+      "file": "1100.webp",
+      "name": "Aston Martin Valkyrie (2019-2020)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/valkyrie/valkyrie.webp"
+    },
+    "1101": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1101.webp",
+      "name": "Aston Martin Valour (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:44:11.206Z",
+      "objectKey": "generations/aston-martin/valour/valour.webp"
+    },
+    "1102": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1102.webp",
+      "name": "Aston Martin Vanquish II (VH) (2011-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:44:43.943Z",
+      "objectKey": "generations/aston-martin/vanquish/vanquish-ii-vh.webp"
+    },
+    "1103": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:46:20.313Z",
+      "file": "1103.webp",
+      "name": "Aston Martin Vanquish III (2024-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/vanquish/vanquish-iii.webp"
+    },
+    "1104": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1104.webp",
+      "name": "Aston Martin Vantage (2018-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:46:52.296Z",
+      "objectKey": "generations/aston-martin/vantage/vantage.webp"
+    },
+    "1105": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:48:28.657Z",
+      "file": "1105.webp",
+      "name": "Aston Martin Virage (2011-2012)",
+      "by": "ChatGPT",
+      "objectKey": "generations/aston-martin/virage/virage.webp"
+    },
+    "1106": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1106.webp",
+      "name": "Aston Martin Zagato Coupe (2016-2016)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:49:02.622Z",
+      "objectKey": "generations/aston-martin/zagato-coupe/zagato-coupe.webp"
+    },
+    "1107": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1107.webp",
+      "name": "Audi A1 (2010-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:49:33.779Z",
+      "objectKey": "generations/audi/a1/a1.webp"
+    },
+    "1108": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1108.webp",
+      "name": "Audi A1 II (GB) (2018-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:50:11.667Z",
+      "objectKey": "generations/audi/a1/a1-ii-gb.webp"
+    },
+    "1109": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1109.webp",
+      "name": "Audi A1 Allstreet (2022-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:50:44.238Z",
+      "objectKey": "generations/audi/a1-allstreet/a1-allstreet.webp"
+    },
+    "1110": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1110.webp",
+      "name": "Audi A1 Citycarver (2019-2022)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:51:15.703Z",
+      "objectKey": "generations/audi/a1-citycarver/a1-citycarver.webp"
+    },
+    "1111": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1111.webp",
+      "name": "Audi A2 (2000-2006)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:51:49.217Z",
+      "objectKey": "generations/audi/a2/a2.webp"
+    },
+    "1112": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1112.webp",
+      "name": "Audi A3 (8L) (1996-2003)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:52:28.536Z",
+      "objectKey": "generations/audi/a3/a3-8l.webp"
+    },
+    "1113": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1113.webp",
+      "name": "Audi A3 II (8P) (2003-2012)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:53:02.323Z",
+      "objectKey": "generations/audi/a3/a3-ii-8p.webp"
+    },
+    "1114": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1114.webp",
+      "name": "Audi A3 III (8V) (2012-2020)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:53:50.038Z",
+      "objectKey": "generations/audi/a3/a3-iii-8v.webp"
+    },
+    "1115": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1115.webp",
+      "name": "Audi A3 IV (8Y) (2020-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:54:20.079Z",
+      "objectKey": "generations/audi/a3/a3-iv-8y.webp"
+    },
+    "1116": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1116.webp",
+      "name": "Audi A3 Allstreet (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:54:53.843Z",
+      "objectKey": "generations/audi/a3-allstreet/a3-allstreet.webp"
+    },
+    "1117": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1117.webp",
+      "name": "Audi A4 (1995-2014)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:55:34.741Z",
+      "objectKey": "generations/audi/a4/a4.webp"
+    },
+    "1118": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1118.webp",
+      "name": "Audi A4 (B9, 8W) (2015-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:56:05.622Z",
+      "objectKey": "generations/audi/a4/a4-b9-8w.webp"
+    },
+    "1119": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1119.webp",
+      "name": "Audi A4 Allroad Quattro (2009-2016)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:56:39.079Z",
+      "objectKey": "generations/audi/a4-allroad-quattro/a4-allroad-quattro.webp"
+    },
+    "1120": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1120.webp",
+      "name": "Audi A4 Allroad Quattro (8W) (2016-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:57:12.328Z",
+      "objectKey": "generations/audi/a4-allroad-quattro/a4-allroad-quattro-8w.webp"
+    },
+    "1121": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T20:58:52.029Z",
+      "file": "1121.webp",
+      "name": "Audi A5 (8T, 8F) (2007-2016)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/a5/a5-8t-8f.webp"
+    },
+    "1122": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1122.webp",
+      "name": "Audi A5 II (F5) (2016-2025)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:59:21.682Z",
+      "objectKey": "generations/audi/a5/a5-ii-f5.webp"
+    },
+    "1123": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1123.webp",
+      "name": "Audi A5 III (B10) (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T20:59:57.881Z",
+      "objectKey": "generations/audi/a5/a5-iii-b10.webp"
+    },
+    "1124": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1124.webp",
+      "name": "Audi A6 (1998-2011)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:00:31.644Z",
+      "objectKey": "generations/audi/a6/a6.webp"
+    },
+    "1125": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1125.webp",
+      "name": "Audi A6 (C7, 4G) (2011-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:01:03.626Z",
+      "objectKey": "generations/audi/a6/a6-c7-4g.webp"
+    },
+    "1126": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1126.webp",
+      "name": "Audi A6 (C8) (2018-2025)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:01:37.167Z",
+      "objectKey": "generations/audi/a6/a6-c8.webp"
+    },
+    "1127": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1127.webp",
+      "name": "Audi A6 (C9) (2025-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:02:10.186Z",
+      "objectKey": "generations/audi/a6/a6-c9.webp"
+    },
+    "1128": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1128.webp",
+      "name": "Audi A6 e-tron (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:02:43.742Z",
+      "objectKey": "generations/audi/a6-e-tron/a6-e-tron.webp"
+    },
+    "1129": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1129.webp",
+      "name": "Audi A7 (2010-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:03:14.520Z",
+      "objectKey": "generations/audi/a7/a7.webp"
+    },
+    "1130": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1130.webp",
+      "name": "Audi A7 II (4G9) (2018-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:03:45.181Z",
+      "objectKey": "generations/audi/a7/a7-ii-4g9.webp"
+    },
+    "1131": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1131.webp",
+      "name": "Audi A8 (1994-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:04:17.430Z",
+      "objectKey": "generations/audi/a8/a8.webp"
+    },
+    "1132": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1132.webp",
+      "name": "Audi A8 (D4, 4H) (2010-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:04:47.788Z",
+      "objectKey": "generations/audi/a8/a8-d4-4h.webp"
+    },
+    "1133": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:06:32.717Z",
+      "file": "1133.webp",
+      "name": "Audi A8 (D5) (2018-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/a8/a8-d5.webp"
+    },
+    "1134": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1134.webp",
+      "name": "Audi Allroad (2000-2011)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:07:08.506Z",
+      "objectKey": "generations/audi/allroad/allroad.webp"
+    },
+    "1140": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:08:53.184Z",
+      "file": "1140.webp",
+      "name": "Audi Q2 (2016-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/q2/q2.webp"
+    },
+    "1141": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1141.webp",
+      "name": "Audi Q2L (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:09:27.317Z",
+      "objectKey": "generations/audi/q2l/q2l.webp"
+    },
+    "1142": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1142.webp",
+      "name": "Audi Q3 (2011-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:09:57.504Z",
+      "objectKey": "generations/audi/q3/q3.webp"
+    },
+    "1143": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:11:35.092Z",
+      "file": "1143.webp",
+      "name": "Audi Q3 II (F3) (2018-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/q3/q3-ii-f3.webp"
+    },
+    "1144": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1144.webp",
+      "name": "Audi Q3 Sportback (F3) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:12:09.738Z",
+      "objectKey": "generations/audi/q3-sportback/q3-sportback-f3.webp"
+    },
+    "1145": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1145.webp",
+      "name": "Audi Q4 e-tron (2022-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:14:29.301Z",
+      "objectKey": "generations/audi/q4-e-tron/q4-e-tron.webp"
+    },
+    "1146": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:13:54.827Z",
+      "file": "1146.webp",
+      "name": "Audi Q4 Sportback e-tron (2021-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/q4-sportback/q4-sportback-e-tron.webp"
+    },
+    "1147": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1147.webp",
+      "name": "Audi Q5 (2008-2017)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:15:01.696Z",
+      "objectKey": "generations/audi/q5/q5.webp"
+    },
+    "1148": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1148.webp",
+      "name": "Audi Q5 II (FY) (2017-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:15:37.062Z",
+      "objectKey": "generations/audi/q5/q5-ii-fy.webp"
+    },
+    "1149": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1149.webp",
+      "name": "Audi Q5 Sportback (FY) (2021-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:16:08.331Z",
+      "objectKey": "generations/audi/q5-sportback/q5-sportback-fy.webp"
+    },
+    "1150": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1150.webp",
+      "name": "Audi Q6 (2022-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:16:41.548Z",
+      "objectKey": "generations/audi/q6/q6.webp"
+    },
+    "1151": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1151.webp",
+      "name": "Audi Q6 e-tron (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:17:43.670Z",
+      "objectKey": "generations/audi/q6-e-tron/q6-e-tron.webp"
+    },
+    "1152": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1152.webp",
+      "name": "Audi Q6 Sportback e-tron (2025-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:17:10.907Z",
+      "objectKey": "generations/audi/q6-sportback-e-tron/q6-sportback-e-tron.webp"
+    },
+    "1153": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1153.webp",
+      "name": "Audi Q7 (2006-2015)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:18:16.330Z",
+      "objectKey": "generations/audi/q7/q7.webp"
+    },
+    "1154": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1154.webp",
+      "name": "Audi Q7 II (4M) (2015-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:18:49.283Z",
+      "objectKey": "generations/audi/q7/q7-ii-4m.webp"
+    },
+    "1155": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1155.webp",
+      "name": "Audi Q8 (2018-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:19:23.304Z",
+      "objectKey": "generations/audi/q8/q8.webp"
+    },
+    "1156": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1156.webp",
+      "name": "Audi Q8 e-tron (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:20:24.704Z",
+      "objectKey": "generations/audi/q8-e-tron/q8-e-tron.webp"
+    },
+    "1157": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1157.webp",
+      "name": "Audi Q8 Sportback e-tron (2023-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:19:53.159Z",
+      "objectKey": "generations/audi/q8-sportback-e-tron/q8-sportback-e-tron.webp"
+    },
+    "1158": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1158.webp",
+      "name": "Audi R8 (2006-2015)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:20:58.279Z",
+      "objectKey": "generations/audi/r8/r8.webp"
+    },
+    "1159": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1159.webp",
+      "name": "Audi R8 II (2015-2023)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:21:31.242Z",
+      "objectKey": "generations/audi/r8/r8-ii.webp"
+    },
+    "1160": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1160.webp",
+      "name": "Audi RS e-tron GT (2021-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:25:47.314Z",
+      "objectKey": "generations/audi/rs-e-tron-gt/rs-e-tron-gt.webp"
+    },
+    "1161": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:23:06.366Z",
+      "file": "1161.webp",
+      "name": "Audi RS Q3 (2012-2018)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/rs-q3/rs-q3.webp"
+    },
+    "1162": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1162.webp",
+      "name": "Audi RS Q3 II (F3) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:23:36.484Z",
+      "objectKey": "generations/audi/rs-q3/rs-q3-ii-f3.webp"
+    },
+    "1163": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1163.webp",
+      "name": "Audi RS Q3 Sportback (F3) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:24:09.959Z",
+      "objectKey": "generations/audi/rs-q3-sportback/rs-q3-sportback-f3.webp"
+    },
+    "1164": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1164.webp",
+      "name": "Audi RS Q7",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:24:42.023Z",
+      "objectKey": "generations/audi/rs-q7/rs-q7.webp"
+    },
+    "1165": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1165.webp",
+      "name": "Audi RS Q8 (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:25:15.516Z",
+      "objectKey": "generations/audi/rs-q8/rs-q8.webp"
+    },
+    "1166": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1166.webp",
+      "name": "Audi RS3 (8PA) (2011-2012)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:26:16.018Z",
+      "objectKey": "generations/audi/rs3/rs3-8pa.webp"
+    },
+    "1167": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1167.webp",
+      "name": "Audi RS3 II (8VA) (2015-2021)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:26:44.629Z",
+      "objectKey": "generations/audi/rs3/rs3-ii-8va.webp"
+    },
+    "1168": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1168.webp",
+      "name": "Audi RS3 III (8Y) (2021-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:27:15.389Z",
+      "objectKey": "generations/audi/rs3/rs3-iii-8y.webp"
+    },
+    "1169": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1169.webp",
+      "name": "Audi RS4 (2005-2008)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:27:48.746Z",
+      "objectKey": "generations/audi/rs4/rs4.webp"
+    },
+    "1170": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1170.webp",
+      "name": "Audi RS4 III (B8) (2012-2015)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:28:24.694Z",
+      "objectKey": "generations/audi/rs4/rs4-iii-b8.webp"
+    },
+    "1171": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1171.webp",
+      "name": "Audi RS4 IV (B9) (2016-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:29:00.454Z",
+      "objectKey": "generations/audi/rs4/rs4-iv-b9.webp"
+    },
+    "1172": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1172.webp",
+      "name": "Audi RS5 (8T, 8F) (2010-2016)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:29:33.521Z",
+      "objectKey": "generations/audi/rs5/rs5-8t-8f.webp"
+    },
+    "1173": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-03T21:32:55.221Z",
+      "file": "1173.webp",
+      "name": "Audi RS5 II (F5) (2017-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/rs5/rs5-ii-f5.webp"
+    },
+    "1174": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1174.webp",
+      "name": "Audi RS6 (2002-2004)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:33:27.179Z",
+      "objectKey": "generations/audi/rs6/rs6.webp"
+    },
+    "1175": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1175.webp",
+      "name": "Audi RS6 II (C6, 4F) (2007-2010)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:33:59.327Z",
+      "objectKey": "generations/audi/rs6/rs6-ii-c6-4f.webp"
+    },
+    "1176": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1176.webp",
+      "name": "Audi RS6 III (C7, 4G) (2013-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:34:29.136Z",
+      "objectKey": "generations/audi/rs6/rs6-iii-c7-4g.webp"
+    },
+    "1177": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-03T21:37:49.887Z",
+      "file": "1177.webp",
+      "name": "Audi RS6 IV (C8) (2019-present)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/rs6/rs6-iv-c8.webp"
+    },
+    "1178": {
+      "status": "uploaded",
+      "attempts": 1,
+      "error": null,
+      "updatedAt": "2026-12-03T21:39:31.219Z",
+      "file": "1178.webp",
+      "name": "Audi RS7 (2013-2018)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/rs7/rs7.webp"
+    },
+    "1179": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1179.webp",
+      "name": "Audi RS7 II (C8) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:40:03.809Z",
+      "objectKey": "generations/audi/rs7/rs7-ii-c8.webp"
+    },
+    "1180": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1180.webp",
+      "name": "Audi S e-tron GT (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:40:34.602Z",
+      "objectKey": "generations/audi/s-e-tron-gt/s-e-tron-gt.webp"
+    },
+    "1181": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1181.webp",
+      "name": "Audi S1 (8X) (2014-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:41:05.140Z",
+      "objectKey": "generations/audi/s1/s1-8x.webp"
+    },
+    "1182": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1182.webp",
+      "name": "Audi S3 (8P) (2006-2013)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:41:38.678Z",
+      "objectKey": "generations/audi/s3/s3-8p.webp"
+    },
+    "1183": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1183.webp",
+      "name": "Audi S3 III (8V) (2013-2020)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:42:28.619Z",
+      "objectKey": "generations/audi/s3/s3-iii-8v.webp"
+    },
+    "1184": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1184.webp",
+      "name": "Audi S3 IV (8Y) (2020-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:42:58.426Z",
+      "objectKey": "generations/audi/s3/s3-iv-8y.webp"
+    },
+    "1185": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1185.webp",
+      "name": "Audi S4 (2003-2005)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:43:29.207Z",
+      "objectKey": "generations/audi/s4/s4.webp"
+    },
+    "1186": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1186.webp",
+      "name": "Audi S4 (B7) (2005-2009)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:44:01.799Z",
+      "objectKey": "generations/audi/s4/s4-b7.webp"
+    },
+    "1187": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1187.webp",
+      "name": "Audi S4 (B8, 8E) (2009-2015)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:44:37.358Z",
+      "objectKey": "generations/audi/s4/s4-b8-8e.webp"
+    },
+    "1188": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1188.webp",
+      "name": "Audi S4 (B9, 8K) (2016-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:45:06.340Z",
+      "objectKey": "generations/audi/s4/s4-b9-8k.webp"
+    },
+    "1189": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1189.webp",
+      "name": "Audi S5 (8T, 8F) (2007-2016)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:45:40.283Z",
+      "objectKey": "generations/audi/s5/s5-8t-8f.webp"
+    },
+    "1190": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1190.webp",
+      "name": "Audi S5 II (F5) (2016-2025)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-03T21:46:14.012Z",
+      "objectKey": "generations/audi/s5/s5-ii-f5.webp"
+    },
+    "1191": {
+      "status": "failed",
+      "attempts": 3,
+      "error": "com.openai.codex did not come to the front",
+      "updatedAt": "2026-12-03T21:53:00.048Z"
+    },
+    "1192": {
+      "status": "uploaded",
+      "attempts": 2,
+      "error": null,
+      "updatedAt": "2026-12-04T09:38:49.272Z",
+      "file": "1192.webp",
+      "name": "Audi S6 (1999-2011)",
+      "by": "ChatGPT",
+      "objectKey": "generations/audi/s6/s6.webp"
+    },
+    "1193": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1193.webp",
+      "name": "Audi S6 (C7, 4G) (2012-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:39:23.806Z",
+      "objectKey": "generations/audi/s6/s6-c7-4g.webp"
+    },
+    "1194": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1194.webp",
+      "name": "Audi S6 V (C8) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:39:57.836Z",
+      "objectKey": "generations/audi/s6/s6-v-c8.webp"
+    },
+    "1195": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1195.webp",
+      "name": "Audi S6 e-tron (2024-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:40:29.342Z",
+      "objectKey": "generations/audi/s6-e-tron/s6-e-tron.webp"
+    },
+    "1196": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1196.webp",
+      "name": "Audi S7 (2012-2018)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:41:03.010Z",
+      "objectKey": "generations/audi/s7/s7.webp"
+    },
+    "1197": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1197.webp",
+      "name": "Audi S7 II (4K8) (2019-present)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:41:37.828Z",
+      "objectKey": "generations/audi/s7/s7-ii-4k8.webp"
+    },
+    "1198": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1198.webp",
+      "name": "Audi S8 (1996-2002)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:42:21.011Z",
+      "objectKey": "generations/audi/s8/s8.webp"
+    },
+    "1199": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "1199.webp",
+      "name": "Audi S8 II (D3) (2005-2009)",
+      "by": "ChatGPT",
+      "error": null,
+      "updatedAt": "2026-12-04T09:43:05.536Z",
+      "objectKey": "generations/audi/s8/s8-ii-d3.webp"
+    },
+    "2587": {
+      "status": "failed",
+      "attempts": 1,
+      "error": "step \"select \"Create image\"\" failed: \"Create image\" menu item did not appear | popup on page: \"Upload files Add from Drive More uploads Create image Create video Canvas Deep research Sign in to try tools Add files, create & more\"",
+      "updatedAt": "2026-12-02T17:54:33.910Z"
+    },
+    "3498": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3498.webp",
+      "name": "Volvo C40 (2021-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:42:44.497Z",
+      "objectKey": "generations/volvo/c40/c40.webp"
+    },
+    "3499": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3499.webp",
+      "name": "Volvo C70 II (2006-2013)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:42:16.978Z",
+      "objectKey": "generations/volvo/c70/c70-ii.webp"
+    },
+    "3500": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3500.webp",
+      "name": "Volvo C70 Convertible (1997-2006)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:41:42.194Z",
+      "objectKey": "generations/volvo/c70-convertible/c70-convertible.webp"
+    },
+    "3501": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3501.webp",
+      "name": "Volvo C70 Coupe (1996-2007)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:41:04.575Z",
+      "objectKey": "generations/volvo/c70-coupe/c70-coupe.webp"
+    },
+    "3502": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3502.webp",
+      "name": "Volvo EC40 (2024-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:40:41.371Z",
+      "objectKey": "generations/volvo/ec40/ec40.webp"
+    },
+    "3503": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3503.webp",
+      "name": "Volvo ES90 (2025-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:40:08.126Z",
+      "objectKey": "generations/volvo/es90/es90.webp"
+    },
+    "3504": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3504.webp",
+      "name": "Volvo EX30 (2023-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:39:35.884Z",
+      "objectKey": "generations/volvo/ex30/ex30.webp"
+    },
+    "3505": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3505.webp",
+      "name": "Volvo EX30 Cross Country (2025-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:39:02.519Z",
+      "objectKey": "generations/volvo/ex30-cross-country/ex30-cross-country.webp"
+    },
+    "3506": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3506.webp",
+      "name": "Volvo EX40 (2024-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-04T09:38:46.893Z",
+      "objectKey": "generations/volvo/ex40/ex40.webp"
+    },
+    "3507": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3507.webp",
+      "name": "Volvo EX90 (2023-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:57:54.638Z",
+      "objectKey": "generations/volvo/ex90/ex90.webp"
+    },
+    "3508": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3508.webp",
+      "name": "Volvo S40 (1995-2004)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:57:22.073Z",
+      "objectKey": "generations/volvo/s40/s40.webp"
+    },
+    "3509": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3509.webp",
+      "name": "Volvo S40 II (2004-2012)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:56:51.169Z",
+      "objectKey": "generations/volvo/s40/s40-ii.webp"
+    },
+    "3510": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3510.webp",
+      "name": "Volvo S60 (2000-2009)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:56:09.664Z",
+      "objectKey": "generations/volvo/s60/s60.webp"
+    },
+    "3511": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3511.webp",
+      "name": "Volvo S60 II (2010-2018)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:55:37.679Z",
+      "objectKey": "generations/volvo/s60/s60-ii.webp"
+    },
+    "3512": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3512.webp",
+      "name": "Volvo S60 III (2019-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:55:00.038Z",
+      "objectKey": "generations/volvo/s60/s60-iii.webp"
+    },
+    "3513": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3513.webp",
+      "name": "Volvo S70 (1996-2000)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:54:31.537Z",
+      "objectKey": "generations/volvo/s70/s70.webp"
+    },
+    "3514": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3514.webp",
+      "name": "Volvo S80 (1998-2006)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:53:53.291Z",
+      "objectKey": "generations/volvo/s80/s80.webp"
+    },
+    "3515": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3515.webp",
+      "name": "Volvo S80 II (2007-2016)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:31:47.695Z",
+      "objectKey": "generations/volvo/s80/s80-ii.webp"
+    },
+    "3516": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3516.webp",
+      "name": "Volvo S90 (1997-1998)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:31:14.484Z",
+      "objectKey": "generations/volvo/s90/s90.webp"
+    },
+    "3517": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3517.webp",
+      "name": "Volvo S90 II (2016-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:30:51.555Z",
+      "objectKey": "generations/volvo/s90/s90-ii.webp"
+    },
+    "3518": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3518.webp",
+      "name": "Volvo V40 (1995-2002)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:30:23.003Z",
+      "objectKey": "generations/volvo/v40/v40.webp"
+    },
+    "3519": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3519.webp",
+      "name": "Volvo V40 II Cross Country (2013-2020)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:29:18.397Z",
+      "objectKey": "generations/volvo/v40/v40-ii-cross-country.webp"
+    },
+    "3520": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3520.webp",
+      "name": "Volvo V40 II (2012-2021)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:29:52.885Z",
+      "objectKey": "generations/volvo/v40/v40-ii.webp"
+    },
+    "3521": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3521.webp",
+      "name": "Volvo V50 (2004-2012)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:28:44.517Z",
+      "objectKey": "generations/volvo/v50/v50.webp"
+    },
+    "3522": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3522.webp",
+      "name": "Volvo V60 (2011-2018)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:28:16.997Z",
+      "objectKey": "generations/volvo/v60/v60.webp"
+    },
+    "3523": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3523.webp",
+      "name": "Volvo V60 II (2018-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:27:55.119Z",
+      "objectKey": "generations/volvo/v60/v60-ii.webp"
+    },
+    "3524": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3524.webp",
+      "name": "Volvo V60 Cross Country II (2019-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:27:26.699Z",
+      "objectKey": "generations/volvo/v60-cross-country/v60-cross-country-ii.webp"
+    },
+    "3525": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3525.webp",
+      "name": "Volvo V70 (1996-2008)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:26:41.836Z",
+      "objectKey": "generations/volvo/v70/v70.webp"
+    },
+    "3526": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3526.webp",
+      "name": "Volvo V70 III (2008-2016)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:26:11.013Z",
+      "objectKey": "generations/volvo/v70/v70-iii.webp"
+    },
+    "3527": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3527.webp",
+      "name": "Volvo V90 Cross Country (2016-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:25:06.446Z",
+      "objectKey": "generations/volvo/v90/v90-cross-country.webp"
+    },
+    "3528": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3528.webp",
+      "name": "Volvo V90 (1996-1998)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:25:33.360Z",
+      "objectKey": "generations/volvo/v90/v90.webp"
+    },
+    "3529": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3529.webp",
+      "name": "Volvo V90 II (2016-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:24:40.921Z",
+      "objectKey": "generations/volvo/v90/v90-ii.webp"
+    },
+    "3530": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3530.webp",
+      "name": "Volvo XC40 (2017-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:23:53.798Z",
+      "objectKey": "generations/volvo/xc40/xc40.webp"
+    },
+    "3531": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3531.webp",
+      "name": "Volvo XC60 (2008-2017)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:23:30.866Z",
+      "objectKey": "generations/volvo/xc60/xc60.webp"
+    },
+    "3532": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3532.webp",
+      "name": "Volvo XC60 II (2017-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:22:49.250Z",
+      "objectKey": "generations/volvo/xc60/xc60-ii.webp"
+    },
+    "3533": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3533.webp",
+      "name": "Volvo XC70 (2001-2007)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:22:12.602Z",
+      "objectKey": "generations/volvo/xc70/xc70.webp"
+    },
+    "3534": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3534.webp",
+      "name": "Volvo XC70 III (2007-2016)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:21:42.778Z",
+      "objectKey": "generations/volvo/xc70/xc70-iii.webp"
+    },
+    "3535": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3535.webp",
+      "name": "Volvo XC90 (2002-2014)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:01:06.559Z",
+      "objectKey": "generations/volvo/xc90/xc90.webp"
+    },
+    "3536": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3536.webp",
+      "name": "Volvo XC90 II (2014-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T20:00:17.173Z",
+      "objectKey": "generations/volvo/xc90/xc90-ii.webp"
+    },
+    "3537": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3537.webp",
+      "name": "Voyah Dream (2021-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T19:59:45.257Z",
+      "objectKey": "generations/voyah/dream/dream.webp"
+    },
+    "3538": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3538.webp",
+      "name": "Voyah Free (2021-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T19:59:17.352Z",
+      "objectKey": "generations/voyah/free/free.webp"
+    },
+    "3539": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3539.webp",
+      "name": "Voyah Passion (2023-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T19:58:49.366Z",
+      "objectKey": "generations/voyah/passion/passion.webp"
+    },
+    "3540": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3540.webp",
+      "name": "Wiesmann Thunderball (2022-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T07:08:34.423Z",
+      "objectKey": "generations/wiesmann/thunderball/thunderball.webp"
+    },
+    "3541": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3541.webp",
+      "name": "Zeekr 001 (2021-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T07:07:02.286Z",
+      "objectKey": "generations/zeekr/001/001.webp"
+    },
+    "3542": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3542.webp",
+      "name": "Zeekr 007 (2023-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T07:05:32.809Z",
+      "objectKey": "generations/zeekr/007/007.webp"
+    },
+    "3543": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3543.webp",
+      "name": "Zeekr 009 (2022-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-03T07:04:04.953Z",
+      "objectKey": "generations/zeekr/009/009.webp"
+    },
+    "3544": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3544.webp",
+      "name": "Zeekr 7X (2024-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-02T18:01:26.226Z",
+      "objectKey": "generations/zeekr/7x/7x.webp"
+    },
+    "3545": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3545.webp",
+      "name": "Zeekr 9X (2025-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-02T18:00:32.937Z",
+      "objectKey": "generations/zeekr/9x/9x.webp"
+    },
+    "3546": {
+      "status": "uploaded",
+      "attempts": 0,
+      "file": "3546.webp",
+      "name": "Zeekr X (2023-present)",
+      "by": "Gemini",
+      "error": null,
+      "updatedAt": "2026-12-02T17:59:35.375Z",
+      "objectKey": "generations/zeekr/x/x.webp"
+    }
+  },
+  "daily": {
+    "2026-12-02": 12,
+    "2026-12-03": 19,
+    "2026-12-04": 178
+  }
+}
